@@ -1,4 +1,4 @@
-# Free Medical Events — 2026-11-28
+# Free Medical Events — 2026-11-29
 
 Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
