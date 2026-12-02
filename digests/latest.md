@@ -1,214 +1,261 @@
 # Daily General Pathology Research Digest
-Date: 2026-11-30
+Date: 2026-12-03
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. Quality of Life in Glaucoma Population - Systematic Review.
+### 1. ANOS1 knockdown inhibits the progression of gastric cancer and M2 macrophage polarization through suppressing EGFR/MAPK/ERK signaling.
 **Source:** PubMed  
-**Journal:** Clinical ophthalmology (Auckland, N.Z.)  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 19 = relevance 9 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107426/  
-**Takeaway:** BACKGROUND: Quality of life (QoL) encompasses multiple elements, including visual function, mental health, social relationships, and overall well-being. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Journal:** General physiology and biophysics  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology  
+**Score:** 10 = relevance 10 + evidence 0  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122727/  
+**Takeaway:** ANOS1 encodes an extracellular matrix-related glycoprotein highly expressed in a variety of tumors. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
 **Confidence:** Moderate
 
-### 2. Nodal Post-Treatment Changes and Survival in Patients Converting From Clinically Node-Positive to Pathologically Node-Negative Disease After Axillary Dissection.
+### 2. A novel QuPath-based digital pathology workflow to support FRα scoring in tubo-ovarian high-grade serous carcinoma.
+**Source:** Europe PMC  
+**Journal:** Histopathology  
+**Study type:** im; journal article  
+**Matched profile:** general_pathology_research, digital_computational_pathology  
+**Score:** 9 = relevance 11 + evidence -2  
+**Link:** https://europepmc.org/article/MED/43118976  
+**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** No abstract available in fetched metadata.
+**Confidence:** Low
+
+### 3. Second opinion in anatomic pathology: diagnostic discrepancy, patient safety, and quality assurance.
+**Source:** Europe PMC  
+**Journal:** Am J Clin Pathol  
+**Study type:** review; journal article  
+**Matched profile:** general_pathology_research, pathology_quality_education_workflow  
+**Score:** 9 = relevance 11 + evidence -2  
+**Link:** https://europepmc.org/article/MED/43116669  
+**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** No abstract available in fetched metadata.
+**Confidence:** Low
+
+### 4. Underreporting of haemolytic uraemic syndrome in the Northern Territory of Australia: results of a retrospective review of notifications and hospital records, 2013-2025.
 **Source:** PubMed  
-**Journal:** Journal of breast cancer  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, novel_treatment_pathology_linked  
-**Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107678/  
-**Takeaway:** Nodal pathologic complete response is an established favorable prognostic factor after neoadjuvant systemic therapy (NAST); however, whether the extent of post-treatment changes in axillary lymph nodes (LNs) provides additional prognostic information in patients with ypN0 disease remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Public health research & practice  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research  
+**Score:** 9 = relevance 7 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122921/  
+**Takeaway:** OBJECTIVES AND IMPORTANCE OF STUDY: Haemolytic uraemic syndrome (HUS) is a serious and life-threatening illness. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 3. Role of Family Medicine in Acute Diabetic Emergencies and Related Healthcare Utilization: A Systematic Review
-**Source:** Europe PMC  
-**Journal:** Cureus  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 10 = relevance 8 + evidence 2  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Moderate
-
-
-## General medical / GP-useful updates
-### 1. Blinded by the Buds: Blastomycosis Complicated by Fatal ARDS and Multiorgan Failure.
+### 5. Mixed-Type Hidradenoma of the Medial Canthus: A Rare Adnexal Tumor of the Eyelid.
 **Source:** PubMed  
-**Journal:** Journal of investigative medicine high impact case reports  
-**Study type:** Case report  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107497/  
-**Takeaway:** Blastomycosis is an endemic fungal infection that can cause severe pulmonary disease even in immunocompetent individuals. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Clinical case reports  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research  
+**Score:** 8 = relevance 6 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43121779/  
+**Takeaway:** We report a rare mixed-type hidradenoma of the medial canthus in a 56-year-old woman. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Hearing Loss in Patients With Cancer After Chemotherapy and Radiotherapy: A Literature Review.
+### 6. Evaluation and improvement of Node-RADS for pathological diagnostic and staging performance in gastric cancer: a preoperative CT and histopathology matching study of lymph nodes.
+**Source:** Europe PMC  
+**Journal:** Eur Radiol  
+**Study type:** im; journal article  
+**Matched profile:** general_pathology_research  
+**Score:** 5 = relevance 7 + evidence -2  
+**Link:** https://europepmc.org/article/MED/43120156  
+**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** No abstract available in fetched metadata.
+**Confidence:** Low
+
+
+## General medical / GP-useful updates
+### 1. FIT for purpose: Optimising colonoscopy referrals in screening, symptomatic patients and iron-deficiency anaemia.
 **Source:** PubMed  
-**Journal:** Medical science monitor : international medical journal of experimental and clinical research  
+**Journal:** Science progress  
+**Study type:** Randomized clinical trial  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 13 = relevance 5 + evidence 8  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43123171/  
+**Takeaway:** Colorectal cancer (CRC) remains the fourth most common malignancy in the UK, and the second leading cause of cancer related death worldwide with survival strongly dependent on stage at diagnosis. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 2. Fitting Low-Gain Hearing Aids for Adults With Functional Hearing Difficulties: A Survey of Current Clinical Practice.
+**Source:** PubMed  
+**Journal:** American journal of audiology  
 **Study type:** Guideline / recommendation  
 **Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 4 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43106717/  
-**Takeaway:** Advances in cancer treatment, particularly platinum-based chemotherapy and radiotherapy, have substantially improved patient survival. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122992/  
+**Takeaway:** PURPOSE: Low-gain hearing aids (LGHAs) and other amplification devices have emerged as a potential rehabilitative strategy for adults with normal pure-tone thresholds who present with self-reported hearing difficulties or adults with functional hearing difficulties (FHD). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. Portulaca oleracea L. Derived Herbzymes Modulates the Gut Microenvironment for Alleviating Intestinal Inflammatory Diseases.
+**Source:** PubMed  
+**Journal:** Molecular pharmaceutics  
+**Study type:** Journal Article  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122772/  
+**Takeaway:** The management of intestinal inflammatory diseases remains clinically challenging, with an increasing incidence worldwide. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Preprints — not peer reviewed
-### 1. Monitoring SNAP and Food Insecurity After the One Big Beautiful Bill Act: Early Evidence from a National Longitudinal Cohort
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 19 = relevance 13 + evidence 6  
-**Link:** https://doi.org/10.64898/2026.11.19.26368514  
-**Takeaway:** The One Big Beautiful Bill Act (OBBBA), signed in July 2025, restricted eligibility for the Supplemental Nutrition Assistance Program (SNAP) and expanded its work requirement, while federal tracking of food insecurity was scaled back. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 2. Interpretable competing-risk prediction of hepatocellular carcinoma in cirrhosis from region-wide routine health data
+### 1. Neural networks for dengue forecasting: a systematic review
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** digital_computational_pathology, guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 10 + evidence 8  
-**Link:** https://doi.org/10.64898/2026.11.19.26368516  
-**Takeaway:** BackgroundShort-term prediction of hepatocellular carcinoma (HCC) in cirrhosis is complicated by the competing risk of death from liver disease. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 14 = relevance 11 + evidence 3  
+**Link:** https://doi.org/10.1101/2025.10.14.25338016  
+**Takeaway:** BackgroundEarly dengue forecasts are an important tool for disease mitigation, and neural networks (NNs) are powerful predictive models that have contributed to many areas of public health. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. Systematic Review and External Validation of Clinical Prediction Models for Adverse Pregnancy Outcomes Using Routinely Collected Pre-Conception and Early Pregnancy Data
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 17 = relevance 9 + evidence 8  
-**Link:** https://doi.org/10.64898/2026.09.21.26363564  
-**Takeaway:** BackgroundAlthough numerous clinical prediction models (CPMs) have been developed to identify pregnancies at risk of serious adverse outcomes, most lack robust external validation, which restricts their reliability in clinical practice. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 4. A Conserved Interface Between COG4 and Syntaxin 5 Is Essential for Intra-Golgi Membrane Trafficking
+### 2. A dynamic proteomic HECT E3 ligase screen reveals substrate exclusivity and redundancies.
 **Source:** biorxiv  
 **Journal:** biorxiv  
 **Study type:** Preprint  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 11 = relevance 12 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.11.19.767949  
-**Takeaway:** The conserved oligomeric Golgi (COG) complex tethers retrograde intra-Golgi transport vesicles, but how it engages the SNARE machinery to support vesicle fusion remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** digital_computational_pathology, laboratory_medicine_transfusion  
+**Score:** 8 = relevance 9 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.11.24.768805  
+**Takeaway:** Cells maintain proteostasis through constant purge of proteins, complexes and large assemblies via the ubiquitin proteasome system (UPS). Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 5. Mechanistic Assessment of Norepinephrine Therapy versus Angiotensin-II on Organ Function in Septic Shock (MANTRA): Study Protocol for a multicenter open-label randomized trial
+### 3. Contextual DNA methylation QTLs link adversity responsivity to immune changes and evolutionary trade-offs
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 8 = relevance 5 + evidence 3  
+**Link:** https://doi.org/10.64898/2025.12.04.25341605  
+**Takeaway:** Childhood adversity (CA) is one of the strongest risk factors for psychiatric but also numerous medical disorders, yet only a subset of exposed individuals develops these outcomes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 4. Insights from a Decade of Hereditary Cancer Genetic Testing from India: A Retrospective Study
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** molecular_ihc_biomarkers  
-**Score:** 11 = relevance 6 + evidence 5  
-**Link:** https://doi.org/10.64898/2026.09.12.26362906  
-**Takeaway:** IntroductionNorepinephrine remains first-line vasopressor therapy for septic shock despite its association at high doses with undesirable cardiovascular, kidney, and immune effects. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
+**Score:** 8 = relevance 9 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.07.29.26358035  
+**Takeaway:** BackgroundHereditary cancers account for approximately 5% to 10% of malignancies, with inherited susceptibility more frequently identified in individuals with early-onset disease or a significant family history. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
+**Confidence:** Low
+
+### 5. Depression Measurement in Autistic Adults and Adults Who Did Not Meet Autism Criteria: Retrospective Psychometric Evaluation of the Patient Health Questionnaire-9 in Telehealth Psychotherapy
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** general_pathology_research  
+**Score:** 7 = relevance 6 + evidence 1  
+**Link:** https://doi.org/10.64898/2026.11.24.26368910  
+**Takeaway:** BackgroundThe Patient Health Questionnaire-9 (PHQ-9) is widely used to measure depressive symptoms, but its performance in autistic adults remains understudied. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. Discriminative performance of iDAScore for blastocyst euploidy: a systematic review and meta-analysis.
+### 1. Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.
 **Source:** PubMed  
-**Journal:** Journal of Yeungnam medical science  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 6 + evidence 12  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107806/  
-**Takeaway:** BACKGROUND: iDAScore (Vitrolife A/S) is an automated time-lapse embryo-ranking system developed primarily to predict implantation-related outcomes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Stroke  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, digital_computational_pathology, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 30 = relevance 19 + evidence 11  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122375/  
+**Takeaway:** BACKGROUND: This systematic review evaluates artificial intelligence (AI)-based methodologies applied to computed tomography imaging across the mechanical thrombectomy pathway, from triage and occlusion detection to prognostic stratification and complication prediction, with a focus on predictive accuracy, explainability, and methodological quality, to provide an evidence-based framework for AI integration into acute stroke care. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 2. Spatial immune-stromal organization after neoadjuvant chemoimmunotherapy in resectable non-small cell lung cancer: a framework for residual-disease biomarkers.
+**Source:** PubMed  
+**Journal:** Frontiers in immunology  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked, legacy_project_watch_low_priority  
+**Score:** 25 = relevance 20 + evidence 5  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122100/  
+**Takeaway:** Neoadjuvant chemoimmunotherapy has made the resection specimen a central response readout in resectable non-small-cell lung cancer (NSCLC). Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Rinse and Repeat? The Role of Reirradiation in Meningiomas - A Systematic Review and Meta-Analysis.
+### 3. MDM2 GENOMICS AND IMMUNE DYNAMICS IN LUNG CANCER: A BRIEF COMPUTATIONAL ANALYSIS.
 **Source:** PubMed  
-**Journal:** Advances in radiation oncology  
+**Journal:** Experimental oncology  
 **Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 6 + evidence 12  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107094/  
-**Takeaway:** PURPOSE: Meningiomas are the most common primary brain tumors in adults. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence, legacy_project_watch_low_priority  
+**Score:** 20 = relevance 14 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122444/  
+**Takeaway:** BACKGROUND: Lung cancer heterogeneity poses significant challenges for precision oncology, necessitating integrative approaches to unravel subtype-specific molecular-immune interactions. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Effects of synbiotic supplementation on inflammatory and anti-inflammatory markers in adults: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials
+### 4. Targeted treatment of confirmed and suspected primary aldosteronism in Bangladeshi patients: a prospective outcomes study.
+**Source:** PubMed  
+**Journal:** Journal of the Endocrine Society  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, novel_treatment_pathology_linked, guidelines_reviews_high_level_evidence  
+**Score:** 20 = relevance 16 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43121886/  
+**Takeaway:** BACKGROUND: Primary aldosteronism (PA) is the most common endocrine hypertension. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. Efficacy of Radiotherapy and Immunotherapy Combinations in Non-Small Cell Lung Cancer: A Systematic Review of Randomized Controlled Trials.
 **Source:** Europe PMC  
-**Journal:** Bioimpacts  
+**Journal:** J Biochem Mol Toxicol  
 **Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 6 + evidence 10  
+**Matched profile:** novel_treatment_pathology_linked, guidelines_reviews_high_level_evidence, legacy_project_watch_low_priority  
+**Score:** 18 = relevance 12 + evidence 6  
+**Link:** https://europepmc.org/article/MED/43108746  
 **Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** No abstract available in fetched metadata.
 **Confidence:** Moderate
 
-### 4. Identification of LAP3 as a Potential Diagnostic Biomarker Associated With Tumor Cell Proliferation in Colorectal Carcinoma.
+### 6. External Validation of the Memorial Sloan Kettering Cancer Center Nomogram for Predicting Sentinel Lymph Node Status in Early Breast Cancer: Systematic Review and Meta-Analysis.
 **Source:** PubMed  
-**Journal:** Frontiers in bioscience (Landmark edition)  
-**Study type:** Preclinical / in vitro  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, general_medical_gp_updates  
-**Score:** 16 = relevance 13 + evidence 3  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107739/  
-**Takeaway:** BACKGROUND: Colorectal carcinoma (CRC) remains a major cause of cancer-related mortality worldwide, and microsatellite instability (MSI) is an important molecular determinant of treatment response and CRC subtyping. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preclinical evidence; clinical applicability is uncertain.
-**Confidence:** Moderate
-
-### 5. Reclassification and Prognostic Performance After the Transition From the 2019 to the 2025 Consensus of the Asian Working Group for Sarcopenia: A Community-Dwelling Cohort Study.
-**Source:** PubMed  
-**Journal:** Geriatrics & gerontology international  
-**Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy  
-**Score:** 15 = relevance 11 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107821/  
-**Takeaway:** AIM: The 2025 consensus of the Asian Working Group for Sarcopenia requires concurrent low muscle mass and low strength, removes gait speed, admits BMI-adjusted muscle mass (ASM/BMI), and introduces age-specific cut-points for ages 50-64 years. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 6. Explainable machine learning for PSMA PET/CT-based clinically significant prostate cancer diagnosis: A dual-center retrospective study.
-**Source:** PubMed  
-**Journal:** Therapeutic advances in urology  
-**Study type:** Cohort study  
-**Matched profile:** digital_computational_pathology  
-**Score:** 14 = relevance 5 + evidence 9  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107007/  
-**Takeaway:** BACKGROUND: Clinically significant prostate cancer (csPCa) detection is critical to guide treatment while minimizing unnecessary invasive procedures. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 7. The Role of Dichotomous Oligometastatic NSCLC Classification in the Real-World Setting - Results of the AGMT Lung Cancer Registry.
-**Source:** PubMed  
-**Journal:** Cancer medicine  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, legacy_project_watch_low_priority  
-**Score:** 13 = relevance 9 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43107860/  
-**Takeaway:** BACKGROUND: Clinical outcome of oligometastatic disease (OMD) in non-small cell lung cancer (NSCLC) is superior compared to non-OMD. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 8. Clinical Periodontal Outcomes Following Deep Margin Elevation in Posterior Teeth: A Systematic Review and Meta-Analysis
-**Source:** Europe PMC  
-**Journal:** Cureus  
+**Journal:** JMIR cancer  
 **Study type:** Systematic review / meta-analysis  
 **Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 6 + evidence 6  
+**Score:** 18 = relevance 6 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43123128/  
+**Takeaway:** BACKGROUND: As axillary surgery becomes increasingly limited or omitted for selected patients with early breast cancer (EBC), accurately estimating the probability of nodal involvement may help inform these strategies. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Infectious Myelopathies.
+**Source:** PubMed  
+**Journal:** Continuum (Minneapolis, Minn.)  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 18 = relevance 16 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43122816/  
+**Takeaway:** OBJECTIVE: This article provides a framework to evaluate and treat infectious causes of spinal cord and peripheral nerve pathology, using time course, host factors including exposures and immune status, and the clinicoradiologic syndrome of spinal cord involvement to narrow the differential. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging
+**Source:** Europe PMC  
+**Journal:** PPR  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_pathology_research, digital_computational_pathology, guidelines_reviews_high_level_evidence  
+**Score:** 18 = relevance 16 + evidence 2  
+**Link:** https://doi.org/10.21203/rs.3.rs-11808478/v1  
 **Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** No abstract available in fetched metadata.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 125
-- Peer-reviewed pathology digest items: 3
-- GP-useful digest items: 2
-- Preprint watch items: 17
-- Watchlist items: 45
+- Total scored candidates: 144
+- Peer-reviewed pathology digest items: 6
+- GP-useful digest items: 3
+- Preprint watch items: 8
+- Watchlist items: 62
