@@ -1,6 +1,6 @@
-# Free Medical Events — 2026-12-02
+# Free Medical Events — 2026-12-03
 
-Scan health: **DEGRADED** · Sources 47/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -85,4 +85,4 @@ Registration link checked; availability may require login/JavaScript
 - news-ja-1: ok
 - news-ja-2: ok
 - Chula-Publisher-Discovery: ok
-- MOPH-Publisher-Discovery: ok
+- MOPH-Publisher-Discovery: degraded
