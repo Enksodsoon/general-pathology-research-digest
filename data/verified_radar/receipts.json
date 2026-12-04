@@ -790,6 +790,31 @@
         "registration_target": "https://bit.ly/bireme-2026-webinar-09",
         "discovered_by": "PAHO"
       }
+    },
+    "e9b0867b315ce146008e28b3": {
+      "fingerprint": "47b33e9ba6953a662d88a682",
+      "message_id": 443,
+      "telegram_date": 1796347296,
+      "acknowledged_at": "2026-12-04T01:21:36.570003+00:00",
+      "kind": "event",
+      "event": {
+        "id": "e9b0867b315ce146008e28b3",
+        "title": "Acute mesenteric ischaemia. Time is bowel.",
+        "source_url": "https://www.cirse.org/online/cirse-webinars/acute-mesenteric-ischaemia-time-is-bowel/",
+        "registration_url": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration",
+        "start_at": "2027-02-18T17:00:00+01:00",
+        "end_at": "2027-02-18T18:30:00+01:00",
+        "mode": "Online",
+        "language": "en",
+        "certificate": "Not stated",
+        "credits": "Not stated",
+        "fee": "Free attendance",
+        "date_evidence": "February 18, 2027, 17:00 – 18:30 ",
+        "verified_at": "2026-12-04T01:18:58.148127+00:00",
+        "registration_status": "Registration link checked; availability may require login/JavaScript",
+        "registration_target": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration",
+        "discovered_by": "CIRSE"
+      }
     }
   },
   "heartbeats": {
@@ -2262,17 +2287,24 @@
       "telegram_date": 1796263735,
       "acknowledged_at": "2026-12-03T02:08:55.930543+00:00",
       "kind": "heartbeat"
+    },
+    "status-47242324001": {
+      "fingerprint": "f691e72af8f2fd85e1a960e7",
+      "message_id": 444,
+      "telegram_date": 1796347298,
+      "acknowledged_at": "2026-12-04T01:21:38.149744+00:00",
+      "kind": "heartbeat"
     }
   },
   "last_run": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "health": "degraded",
-    "new_alerts": 0,
+    "new_alerts": 1,
     "pending_count": 0,
     "delivery_errors": 0,
-    "completed_at": "2026-12-03T02:08:55.934116+00:00",
-    "run_id": "47016968494",
-    "trigger": "schedule"
+    "completed_at": "2026-12-04T01:21:38.152839+00:00",
+    "run_id": "47242324001",
+    "trigger": "workflow_run"
   },
   "daily_attempts": {
     "2026-09-07": 3,
@@ -2362,6 +2394,7 @@
     "2026-11-30": 2,
     "2026-12-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-04": 1
   }
 }

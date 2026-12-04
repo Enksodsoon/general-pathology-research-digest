@@ -1,14 +1,8 @@
-# Free Medical Events — 2026-12-03
+# Free Medical Events — 2026-12-04
 
-Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 48/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
-
-## TheraSphere™ Y-90 in HCC: From evidence to precision treatment
-03 Dec 2026 23:00 ICT · Online · EN · Free attendance
-Certificate: Not stated | Credit: Not stated
-https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fy-90-in-hcc%2Fy90-registration
-Registration link checked; availability may require login/JavaScript
 
 ## ほっとピアセミナー開催のお知らせ (12/12)
 12 Dec 2026 11:00 ICT · Online · JA · Free attendance
@@ -34,12 +28,18 @@ Certificate: Not stated | Credit: Not stated
 https://us02web.zoom.us/webinar/register/WN_u_phv60TT164ReZktr6LGg
 Registration link checked; availability may require login/JavaScript
 
+## Acute mesenteric ischaemia. Time is bowel.
+18 Feb 2027 23:00 ICT · Online · EN · Free attendance
+Certificate: Not stated | Credit: Not stated
+https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration
+Registration link checked; availability may require login/JavaScript
+
 ## Source health
 
 - WHO: ok
 - CIRSE: ok
 - UNC-Lineberger: ok
-- ICIS: error — HTTPError: HTTP Error 403: Forbidden
+- ICIS: ok
 - ICUS: ok
 - IARS: ok
 - Global-Health-Network: ok
@@ -85,4 +85,4 @@ Registration link checked; availability may require login/JavaScript
 - news-ja-1: ok
 - news-ja-2: ok
 - Chula-Publisher-Discovery: ok
-- MOPH-Publisher-Discovery: degraded
+- MOPH-Publisher-Discovery: ok
