@@ -1,238 +1,250 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-04
+Date: 2026-12-06
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review.
+### 1. Delayed diagnosis of a symptomatic patient with metastatic nasopharyngeal squamous cell carcinoma and a 30-year history of smoking.
 **Source:** PubMed  
-**Journal:** Topics in stroke rehabilitation  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, pathology_quality_education_workflow, guidelines_reviews_high_level_evidence  
-**Score:** 25 = relevance 15 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131131/  
-**Takeaway:** BACKGROUND: Despite the widespread use of ankle-foot orthoses (AFOs) in stroke rehabilitation, no study has quantified the methodological and reporting quality of the research underpinning their prescription and application. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Journal of family medicine and primary care  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, cytopathology_small_biopsy, general_medical_gp_updates  
+**Score:** 23 = relevance 22 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43142049/  
+**Takeaway:** Head and neck malignancies, such as nasopharyngeal carcinoma (NPC), while rare, are prevalent among long-term cigarette smokers. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Molecular Arbitration by Targeted Next-Generation Sequencing in Diagnostically Discordant Metastatic Cancers.
-**Source:** PubMed  
-**Journal:** JCO global oncology  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, legacy_project_watch_low_priority  
-**Score:** 21 = relevance 17 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131491/  
-**Takeaway:** PURPOSE: Diagnostic resolution of metastatic malignancies relies on concordance between imaging and histopathology. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 3. Contextualizing Germline Findings in Children With Cancer Using Integrative Genomic Analyses and Phenotype Assessment.
-**Source:** PubMed  
-**Journal:** JCO precision oncology  
+### 2. Lot verification for point-of-care tests: a practical protocol for small studies.
+**Source:** Europe PMC  
+**Journal:** Clin Biochem  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131503/  
-**Takeaway:** PURPOSE: Over the past decade, Quebec (Canada) has progressively implemented paired tumor-germline sequencing in pediatric oncology through two precision research initiatives, preceding a province-wide mainstream clinical genomics program. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 15 = relevance 8 + evidence 7  
+**Link:** https://europepmc.org/article/MED/43139343  
+**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** No abstract available in fetched metadata.
 **Confidence:** Moderate
 
-### 4. Baicalin Nasal Irrigation Mitigates Allergic Rhinitis in Mice by Inhibiting Eosinophil Chemotaxis.
+### 3. Schwann cells in the human ovary: transcriptomic and histological characterization.
 **Source:** PubMed  
-**Journal:** International archives of allergy and immunology  
-**Study type:** Randomized clinical trial  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
+**Journal:** Reproductive biomedicine online  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology  
 **Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131032/  
-**Takeaway:** INTRODUCTION: Allergic rhinitis (AR) significantly impairs quality of life. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43142807/  
+**Takeaway:** RESEARCH QUESTION: Are Schwann cells present in the human ovary? Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 4. ALK and Pan-TRK Immunohistochemistry in Peripheral Neuroblastic Tumors: A Comparison of Clinicopathologic Associations.
+**Source:** Europe PMC  
+**Journal:** Pediatr Dev Pathol  
+**Study type:** im; journal article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 10 = relevance 12 + evidence -2  
+**Link:** https://europepmc.org/article/MED/43140292  
+**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** No abstract available in fetched metadata.
+**Confidence:** Low
+
+### 5. Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function.
+**Source:** PubMed  
+**Journal:** Biological psychiatry  
+**Study type:** Journal Article  
+**Matched profile:** surgical_pathology_updates, molecular_ihc_biomarkers  
+**Score:** 10 = relevance 10 + evidence 0  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143165/  
+**Takeaway:** BACKGROUND: 2-Arachidonoylglycerol (2-AG) is the most abundant endogenous cannabinoid in the brain and plays a critical role in maintaining brain homeostasis. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preclinical evidence; clinical applicability is uncertain.
 **Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. The Relationship Between Fatty Acid β-oxidation and Ferroptosis in Kidney Diseases: Mechanisms and Therapeutic Potential.
+### 1. Growth and intestinal responses to a water-soluble Macleaya cordata preparation in broilers reared on reused litter and challenged with a coccidial vaccine.
 **Source:** PubMed  
-**Journal:** International journal of medical sciences  
-**Study type:** Journal Article, Review  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 6 = relevance 4 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43129150/  
-**Takeaway:** Kidney diseases represent a critical global health challenge, yet no specific or satisfactory therapeutic options are currently available in clinical practice, contributing to rising prevalence and substantial economic burden, and the etiopathogenesis is still elusive. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 2. Potentially Toxic Elements in Rice-Based Agroecosystems of Bangladesh: Soil-to-Grain Transfer, Screening-Level Ecological and Human Health Risk.
-**Source:** PubMed  
-**Journal:** Biological trace element research  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43130658/  
-**Takeaway:** Potentially toxic elements (PTEs) in rice-based agroecosystems pose a growing threat to food safety and public health in Bangladesh, where rice is the principal dietary staple. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Sexually transmitted infections among U.S. active component service members, 2017-2025.
-**Source:** PubMed  
-**Journal:** MSMR  
+**Journal:** Poultry science  
 **Study type:** Journal Article  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131535/  
-**Takeaway:** Sexually transmitted infections (STIs) are leading reportable medical events that directly affect the operational readiness and long-term health of active component service members (ACSMs) in the U.S. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143082/  
+**Takeaway:** This study evaluated a water-soluble Macleaya cordata preparation (Sangrovit WS) in broilers exposed to reused litter and a coccidial vaccine challenge. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 2. Preferences regarding cardiopulmonary resuscitation in elderly patients hospitalized for decompensated heart failure: the PREFICTER multicenter study.
+**Source:** PubMed  
+**Journal:** European journal of internal medicine  
+**Study type:** Journal Article  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143440/  
+**Takeaway:** BACKGROUND AND OBJECTIVE: Studies on end-of-life preferences in patients with heart failure (HF) are scarce. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. The Potential Role of Turletricin (EL219), a Next-generation Polyene Antifungal, in the Current Antifungal Landscape.
+**Source:** PubMed  
+**Journal:** The Journal of infectious diseases  
+**Study type:** Journal Article  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143104/  
+**Takeaway:** Turletricin is a novel polyene antifungal which has been rationally designed for increased ergosterol binding compared to cholesterol, thereby reducing its potential for systemic adverse events (renal toxicity, electrolyte wasting, and infusion-related reactions), while retaining the broad-spectrum activity against yeasts, molds, and endemics, so typical of polyenes. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Preprints — not peer reviewed
-### 1. Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** general_pathology_research, laboratory_medicine_transfusion, legacy_project_watch_low_priority  
-**Score:** 14 = relevance 13 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.11.26.26368828  
-**Takeaway:** BackgroundArray-based methylation profiling with the Heidelberg classifier supports WHO-CNS5 classification of CNS tumors, but its substantial hands-on time, cost, centralized infrastructure and dependence on externally-hosted software limit broad implementation. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 2. Putative Causal Effects of Amyloid-β on GFAP: a Mendelian Randomization Study
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 11 = relevance 12 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.11.25.26368912  
-**Takeaway:** INTRODUCTIONGlial fibrillary acidic protein (GFAP) is a marker of astrocytic activation that correlates with cerebral Alzheimer disease (AD) pathology. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 3. Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 9 = relevance 5 + evidence 4  
-**Link:** https://doi.org/10.64898/2026.02.18.26346543  
-**Takeaway:** BACKGROUNDGenetic variant curation requires literature-guided comparison of variant prevalence in affected individuals versus healthy controls. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 4. Genome-wide meta-analysis of shingles identifies eight susceptibility loci implicating antigen presentation and interferon signaling
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 8 = relevance 5 + evidence 3  
-**Link:** https://doi.org/10.64898/2026.08.14.26360428  
-**Takeaway:** Shingles (herpes zoster), caused by reactivation of varicella zoster virus (VZV), affects about one third of people during their lifetime, and host genetics contribute to susceptibility. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 5. How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence
+### 1. Development and evaluation of machine learning models for classifying heart failure using clinical and demographic data in Sidama, Ethiopia
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** digital_computational_pathology, general_medical_gp_updates  
+**Score:** 14 = relevance 8 + evidence 6  
+**Link:** https://doi.org/10.64898/2026.11.26.26369031  
+**Takeaway:** Background and objectiveHeart failure (HF) is clinically heterogeneous and challenging to diagnose, particularly in settings with limited access to specialized investigations. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 2. SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** digital_computational_pathology, cytopathology_small_biopsy  
+**Score:** 12 = relevance 10 + evidence 2  
+**Link:** https://doi.org/10.64898/2026.11.26.26369019  
+**Takeaway:** BackgroundAlthough differential cell counts provide clinically actionable biomarkers of airway inflammation, labour intensity limits routine clinical use. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 3. Building AI Governance for a Moving Target: A Two-Year Academic Health System Experience
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** digital_computational_pathology, pathology_quality_education_workflow  
+**Score:** 8 = relevance 9 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.11.26.26369100  
+**Takeaway:** ObjectiveWe aim to describe the development, implementation, and early experience of a multidisciplinary, risk-stratification based artificial intelligence (AI) governance program within a large quaternary-care health system. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
+**Confidence:** Low
+
+### 4. Central Nervous System Complications of Invasive Group A Streptococcal Infection in Children: A UK National Cohort Study, 2022-2025
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** molecular_ihc_biomarkers  
+**Score:** 7 = relevance 6 + evidence 1  
+**Link:** https://doi.org/10.64898/2026.11.27.26369129  
+**Takeaway:** BackgroundCentral Nervous System (CNS) invasive Group A Streptococcal infection (iGAS) in children is uncommon but severe; the clinical spectrum during the iGAS resurgence post-COVID pandemic is poorly described. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. Improving Health Service Utilization Through Proactive Community Case Management in Cote d Ivoire: A Controlled Interrupted Time Series Analysis
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
 **Score:** 7 = relevance 8 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.11.25.26369001  
-**Takeaway:** Background and ObjectivesResearchers increasingly combine large language models (LLMs) to screen titles and abstracts, assuming that more models make screening safer. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://doi.org/10.64898/2026.11.26.26369076  
+**Takeaway:** IntroductionUse of reproductive, maternal, child and adult healthcare remains low in rural Cote dIvoire. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. A systematic review on the hybrid nanoparticle ICG-99mTc-nanocolloid; what impact has been achieved in 15 years of use?
+### 1. Is placental weight associated with adverse pregnancy outcomes and placental pathology? A systematic review and meta-analysis.
 **Source:** PubMed  
-**Journal:** European journal of nuclear medicine and molecular imaging  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
-**Score:** 24 = relevance 13 + evidence 11  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43130647/  
-**Takeaway:** PURPOSE: Nodal metastases strongly influence prognosis in solid tumors, yet 10-25% of clinically node-negative patients harbor occult micrometastases. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Placenta  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 28 = relevance 18 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43142849/  
+**Takeaway:** INTRODUCTION: The placenta is a vital part of pregnancy and placental weight (PW) is an easily obtained placental measure. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Real-world usage and guideline adherence of next-generation imaging in advanced prostate cancer.
+### 2. Integrated multi-omics identifies a liquid-liquid phase separation-based prognostic signature and reveals PDLIM7-mediated immunosuppression in lung adenocarcinoma.
 **Source:** PubMed  
-**Journal:** European journal of nuclear medicine and molecular imaging  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 24 = relevance 14 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43130631/  
-**Takeaway:** PURPOSE: Next-generation imaging (NGI), primarily prostate-specific membrane antigen PET/CT (PSMA PET/CT), is EAU recommended for staging advanced prostate cancer; yet real-world data on guideline-adherence and per-site detection yield of NGI vs. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. A Comparative Review of European and American Guidelines for Marker-Negative Intratesticular Lesions: One Testicular Mass, Two Pathways?
-**Source:** PubMed  
-**Journal:** Cureus  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 11 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43129845/  
-**Takeaway:** The management of a small intratesticular mass depends on whether it is genuinely indeterminate or suspicious for malignancy; normal serum tumour markers do not resolve that distinction. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. PD-L1 Expression in Cervical Carcinoma in a Nigerian Tertiary Hospital: A Five-Year Retrospective Immunohistochemical Study.
-**Source:** PubMed  
-**Journal:** Nigerian medical journal : journal of the Nigeria Medical Association  
+**Journal:** Translational cancer research  
 **Study type:** Journal Article  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 16 = relevance 14 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43129563/  
-**Takeaway:** BACKGROUND: Cervical cancer remains a leading cause of cancer death among women in sub-Saharan Africa, where radiotherapy and systemic therapy access is limited. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 5. Central nervous system sparganosis: A case series with molecular characterization and a systematic review.
-**Source:** PubMed  
-**Journal:** PLoS neglected tropical diseases  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 13 = relevance 5 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43131312/  
-**Takeaway:** BACKGROUND: Central nervous system (CNS) sparganosis is a rare neuroparasitic infection caused by plerocercoid larvae of Spirometra species and may mimic neoplastic, infectious, or inflammatory neurological disorders. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 6. Population and natural-cohort evidence that myeloperoxidase inhibition lowers dementia mortality and Alzheimer's disease incidence: a hydrogen peroxide-targeted, haematologically enabled dapsone strategy.
-**Source:** PubMed  
-**Journal:** Naunyn-Schmiedeberg's archives of pharmacology  
-**Study type:** Randomized clinical trial  
-**Matched profile:** cytopathology_small_biopsy  
-**Score:** 13 = relevance 5 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43130612/  
-**Takeaway:** Reactive astrocytes that overproduce hydrogen peroxide (H2O2) via monoamine oxidase B drive the Alzheimer's disease (AD) cascade, yet no therapy has converted this mechanism into cognitive recovery. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 7. Clinical prognostic impact of long noncoding RNA in cholangiocarcinoma: a systematic review and meta-analysis
-**Source:** Europe PMC  
-**Journal:** Front Oncol  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 6 + evidence 6  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Moderate
-
-### 8. Scoping Review of Paediatric Population Pharmacokinetic Models of Midazolam.
-**Source:** PubMed  
-**Journal:** Clinical pharmacokinetics  
-**Study type:** Guideline / recommendation  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 11 = relevance 5 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43130889/  
-**Takeaway:** BACKGROUND AND OBJECTIVE: Midazolam is widely used for paediatric sedation and seizure management, yet dosing remains empirical due to substantial pharmacokinetic variability across developmental stages. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, novel_treatment_pathology_linked  
+**Score:** 18 = relevance 16 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43141084/  
+**Takeaway:** BACKGROUND: Liquid-liquid phase separation (LLPS) is critically involved in tumor progression and immune microenvironment remodeling. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
+
+### 3. Convergence without equivalence: molecular links between radioiodine refractoriness in differentiated thyroid cancer and cervical nodal metastasis in papillary thyroid carcinoma.
+**Source:** PubMed  
+**Journal:** Medical oncology (Northwood, London, England)  
+**Study type:** Cohort study  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 17 = relevance 13 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43142563/  
+**Takeaway:** RAIR-DTC and cervical lymph node metastasis may coexist, but neither implies the other. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 4. Intraosseous xanthoma of the jaws and craniofacial bones: a systematic review of clinicopathological features and treatment outcomes.
+**Source:** PubMed  
+**Journal:** Oral surgery, oral medicine, oral pathology and oral radiology  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 17 = relevance 11 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143430/  
+**Takeaway:** BACKGROUND: Intraosseous xanthoma is a rare benign lesion characterized by collections of lipid-laden histiocytes within bone. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. Laboratory testing and interpretation of pathogen next-generation sequencing for respiratory tract infections: a 2026 modified Delphi expert consensus from China.
+**Source:** PubMed  
+**Journal:** Journal of thoracic disease  
+**Study type:** Guideline / recommendation  
+**Matched profile:** molecular_ihc_biomarkers, laboratory_medicine_transfusion, pathology_quality_education_workflow  
+**Score:** 17 = relevance 15 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43141720/  
+**Takeaway:** BACKGROUND: Metagenomic next-generation sequencing (mNGS) and targeted next-generation sequencing (tNGS) are increasingly used to investigate respiratory tract infections. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Correlation analysis of free fatty acid profiles and microbial community succession in traditional fermented mare and camel milk from Xinjiang, and screening and identification of lipase-producing lactic acid bacteria.
+**Source:** PubMed  
+**Journal:** Food research international (Ottawa, Ont.)  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy, general_medical_gp_updates  
+**Score:** 16 = relevance 14 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143359/  
+**Takeaway:** Traditional fermented mare and camel milk harbor complex microbial communities that drive lipid changes during spontaneous fermentation. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Standardization of real time Polymerase Chain Reaction (PCR) against multiplex PCR via FilmArray to detect colistin and carbapenem resistant Enterobacterales genes amongst septicemic patients for developing countries.
+**Source:** PubMed  
+**Journal:** Journal of microbiology, immunology, and infection = Wei mian yu gan ran za zhi  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 16 = relevance 12 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43143476/  
+**Takeaway:** BACKGROUND & PURPOSE: The rapid and accurate diagnosis of anti microbial resistance cases is always a challenging task for developing countries. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, novel_treatment_pathology_linked, legacy_project_watch_low_priority  
+**Score:** 16 = relevance 13 + evidence 3  
+**Link:** https://doi.org/10.64898/2026.11.20.26368610  
+**Takeaway:** BackgroundIn randomized trials, first-line immune checkpoint inhibitor (ICI)-based therapy has shown excess early mortality versus chemotherapy- or targeted therapy-containing regimens. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
 
 
 ## Pipeline QA
-- Total scored candidates: 135
-- Peer-reviewed pathology digest items: 4
+- Total scored candidates: 143
+- Peer-reviewed pathology digest items: 5
 - GP-useful digest items: 3
-- Preprint watch items: 15
-- Watchlist items: 48
+- Preprint watch items: 9
+- Watchlist items: 59
