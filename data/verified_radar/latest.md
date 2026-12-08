@@ -1,8 +1,14 @@
-# Free Medical Events — 2026-12-07
+# Free Medical Events — 2026-12-08
 
-Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 47/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
+
+## FDI World Dental Federation
+11 Dec 2026 19:00 ICT · Online · EN · Free attendance
+Certificate: Not stated | Credit: Not stated
+https://www.dental-tribune.com/account/register/
+Registration link checked; availability may require login/JavaScript
 
 ## ほっとピアセミナー開催のお知らせ (12/12)
 12 Dec 2026 11:00 ICT · Online · JA · Free attendance
@@ -28,6 +34,12 @@ Certificate: Not stated | Credit: Not stated
 https://us02web.zoom.us/webinar/register/WN_u_phv60TT164ReZktr6LGg
 Registration link checked; availability may require login/JavaScript
 
+## ほっとピアセミナー開催のお知らせ (1/30)
+30 Jan 2027 11:00 ICT · Online · JA · Free attendance
+Certificate: Not stated | Credit: Not stated
+https://forms.gle/VBKzwMvbG7kHn7j46
+Registration link checked; availability may require login/JavaScript
+
 ## Acute mesenteric ischaemia. Time is bowel.
 18 Feb 2027 23:00 ICT · Online · EN · Free attendance
 Certificate: Not stated | Credit: Not stated
@@ -47,7 +59,7 @@ Registration link checked; availability may require login/JavaScript
 - NIH-VideoCast: ok
 - CDC-COCA: ok
 - Chula-Hospital: degraded — Partial official alternative; original publisher remains unverified
-- Siriraj-Conference: error — TimeoutError: The read operation timed out
+- Siriraj-Conference: ok
 - Ramathibodi: ok
 - Thai-CME: ok
 - Thai-MOPH: error — HTTPError: HTTP Error 403: Forbidden

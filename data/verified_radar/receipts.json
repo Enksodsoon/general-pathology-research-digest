@@ -815,6 +815,56 @@
         "registration_target": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration",
         "discovered_by": "CIRSE"
       }
+    },
+    "986db5ab05dbd28819c48879": {
+      "fingerprint": "97eb8c55d29f1e3e85157456",
+      "message_id": 456,
+      "telegram_date": 1796727916,
+      "acknowledged_at": "2026-12-08T11:05:16.754794+00:00",
+      "kind": "event",
+      "event": {
+        "id": "986db5ab05dbd28819c48879",
+        "title": "FDI World Dental Federation",
+        "source_url": "https://www.dental-tribune.com/c/fdi-world-dental-federation/news/oral-health-and-systemic-disease-fdi-webinar-on-advancing-a-whole-body-approach-to-healthcare/",
+        "registration_url": "https://www.dental-tribune.com/account/register/",
+        "start_at": "2026-12-11T07:00:00-05:00",
+        "end_at": null,
+        "mode": "Online",
+        "language": "en",
+        "certificate": "Not stated",
+        "credits": "Not stated",
+        "fee": "Free attendance",
+        "date_evidence": "11 December 2026\n7:00 am",
+        "verified_at": "2026-12-08T11:02:28.841039+00:00",
+        "registration_status": "Registration link checked; availability may require login/JavaScript",
+        "registration_target": "https://www.dental-tribune.com/account/register/",
+        "discovered_by": "web-en-1"
+      }
+    },
+    "d3e9ca7f5978f1833393d843": {
+      "fingerprint": "0af8a3279f0618145f740350",
+      "message_id": 457,
+      "telegram_date": 1796727918,
+      "acknowledged_at": "2026-12-08T11:05:18.336232+00:00",
+      "kind": "event",
+      "event": {
+        "id": "d3e9ca7f5978f1833393d843",
+        "title": "ほっとピアセミナー開催のお知らせ (1/30)",
+        "source_url": "https://www.asahikawa-med.ac.jp/hospital/event/single/post_281.html",
+        "registration_url": "https://forms.gle/VBKzwMvbG7kHn7j46",
+        "start_at": "2027-01-30T13:00:00+09:00",
+        "end_at": "2027-01-30T13:30:00+09:00",
+        "mode": "Online",
+        "language": "ja",
+        "certificate": "Not stated",
+        "credits": "Not stated",
+        "fee": "Free attendance",
+        "date_evidence": "2027年1月30日(土)13:00~13:30\n",
+        "verified_at": "2026-12-08T11:02:28.841039+00:00",
+        "registration_status": "Registration link checked; availability may require login/JavaScript",
+        "registration_target": "https://forms.gle/VBKzwMvbG7kHn7j46",
+        "discovered_by": "Asahikawa-Medical"
+      }
     }
   },
   "heartbeats": {
@@ -2350,17 +2400,24 @@
       "telegram_date": 1796649370,
       "acknowledged_at": "2026-12-07T13:16:10.492912+00:00",
       "kind": "heartbeat"
+    },
+    "status-48045723262": {
+      "fingerprint": "e5306f52253f9d66f9bb6af9",
+      "message_id": 458,
+      "telegram_date": 1796727919,
+      "acknowledged_at": "2026-12-08T11:05:19.928806+00:00",
+      "kind": "heartbeat"
     }
   },
   "last_run": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "health": "degraded",
-    "new_alerts": 0,
+    "new_alerts": 2,
     "pending_count": 0,
     "delivery_errors": 0,
-    "completed_at": "2026-12-07T13:16:10.497523+00:00",
-    "run_id": "47828140730",
-    "trigger": "schedule"
+    "completed_at": "2026-12-08T11:05:19.934397+00:00",
+    "run_id": "48045723262",
+    "trigger": "workflow_run"
   },
   "daily_attempts": {
     "2026-09-07": 3,
@@ -2454,6 +2511,7 @@
     "2026-12-04": 3,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 1
   }
 }
