@@ -1,6 +1,6 @@
-# Free Medical Events — 2026-12-08
+# Free Medical Events — 2026-12-09
 
-Scan health: **DEGRADED** · Sources 47/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -16,22 +16,10 @@ Certificate: Not stated | Credit: Not stated
 https://forms.gle/VzE4kjb51jFSbBrq6
 Registration link checked; availability may require login/JavaScript
 
-## 緩和ケアにおける支持療法の基本―症状を和らげつつ、薬を増やしすぎないために―
-16 Dec 2026 15:30 ICT · Online · JA · Free attendance
-Certificate: Not stated | Credit: Not stated
-https://us02web.zoom.us/webinar/register/WN_MXzVnPhpSsKfksNKzD7xmg
-Registration link checked; availability may require login/JavaScript
-
 ## Portovenous interventions
 17 Dec 2026 23:00 ICT · Online · EN · Free attendance
 Certificate: Not stated | Credit: CME/CPD offered; eligibility must be checked
 https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fportv26%2Fportv26-registration
-Registration link checked; availability may require login/JavaScript
-
-## がん患者家族のケア―多様な家族のニーズを理解し支える―
-20 Jan 2027 15:30 ICT · Online · JA · Free attendance
-Certificate: Not stated | Credit: Not stated
-https://us02web.zoom.us/webinar/register/WN_u_phv60TT164ReZktr6LGg
 Registration link checked; availability may require login/JavaScript
 
 ## ほっとピアセミナー開催のお知らせ (1/30)
@@ -65,7 +53,7 @@ Registration link checked; availability may require login/JavaScript
 - Thai-MOPH: error — HTTPError: HTTP Error 403: Forbidden
 - CIM-Discovery: ok
 - Medtec-Japan: ok
-- NCC-Supportive-Care: ok
+- NCC-Supportive-Care: error — HTTPError: HTTP Error 404: Not Found
 - AMED: ok
 - Japan-Medical-Association: ok
 - JIHS: ok
