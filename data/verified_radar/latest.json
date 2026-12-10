@@ -1,23 +1,30 @@
 {
   "version": 3,
-  "created_at": "2026-12-10T14:33:58.319647+00:00",
+  "created_at": "2026-12-10T18:01:29.914748+00:00",
   "health": "degraded",
-  "sources_ok": 47,
+  "sources_ok": 40,
   "sources_total": 50,
   "language_sources_ok": {
-    "en": 19,
-    "th": 14,
-    "ja": 14
+    "en": 16,
+    "th": 12,
+    "ja": 12
   },
-  "page_errors": 28,
-  "rejected_count": 187,
+  "page_errors": 31,
+  "rejected_count": 184,
   "verification": "matches",
   "source_warnings": [
+    "ICIS",
     "Chula-Hospital",
     "Thai-MOPH",
-    "NCC-Supportive-Care"
+    "NCC-Supportive-Care",
+    "web-en-2",
+    "web-th-5",
+    "web-ja-1",
+    "web-ja-4",
+    "news-en-2",
+    "news-th-1"
   ],
-  "links_discovered": 265,
+  "links_discovered": 259,
   "pages_checked": 220,
   "events": [
     {
@@ -33,7 +40,7 @@
       "credits": "Not stated",
       "fee": "Free attendance",
       "date_evidence": "11 December 2026\n7:00 am",
-      "verified_at": "2026-12-10T14:33:58.319647+00:00",
+      "verified_at": "2026-12-10T18:01:29.914748+00:00",
       "registration_status": "Registration link checked; availability may require login/JavaScript",
       "registration_target": "https://www.dental-tribune.com/account/register/",
       "discovered_by": "web-en-1"
@@ -51,7 +58,7 @@
       "credits": "Not stated",
       "fee": "Free attendance",
       "date_evidence": "2026年12月12日(土)13:00~13:30\n",
-      "verified_at": "2026-12-10T14:33:58.319647+00:00",
+      "verified_at": "2026-12-10T18:01:29.914748+00:00",
       "registration_status": "Registration link checked; availability may require login/JavaScript",
       "registration_target": "https://forms.gle/VzE4kjb51jFSbBrq6",
       "discovered_by": "Asahikawa-Medical"
@@ -69,7 +76,7 @@
       "credits": "CME/CPD offered; eligibility must be checked",
       "fee": "Free attendance",
       "date_evidence": "December 17, 2026, 17:00 – 18:30 ",
-      "verified_at": "2026-12-10T14:33:58.319647+00:00",
+      "verified_at": "2026-12-10T18:01:29.914748+00:00",
       "registration_status": "Registration link checked; availability may require login/JavaScript",
       "registration_target": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fportv26%2Fportv26-registration",
       "discovered_by": "CIRSE"
@@ -87,7 +94,7 @@
       "credits": "Not stated",
       "fee": "Free attendance",
       "date_evidence": "2027年1月30日(土)13:00~13:30\n",
-      "verified_at": "2026-12-10T14:33:58.319647+00:00",
+      "verified_at": "2026-12-10T18:01:29.914748+00:00",
       "registration_status": "Registration link checked; availability may require login/JavaScript",
       "registration_target": "https://forms.gle/VBKzwMvbG7kHn7j46",
       "discovered_by": "Asahikawa-Medical"
@@ -105,7 +112,7 @@
       "credits": "Not stated",
       "fee": "Free attendance",
       "date_evidence": "February 18, 2027, 17:00 – 18:30 ",
-      "verified_at": "2026-12-10T14:33:58.319647+00:00",
+      "verified_at": "2026-12-10T18:01:29.914748+00:00",
       "registration_status": "Registration link checked; availability may require login/JavaScript",
       "registration_target": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration",
       "discovered_by": "CIRSE"
@@ -117,13 +124,13 @@
       "language": "en",
       "url": "https://www.who.int/news-room/events",
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "kind": "landing",
       "search_outcome": "not-applicable",
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.22
+      "seconds": 0.54
     },
     {
       "id": "CIRSE",
@@ -136,7 +143,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 2.7
+      "seconds": 1.93
     },
     {
       "id": "UNC-Lineberger",
@@ -149,20 +156,14 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.32
+      "seconds": 0.46
     },
     {
       "id": "ICIS",
       "language": "en",
       "url": "https://icimagingsociety.org.uk/events-archive/",
-      "status": "ok",
-      "candidates": 1,
-      "kind": "landing",
-      "search_outcome": "not-applicable",
-      "raw_results": 0,
-      "irrelevant_results_dropped": 0,
-      "decode_errors": 0,
-      "seconds": 0.42
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "ICUS",
@@ -175,7 +176,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.73
+      "seconds": 1.03
     },
     {
       "id": "IARS",
@@ -188,7 +189,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.17
+      "seconds": 2.49
     },
     {
       "id": "Global-Health-Network",
@@ -201,7 +202,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.18
+      "seconds": 1.66
     },
     {
       "id": "PAHO",
@@ -214,7 +215,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 3.36
+      "seconds": 0.43
     },
     {
       "id": "NIH-VideoCast",
@@ -227,7 +228,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.06
+      "seconds": 0.07
     },
     {
       "id": "CDC-COCA",
@@ -240,7 +241,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.86
+      "seconds": 0.1
     },
     {
       "id": "Chula-Hospital",
@@ -253,7 +254,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 2.64,
+      "seconds": 3.3,
       "fallback_used": true,
       "primary_url": "https://kcmh.chulalongkornhospital.go.th/",
       "fallback_note": "Partial official alternative; original publisher remains unverified",
@@ -276,7 +277,7 @@
           "raw_results": 0,
           "irrelevant_results_dropped": 0,
           "decode_errors": 0,
-          "seconds": 2.64
+          "seconds": 3.3
         }
       ]
     },
@@ -291,7 +292,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.26
+      "seconds": 1.64
     },
     {
       "id": "Ramathibodi",
@@ -304,7 +305,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.21
+      "seconds": 1.66
     },
     {
       "id": "Thai-CME",
@@ -317,7 +318,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 10.19
+      "seconds": 5.35
     },
     {
       "id": "Thai-MOPH",
@@ -353,7 +354,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 10.17
+      "seconds": 4.76
     },
     {
       "id": "Medtec-Japan",
@@ -366,7 +367,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.76
+      "seconds": 0.78
     },
     {
       "id": "NCC-Supportive-Care",
@@ -386,7 +387,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.49
+      "seconds": 0.94
     },
     {
       "id": "Japan-Medical-Association",
@@ -399,7 +400,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.62
+      "seconds": 0.82
     },
     {
       "id": "JIHS",
@@ -412,7 +413,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.17
+      "seconds": 1.44
     },
     {
       "id": "web-en-1",
@@ -422,23 +423,23 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 16,
-      "irrelevant_results_dropped": 12,
+      "raw_results": 17,
+      "irrelevant_results_dropped": 13,
       "decode_errors": 0,
-      "seconds": 8.07
+      "seconds": 16.95
     },
     {
       "id": "web-en-2",
       "language": "en",
       "url": "https://news.google.com/rss/search?q=free+clinical+seminar+online+certificate+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "candidates": 2,
+      "status": "degraded",
+      "candidates": 1,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 13,
-      "irrelevant_results_dropped": 11,
-      "decode_errors": 0,
-      "seconds": 5.12
+      "raw_results": 15,
+      "irrelevant_results_dropped": 13,
+      "decode_errors": 1,
+      "seconds": 12.19
     },
     {
       "id": "web-en-3",
@@ -451,7 +452,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.27
+      "seconds": 1.73
     },
     {
       "id": "web-en-4",
@@ -464,7 +465,7 @@
       "raw_results": 1,
       "irrelevant_results_dropped": 1,
       "decode_errors": 0,
-      "seconds": 0.29
+      "seconds": 2.17
     },
     {
       "id": "web-en-5",
@@ -474,10 +475,10 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 14,
-      "irrelevant_results_dropped": 10,
+      "raw_results": 9,
+      "irrelevant_results_dropped": 5,
       "decode_errors": 0,
-      "seconds": 13.74
+      "seconds": 27.88
     },
     {
       "id": "web-en-6",
@@ -487,10 +488,10 @@
       "candidates": 2,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 35,
-      "irrelevant_results_dropped": 33,
+      "raw_results": 36,
+      "irrelevant_results_dropped": 34,
       "decode_errors": 0,
-      "seconds": 9.32
+      "seconds": 15.97
     },
     {
       "id": "web-th-1",
@@ -503,7 +504,7 @@
       "raw_results": 11,
       "irrelevant_results_dropped": 9,
       "decode_errors": 0,
-      "seconds": 11.64
+      "seconds": 19.3
     },
     {
       "id": "web-th-2",
@@ -516,7 +517,7 @@
       "raw_results": 2,
       "irrelevant_results_dropped": 2,
       "decode_errors": 0,
-      "seconds": 0.45
+      "seconds": 1.67
     },
     {
       "id": "web-th-3",
@@ -529,7 +530,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.57
+      "seconds": 0.2
     },
     {
       "id": "web-th-4",
@@ -542,20 +543,20 @@
       "raw_results": 12,
       "irrelevant_results_dropped": 12,
       "decode_errors": 0,
-      "seconds": 0.56
+      "seconds": 0.26
     },
     {
       "id": "web-th-5",
       "language": "th",
       "url": "https://news.google.com/rss/search?q=site%3Aac.th+%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C+%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1+%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%88%E0%B9%88%E0%B8%B2%E0%B8%A2+when%3A30d&hl=th&gl=TH&ceid=TH%3Ath",
-      "status": "ok",
-      "candidates": 3,
+      "status": "degraded",
+      "candidates": 2,
       "kind": "search",
       "search_outcome": "matches",
       "raw_results": 30,
       "irrelevant_results_dropped": 26,
-      "decode_errors": 0,
-      "seconds": 17.05
+      "decode_errors": 1,
+      "seconds": 27.82
     },
     {
       "id": "web-th-6",
@@ -568,20 +569,20 @@
       "raw_results": 100,
       "irrelevant_results_dropped": 100,
       "decode_errors": 0,
-      "seconds": 1.31
+      "seconds": 0.87
     },
     {
       "id": "web-ja-1",
       "language": "ja",
       "url": "https://news.google.com/rss/search?q=%E5%8C%BB%E7%99%82+%E7%84%A1%E6%96%99+%E3%82%A6%E3%82%A7%E3%83%93%E3%83%8A%E3%83%BC+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "status": "ok",
-      "candidates": 3,
+      "status": "degraded",
+      "candidates": 2,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 22,
-      "irrelevant_results_dropped": 18,
-      "decode_errors": 0,
-      "seconds": 17.86
+      "raw_results": 42,
+      "irrelevant_results_dropped": 39,
+      "decode_errors": 1,
+      "seconds": 26.74
     },
     {
       "id": "web-ja-2",
@@ -591,10 +592,10 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 21,
-      "irrelevant_results_dropped": 17,
+      "raw_results": 35,
+      "irrelevant_results_dropped": 31,
       "decode_errors": 0,
-      "seconds": 17.79
+      "seconds": 26.31
     },
     {
       "id": "web-ja-3",
@@ -607,20 +608,20 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.26
+      "seconds": 1.75
     },
     {
       "id": "web-ja-4",
       "language": "ja",
       "url": "https://news.google.com/rss/search?q=%E8%87%A8%E5%BA%8A+%E7%84%A1%E6%96%99+%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC+when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "status": "ok",
-      "candidates": 3,
+      "status": "degraded",
+      "candidates": 2,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 5,
-      "irrelevant_results_dropped": 1,
-      "decode_errors": 0,
-      "seconds": 16.32
+      "raw_results": 10,
+      "irrelevant_results_dropped": 6,
+      "decode_errors": 1,
+      "seconds": 21.95
     },
     {
       "id": "web-ja-5",
@@ -633,7 +634,7 @@
       "raw_results": 7,
       "irrelevant_results_dropped": 4,
       "decode_errors": 0,
-      "seconds": 16.58
+      "seconds": 27.04
     },
     {
       "id": "web-ja-6",
@@ -643,10 +644,10 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 18,
-      "irrelevant_results_dropped": 14,
+      "raw_results": 9,
+      "irrelevant_results_dropped": 5,
       "decode_errors": 0,
-      "seconds": 16.56
+      "seconds": 23.91
     },
     {
       "id": "UNC-Event-API",
@@ -659,7 +660,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.9
+      "seconds": 0.04
     },
     {
       "id": "Asahikawa-Medical",
@@ -672,7 +673,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 1.35
+      "seconds": 1.59
     },
     {
       "id": "Sapporo-Medical",
@@ -685,7 +686,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.93
+      "seconds": 0.78
     },
     {
       "id": "news-en-1",
@@ -695,36 +696,30 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 16,
-      "irrelevant_results_dropped": 12,
+      "raw_results": 17,
+      "irrelevant_results_dropped": 13,
       "decode_errors": 0,
-      "seconds": 18.46
+      "seconds": 24.63
     },
     {
       "id": "news-en-2",
       "language": "en",
       "url": "https://news.google.com/rss/search?q=free+healthcare+seminar+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "candidates": 3,
+      "status": "degraded",
+      "candidates": 2,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 8,
-      "irrelevant_results_dropped": 4,
-      "decode_errors": 0,
-      "seconds": 19.05
+      "raw_results": 4,
+      "irrelevant_results_dropped": 0,
+      "decode_errors": 1,
+      "seconds": 23.07
     },
     {
       "id": "news-th-1",
       "language": "th",
       "url": "https://news.google.com/rss/search?q=%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C+%E0%B8%9F%E0%B8%A3%E0%B8%B5+%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1+when%3A30d&hl=th&gl=TH&ceid=TH%3Ath",
-      "status": "ok",
-      "candidates": 2,
-      "kind": "search",
-      "search_outcome": "matches",
-      "raw_results": 6,
-      "irrelevant_results_dropped": 4,
-      "decode_errors": 0,
-      "seconds": 11.83
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "news-th-2",
@@ -737,7 +732,7 @@
       "raw_results": 6,
       "irrelevant_results_dropped": 5,
       "decode_errors": 0,
-      "seconds": 5.9
+      "seconds": 7.52
     },
     {
       "id": "news-ja-1",
@@ -750,7 +745,7 @@
       "raw_results": 14,
       "irrelevant_results_dropped": 10,
       "decode_errors": 0,
-      "seconds": 14.86
+      "seconds": 26.82
     },
     {
       "id": "news-ja-2",
@@ -760,10 +755,10 @@
       "candidates": 3,
       "kind": "search",
       "search_outcome": "matches",
-      "raw_results": 11,
-      "irrelevant_results_dropped": 7,
+      "raw_results": 12,
+      "irrelevant_results_dropped": 8,
       "decode_errors": 0,
-      "seconds": 15.49
+      "seconds": 21.06
     },
     {
       "id": "Chula-Publisher-Discovery",
@@ -776,7 +771,7 @@
       "raw_results": 0,
       "irrelevant_results_dropped": 0,
       "decode_errors": 0,
-      "seconds": 0.19
+      "seconds": 0.18
     },
     {
       "id": "MOPH-Publisher-Discovery",
@@ -789,7 +784,7 @@
       "raw_results": 23,
       "irrelevant_results_dropped": 22,
       "decode_errors": 0,
-      "seconds": 7.09
+      "seconds": 8.58
     }
   ],
   "pages": [
@@ -810,18 +805,18 @@
       "language": "th"
     },
     {
-      "url": "https://dt.mahidol.ac.th/news/thesis-20261209-2/",
-      "status": "rejected",
-      "reasons": [
-        "missing-event-heading"
-      ],
-      "language": "th"
-    },
-    {
       "url": "http://eepurl.com/da8C1r",
       "status": "rejected",
       "reasons": [
         "missing-event-heading"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://finance.yahoo.com/healthcare/articles/si-bone-present-piper-sandler-210900500.html",
+      "status": "rejected",
+      "reasons": [
+        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -850,14 +845,6 @@
       "language": "en"
     },
     {
-      "url": "https://icimagingsociety.org.uk/events-archive/",
-      "status": "rejected",
-      "reasons": [
-        "missing-event-heading"
-      ],
-      "language": "en"
-    },
-    {
       "url": "https://icus-society.org/event/ceus-in-small-organs-and-superficial-tissues/",
       "status": "rejected",
       "reasons": [
@@ -874,14 +861,6 @@
       "language": "en"
     },
     {
-      "url": "https://kewaneevoice.com/health-roundup-wic-info-mental-health-services-and-cpr-training/",
-      "status": "rejected",
-      "reasons": [
-        "missing-event-heading"
-      ],
-      "language": "en"
-    },
-    {
       "url": "https://kyokuhp.jihs.go.jp/activity/internal/event/2026/20260917093229.html",
       "status": "rejected",
       "reasons": [
@@ -890,26 +869,10 @@
       "language": "ja"
     },
     {
-      "url": "https://leadership.ng/fg-reaffirms-commitment-to-specialist-medical-training-health-workforce-retention/",
-      "status": "rejected",
-      "reasons": [
-        "missing-event-heading"
-      ],
-      "language": "en"
-    },
-    {
       "url": "https://library.cirse.org/webinars/",
       "status": "rejected",
       "reasons": [
         "missing-event-heading"
-      ],
-      "language": "en"
-    },
-    {
-      "url": "https://lovinmalta.com/lifestyle/health/listen-to-your-gut-crihm-to-host-free-bowel-cancer-awareness-seminar-in-malta/",
-      "status": "rejected",
-      "reasons": [
-        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -952,12 +915,28 @@
       "language": "ja"
     },
     {
+      "url": "https://news.livedoor.com/pr_topics/detail/33018367/",
+      "status": "rejected",
+      "reasons": [
+        "date-or-timezone-unverified"
+      ],
+      "language": "ja"
+    },
+    {
       "url": "https://newscast.jp/smart/news/4620167",
       "status": "rejected",
       "reasons": [
         "missing-event-heading"
       ],
       "language": "ja"
+    },
+    {
+      "url": "https://ohsonline.com/articles/2026/11/16/miosha-awards-$900000-for-free-worker-safety-training-across-michigan.aspx",
+      "status": "rejected",
+      "reasons": [
+        "missing-event-heading"
+      ],
+      "language": "en"
     },
     {
       "url": "https://prtimes.jp/main/html/rd/p/000000078.000014570.html",
@@ -1058,14 +1037,6 @@
       "language": "ja"
     },
     {
-      "url": "https://www.city.seki.lg.jp/0000023642.html",
-      "status": "rejected",
-      "reasons": [
-        "date-or-timezone-unverified"
-      ],
-      "language": "ja"
-    },
-    {
       "url": "https://www.dental-tribune.com/c/fdi-world-dental-federation/news/oral-health-and-systemic-disease-fdi-webinar-on-advancing-a-whole-body-approach-to-healthcare/",
       "status": "accepted",
       "reasons": [],
@@ -1076,14 +1047,6 @@
       "status": "rejected",
       "reasons": [
         "date-or-timezone-unverified"
-      ],
-      "language": "en"
-    },
-    {
-      "url": "https://www.fox5atlanta.com/news/free-healthcare-training-opens-some-atlanta-beltline-residents",
-      "status": "rejected",
-      "reasons": [
-        "past-event"
       ],
       "language": "en"
     },
@@ -1145,7 +1108,7 @@
       "url": "https://www.newsbreak.com/massachusetts-daily-brief-373341895/5013766861859-free-virtual-training-on-community-environmental-health-nov-18",
       "status": "rejected",
       "reasons": [
-        "past-event"
+        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -1164,14 +1127,6 @@
         "missing-event-heading"
       ],
       "language": "th"
-    },
-    {
-      "url": "https://www.scenemag.co.uk/award-winning-trans-healthcare-training-made-free-to-all-uk-medical-students-for-trans-awareness-week/",
-      "status": "rejected",
-      "reasons": [
-        "date-or-timezone-unverified"
-      ],
-      "language": "en"
     },
     {
       "url": "https://www.unc.edu/events/",
@@ -1210,6 +1165,14 @@
         "date-or-timezone-unverified"
       ],
       "language": "th"
+    },
+    {
+      "url": "https://finance.yahoo.com/healthcare/articles/zoetis-participate-piper-sandler-38th-123000877.html",
+      "status": "rejected",
+      "reasons": [
+        "date-or-timezone-unverified"
+      ],
+      "language": "en"
     },
     {
       "url": "https://globalhealthtrainingcentre.tghn.org/webinars/certificates-attendance/",
@@ -1268,7 +1231,7 @@
       "language": "ja"
     },
     {
-      "url": "https://newscast.jp/smart/news/8048182",
+      "url": "https://newscast.jp/smart/news/6240441",
       "status": "rejected",
       "reasons": [
         "missing-event-heading"
@@ -1327,7 +1290,7 @@
       "url": "https://www.paho.org/en/events/good-governance-practices-crvs-0",
       "status": "rejected",
       "reasons": [
-        "free-attendance-unverified"
+        "past-event"
       ],
       "language": "en"
     },
@@ -1404,7 +1367,7 @@
       "language": "ja"
     },
     {
-      "url": "https://prtimes.jp/main/html/rd/p/000000083.000105083.html",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000126973.html",
       "status": "rejected",
       "reasons": [
         "date-or-timezone-unverified"
@@ -1470,10 +1433,10 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/10/default-calendar/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets",
+      "url": "https://www.who.int/news-room/events/detail/2026/10/02/default-calendar/help-identify-the-signals-of-change-that-will-shape-srhr-over-the-next-decade",
       "status": "rejected",
       "reasons": [
-        "past-event"
+        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -1526,7 +1489,7 @@
       "language": "ja"
     },
     {
-      "url": "https://prtimes.jp/main/html/rd/p/000000020.000126973.html",
+      "url": "https://prtimes.jp/main/html/rd/p/000000081.000014570.html",
       "status": "rejected",
       "reasons": [
         "date-or-timezone-unverified"
@@ -1594,10 +1557,10 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/webinar--measuring-health-services-outcomes-in-humanitarian-settings",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/stateofhealthfinancingprelaunch",
       "status": "rejected",
       "reasons": [
-        "free-attendance-unverified"
+        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -1642,7 +1605,7 @@
       "language": "ja"
     },
     {
-      "url": "https://prtimes.jp/main/html/rd/p/000000081.000014570.html",
+      "url": "https://prtimes.jp/main/html/rd/p/000000392.000078896.html",
       "status": "rejected",
       "reasons": [
         "date-or-timezone-unverified"
@@ -1694,10 +1657,10 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar-enabling-environments-for-people-from-key-populations",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/universal-health-coverage-(uhc)-high-level-forum-2026",
       "status": "rejected",
       "reasons": [
-        "free-attendance-unverified"
+        "date-or-timezone-unverified"
       ],
       "language": "en"
     },
@@ -1730,14 +1693,6 @@
       "status": "rejected",
       "reasons": [
         "past-event"
-      ],
-      "language": "ja"
-    },
-    {
-      "url": "https://prtimes.jp/main/html/rd/p/000000217.000102331.html",
-      "status": "rejected",
-      "reasons": [
-        "date-or-timezone-unverified"
       ],
       "language": "ja"
     },
@@ -1780,7 +1735,7 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/10/02/default-calendar/help-identify-the-signals-of-change-that-will-shape-srhr-over-the-next-decade",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/technical-consultation-on-mers-cov-vaccination-in-camels-as-a-one-health-intervention",
       "status": "rejected",
       "reasons": [
         "date-or-timezone-unverified"
@@ -1852,10 +1807,10 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/stateofhealthfinancingprelaunch",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/webinar--measuring-health-services-outcomes-in-humanitarian-settings",
       "status": "rejected",
       "reasons": [
-        "date-or-timezone-unverified"
+        "free-attendance-unverified"
       ],
       "language": "en"
     },
@@ -1916,10 +1871,10 @@
       "language": "th"
     },
     {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/universal-health-coverage-(uhc)-high-level-forum-2026",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar-enabling-environments-for-people-from-key-populations",
       "status": "rejected",
       "reasons": [
-        "date-or-timezone-unverified"
+        "free-attendance-unverified"
       ],
       "language": "en"
     },
@@ -1976,14 +1931,6 @@
         "date-or-timezone-unverified"
       ],
       "language": "th"
-    },
-    {
-      "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/technical-consultation-on-mers-cov-vaccination-in-camels-as-a-one-health-intervention",
-      "status": "rejected",
-      "reasons": [
-        "date-or-timezone-unverified"
-      ],
-      "language": "en"
     },
     {
       "url": "https://cimjournal.com/cvm-conferpr/hf1/",
@@ -2193,10 +2140,8 @@
     },
     {
       "url": "https://unclineberger.org/unclcn/event/01272027/",
-      "status": "rejected",
-      "reasons": [
-        "multiple-event-schemas"
-      ],
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "language": "en"
     },
     {
@@ -2481,6 +2426,50 @@
     },
     {
       "url": "https://cimjournal.com/conference/idtu-3/",
+      "status": "rejected",
+      "reasons": [
+        "past-event"
+      ],
+      "language": "th"
+    },
+    {
+      "url": "https://kyokuhp.jihs.go.jp/activity/education/edu_manual/index.html",
+      "status": "rejected",
+      "reasons": [
+        "date-or-timezone-unverified"
+      ],
+      "language": "ja"
+    },
+    {
+      "url": "https://unclineberger.org/unclcn/event/03242027/",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "language": "en"
+    },
+    {
+      "url": "https://cimjournal.com/conference/bah-2/",
+      "status": "rejected",
+      "reasons": [
+        "date-or-timezone-unverified"
+      ],
+      "language": "th"
+    },
+    {
+      "url": "https://kyokuhp.jihs.go.jp/activity/internal/event/2026/20260424132751.html",
+      "status": "rejected",
+      "reasons": [
+        "past-event"
+      ],
+      "language": "ja"
+    },
+    {
+      "url": "https://unclineberger.org/unclcn/event/04072027/",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "language": "en"
+    },
+    {
+      "url": "https://cimjournal.com/all-conferpr/bsh-mega/",
       "status": "rejected",
       "reasons": [
         "past-event"
