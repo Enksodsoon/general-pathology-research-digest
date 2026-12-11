@@ -792,11 +792,11 @@
       }
     },
     "e9b0867b315ce146008e28b3": {
-      "fingerprint": "47b33e9ba6953a662d88a682",
-      "message_id": 443,
-      "telegram_date": 1796347296,
-      "acknowledged_at": "2026-12-04T01:21:36.570003+00:00",
-      "kind": "event",
+      "fingerprint": "5fece8f32990b0605b5ba452",
+      "message_id": 467,
+      "telegram_date": 1797002554,
+      "acknowledged_at": "2026-12-11T15:22:34.434553+00:00",
+      "kind": "update",
       "event": {
         "id": "e9b0867b315ce146008e28b3",
         "title": "Acute mesenteric ischaemia. Time is bowel.",
@@ -807,10 +807,10 @@
         "mode": "Online",
         "language": "en",
         "certificate": "Not stated",
-        "credits": "Not stated",
+        "credits": "CME/CPD offered; eligibility must be checked",
         "fee": "Free attendance",
         "date_evidence": "February 18, 2027, 17:00 – 18:30 ",
-        "verified_at": "2026-12-04T01:18:58.148127+00:00",
+        "verified_at": "2026-12-11T15:19:41.923047+00:00",
         "registration_status": "Registration link checked; availability may require login/JavaScript",
         "registration_target": "https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration",
         "discovered_by": "CIRSE"
@@ -2449,17 +2449,24 @@
       "telegram_date": 1796925878,
       "acknowledged_at": "2026-12-10T18:04:38.976490+00:00",
       "kind": "heartbeat"
+    },
+    "status-48812210609": {
+      "fingerprint": "77568f20037f035c3199a29f",
+      "message_id": 468,
+      "telegram_date": 1797002555,
+      "acknowledged_at": "2026-12-11T15:22:36.058564+00:00",
+      "kind": "heartbeat"
     }
   },
   "last_run": {
     "date": "2026-12-11",
     "health": "degraded",
-    "new_alerts": 0,
+    "new_alerts": 1,
     "pending_count": 0,
     "delivery_errors": 0,
-    "completed_at": "2026-12-10T18:04:38.981448+00:00",
-    "run_id": "48611165228",
-    "trigger": "schedule"
+    "completed_at": "2026-12-11T15:22:36.062602+00:00",
+    "run_id": "48812210609",
+    "trigger": "workflow_run"
   },
   "daily_attempts": {
     "2026-09-07": 3,
@@ -2557,6 +2564,6 @@
     "2026-12-08": 2,
     "2026-12-09": 3,
     "2026-12-10": 1,
-    "2026-12-11": 1
+    "2026-12-11": 2
   }
 }
