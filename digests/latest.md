@@ -1,107 +1,107 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-11
+Date: 2026-12-12
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. Chinese guidelines for the diagnosis and treatment of craniopharyngioma in children (2025): Chinese experience and contemporary perspectives on pediatric craniopharyngioma care.
+### 1. Diagnosis and Management of Trichophyton indotineae Infections in Canada: A Proposed Clinical Practice Guideline.
 **Source:** PubMed  
-**Journal:** Chinese neurosurgical journal  
+**Journal:** Journal of clinical medicine  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, novel_treatment_pathology_linked, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 24 = relevance 19 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43167818/  
-**Takeaway:** The Chinese Guidelines for the Diagnosis and Treatment of Craniopharyngioma in Children (2025), recently published in Cancer Letters, provide a pediatric-specific framework for diagnosis, treatment, and long-term care. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 21 = relevance 9 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43175412/  
+**Takeaway:** Background:Trichophyton indotineae is an emerging, highly transmissible dermatophyte that causes extensive, relapsing tinea. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Case Report: Pulmonary mucoepidermoid carcinoma harboring EML4::ALK fusion and ALK-immunopositive lung carcinomas with mucoepidermoid carcinoma-like differentiation.
+### 2. Detection and Characterization of Hemotropic Mycoplasma From the Aqueous and/or Vitreous Humor in Two Cats With Bilateral Chronic Uveitis Using Next Generation DNA Sequencing and Whole Genome Sequencing.
 **Source:** PubMed  
-**Journal:** Frontiers in medicine  
+**Journal:** Veterinary ophthalmology  
 **Study type:** Case report  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 19 = relevance 18 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168594/  
-**Takeaway:** BACKGROUND: Primary pulmonary mucoepidermoid carcinoma (PMEC) is a rare salivary gland-type lung tumor, usually associated with MAML2 rearrangement. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 14 = relevance 12 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177799/  
+**Takeaway:** Two cats from Northern California with bilateral anterior uveitis and vitritis are described. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Dual burden of renal tuberculosis and renal stones : A diagnostic dilemma.
+### 3. Multi-center pathologist consistency and single-center validation of AI-assisted PD-L1 scoring in NSCLC.
 **Source:** PubMed  
-**Journal:** JPMA. The Journal of the Pakistan Medical Association  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, general_medical_gp_updates  
-**Score:** 13 = relevance 9 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168018/  
-**Takeaway:** OBJECTIVE: To review concurrent renal tuberculosis and nephrolithiasis as a diagnostic dilemma in clinical practice. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 4. The Expanding Diagnostic Landscape of Thyroid Nodules: Where Do Fine Needle Aspiration and Core Needle Biopsy Stand?
-**Source:** PubMed  
-**Journal:** Cytopathology : official journal of the British Society for Clinical Cytology  
-**Study type:** Journal Article, Review  
-**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
+**Journal:** Annals of medicine  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, novel_treatment_pathology_linked, legacy_project_watch_low_priority  
 **Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43167933/  
-**Takeaway:** Thyroid neoplasms comprise a heterogeneous group of entities with distinct morphological, immunophenotypic, and molecular features. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177711/  
+**Takeaway:** BACKGROUND: Accurate evaluation of programmed death-ligand 1 (PD-L1) expression in non-small cell lung cancer (NSCLC) is critical for immunotherapy guidance but remains limited by inter-observer variability. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 5. Two-compartment endometriotic cyst of the canal of nuck as a differential diagnosis of female inguinal hernia: a case report with focal clear cell epithelial metaplasia.
+### 4. Bringing Ferroptosis to the Haematology Clinic: Therapeutic Strategies, Biomarkers, and Methodological Caveats.
 **Source:** PubMed  
-**Journal:** Frontiers in medicine  
-**Study type:** Case report  
+**Journal:** International journal of molecular sciences  
+**Study type:** Journal Article, Review  
 **Matched profile:** general_pathology_research  
-**Score:** 7 = relevance 6 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168665/  
-**Takeaway:** BACKGROUND AND CLINICAL SIGNIFICANCE: A persistent processus vaginalis in women may form a canal of Nuck cyst and can coexist with, or be mistaken for, an inguinal hernia. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 8 = relevance 6 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176003/  
+**Takeaway:** Haematological malignancies often harbour a dismal prognosis, with apoptosis resistance being a major obstacle to conventional therapies, particularly in relapsed/refractory settings. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. Clinicopathologic and Genomic Characterization of Early-Onset Non-Small Cell Lung Cancer.
-**Source:** Europe PMC  
-**Journal:** Int J Cancer  
-**Study type:** im; journal article  
-**Matched profile:** general_pathology_research, legacy_project_watch_low_priority  
+### 5. Preventive Effects of Tea Oligosaccharides from Wuyi Rock Tea (Camellia sinensis cv. 'Fujian-Shuixian') on DSS-Induced Ulcerative Colitis in Mice: Associations with Gut Microbiota and Intestinal Barrier Integrity.
+**Source:** PubMed  
+**Journal:** Foods (Basel, Switzerland)  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
 **Score:** 6 = relevance 8 + evidence -2  
-**Link:** https://europepmc.org/article/MED/43168480  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Low
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177619/  
+**Takeaway:** BACKGROUND: Ulcerative colitis (UC) has limited therapeutic options and is often associated with adverse effects, highlighting the need for safer alternatives. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Confidence:** Moderate
+
+### 6. Multi-Omics Analysis of Radiation-Induced Heart Disease and Validation of PHLDA3 Expression.
+**Source:** PubMed  
+**Journal:** Biology  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy  
+**Score:** 5 = relevance 7 + evidence -2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177379/  
+**Takeaway:** Radiation-induced heart disease (RIHD) is a serious adverse effect of tumor radiotherapy, with no effective treatment or key target. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. Sensitivity and specificity of Kyoto and modified Kyoto endoscopic scores for the diagnosis of Helicobacter pylori infection in a Peruvian public hospital: a cross-sectional diagnostic accuracy study.
+### 1. Antimicrobial Photodynamic Therapy Against Staphylococcus spp. and Their Biofilms in Modern Orthopedic Clinical Practice.
 **Source:** PubMed  
-**Journal:** Clinical endoscopy  
-**Study type:** Journal Article  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 7 = relevance 4 + evidence 3  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168330/  
-**Takeaway:** BACKGROUND/AIMS: Helicobacter pylori infection is the main cause of chronic gastritis and gastric cancer. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 2. Autoimmune gastritis complicated by vitamin B12 deficiency-induced megaloblastic anemia in a patient with coexisting intramedullary hemolysis: a Case Report.
-**Source:** PubMed  
-**Journal:** Frontiers in medicine  
-**Study type:** Case report  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 4 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168573/  
-**Takeaway:** Autoimmune gastritis (AIG) is a chronic inflammatory disease caused by autoimmune reaction, affecting fundic gland function, resulting in decreased gastric acid secretion and lack of intrinsic factor, which in turn leads to iron deficiency anemia, vitamin B12 deficiency and megaloblastic anemia. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Public speaking anxiety among middle school students in Turkish language classes: causes, symptoms, and solution strategies.
-**Source:** PubMed  
-**Journal:** Frontiers in psychology  
-**Study type:** Journal Article  
+**Journal:** International journal of molecular sciences  
+**Study type:** Journal Article, Review  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168648/  
-**Takeaway:** Public speaking anxiety (PSA) in native language (L1) classrooms represents a critical barrier to early adolescents' oral communication and academic participation. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176315/  
+**Takeaway:** Periprosthetic joint infections (PJIs) remain a major challenge in orthopedic practice, with Staphylococcus spp. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 2. Revisiting Stress Granules in Cardiovascular Disease: Mechanistic Insights and Therapeutic Potential.
+**Source:** PubMed  
+**Journal:** BioFactors (Oxford, England)  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177882/  
+**Takeaway:** Stress granules (SGs) are dynamic, membraneless cytoplasmic ribonucleoprotein condensates that assemble rapidly in response to various cellular stresses. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. Small HDL Depletion and Stage-Graded Amino Acid Loss Are Associated with Gastric Cancer in Serum 1H-NMR Profiles.
+**Source:** PubMed  
+**Journal:** International journal of molecular sciences  
+**Study type:** Cohort study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176429/  
+**Takeaway:** Molecular markers reach clinical practice more readily when measured with routine laboratory tests. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
@@ -118,142 +118,144 @@ Date: 2026-12-11
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction
+### 2. The Diagnostic Accuracy of a Deep Learning Lung Auscultation Model for Tuberculosis Screening
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 8 + evidence 4  
-**Link:** https://doi.org/10.1101/2025.09.18.25336069  
-**Takeaway:** BackgroundCurrent cardiovascular disease (CVD) risk prediction models place many individuals in an intermediate risk category where clinical decision-making remains uncertain. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** digital_computational_pathology, general_medical_gp_updates  
+**Score:** 13 = relevance 9 + evidence 4  
+**Link:** https://doi.org/10.64898/2026.12.02.26369522  
+**Takeaway:** BackgroundApproximately 3 million tuberculosis (TB) cases go undetected annually. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells
-**Source:** biorxiv  
-**Journal:** biorxiv  
-**Study type:** Preprint  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 11 = relevance 12 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.12.02.770736  
-**Takeaway:** RAS inhibitors promise to revolutionise treatment for pancreatic ductal adenocarcinoma (PDAC) by directly targeting mutated KRAS, the disease's key oncogenic driver. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 4. Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma
-**Source:** biorxiv  
-**Journal:** biorxiv  
-**Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 10 = relevance 11 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.12.01.770600  
-**Takeaway:** Children and adolescents with metastatic or relapsed Ewing sarcoma have few effective treatment options, and the low somatic mutational burden of this cancer limits conventional neoantigen-directed immunotherapy. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed. Preclinical evidence; clinical applicability is uncertain.
-**Confidence:** Low
-
-### 5. Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research
+### 3. Dose-response component network meta-analysis: a model for drug combinations given at different doses, with a simulation study and three applications
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 8 = relevance 9 + evidence -1  
-**Link:** https://doi.org/10.1101/2025.04.11.25325705  
-**Takeaway:** BackgroundThe causal relationship between atherosclerosis and the development of aneurysms remains controversial. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 12 = relevance 5 + evidence 7  
+**Link:** https://doi.org/10.64898/2026.12.03.26369543  
+**Takeaway:** Trials of pharmacological regimens often vary both which drugs are combined and the dose of each. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 4. Pharmacologic modulation of hippocampal excitation-inhibition imbalance in schizophrenia
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** molecular_ihc_biomarkers  
+**Score:** 9 = relevance 6 + evidence 3  
+**Link:** https://doi.org/10.64898/2026.12.03.26369457  
+**Takeaway:** BackgroundHippocampal hyperactivity is a proposed treatment target for schizophrenia that results from an excitation-inhibition (E-I) imbalance, but whether this circuit dysfunction can be reliably detected and modulated remains unknown. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. From Single-Cell Transcriptome to Secreted Protein: A Multi-Platform Evaluation of VEGF-A as a Diagnostic Analyte and as a Therapeutic Target in Pancreatic Neoplasia
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** No configured profile matched  
+**Score:** 8 = relevance 0 + evidence 8  
+**Link:** https://doi.org/10.64898/2026.12.03.26369615  
+**Takeaway:** Background & AimsCyst fluid vascular endothelial growth factor A (VEGF-A) separates serous cystic neoplasm from intraductal papillary mucinous neoplasm, a differential that imaging frequently cannot resolve. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. Diagnostic performance of contrast-enhanced CT-based radiomics models for Ki-67 status prediction in gastrointestinal stromal tumors: a systematic review and meta-analysis.
+### 1. Efficacy and Safety of PD-1-Based Regimens for Anaplastic Thyroid Carcinoma: A Systematic Review and Single-Arm Meta-Analysis.
 **Source:** PubMed  
-**Journal:** BMC medical imaging  
+**Journal:** Cells  
 **Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 21 = relevance 6 + evidence 15  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43167670/  
-**Takeaway:** INTRODUCTION: Ki-67 is a key proliferation marker and prognostic indicator in gastrointestinal stromal tumors (GISTs), but its assessment requires invasive tissue sampling. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 2. Systematic literature review and meta-analysis on the safety of fibrinogen concentrate versus cryoprecipitate in patients with surgical bleeding.
-**Source:** PubMed  
-**Journal:** BMC anesthesiology  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 20 = relevance 6 + evidence 14  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43167584/  
-**Takeaway:** BACKGROUND: Fibrinogen is a protein essential to clot formation. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 23 = relevance 13 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176661/  
+**Takeaway:** Anaplastic thyroid carcinoma (ATC) is a rare and highly aggressive malignancy, representing less than 2% of thyroid cancers, with a median overall survival of approximately 4-12 months. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Autophagy-regulated ferroptosis and the SLC7A11 interface with emerging disulfidptosis: an evidence-stratified review in cancer metabolism and immunity.
+### 2. Glioblastoma in the Molecular Era: Biomarkers, Emerging Therapies, and Health-Related Quality of Life.
 **Source:** PubMed  
-**Journal:** Journal of experimental & clinical cancer research : CR  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 16 = relevance 16 + evidence 0  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43167876/  
-**Takeaway:** BACKGROUND: In recurrent/metastatic head and neck squamous cell carcinoma (HNSCC), first-line pembrolizumab-based therapy yields median overall survival of 12.3 months with monotherapy (CPS ≥ 1) and 13.0 months with pembrolizumab plus chemotherapy, and 7.5 months with second-line nivolumab in platinum-refractory disease; outcomes remain poor in PD-L1-low disease, so non-apoptotic death strategies are still required. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** International journal of molecular sciences  
+**Study type:** Randomized clinical trial  
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, general_medical_gp_updates  
+**Score:** 23 = relevance 17 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176513/  
+**Takeaway:** Glioblastoma (GBM), defined in the World Health Organization's Central Nervous System classification 5 (WHO CNS5) as an Isocitrate Dehydrogenase (IDH)-wildtype diffuse astrocytic glioma, remains a highly aggressive primary adult brain tumor despite advances in molecular classification, surgery, radiotherapy, and supportive care. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 4. [Efficacy analysis of endoscope-assisted selective neck dissection via a small lateral cervical incision in TORS patients with ycN0-ycN1 head and neck cancer].
+### 3. Association Between Poor Oral Health Parameters and Sports Injuries/Reinjuries in Elite Athletes: A Systematic Review and Meta-Analysis.
 **Source:** PubMed  
-**Journal:** Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery  
-**Study type:** English Abstract, Journal Article  
-**Matched profile:** general_pathology_research, novel_treatment_pathology_linked  
-**Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168473/  
-**Takeaway:** Objective:To investigate the feasibility, short-term efficacy and safety of endoscope-assisted selective neck dissection （EASND） via a small lateral cervical incision in patients with clinical node-negative or unilateral nodal-positive （ycN0-ycN1） head and neck squamous cell carcinoma （HNSCC） undergoing transoral robotic surgery （TORS）. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 5. Clinical evidence for Astragali Radix-containing multicomponent formulas in chronic atrophic gastritis: a systematic review and meta-analysis
-**Source:** Europe PMC  
-**Journal:** Front Pharmacol  
+**Journal:** Journal of clinical medicine  
 **Study type:** Systematic review / meta-analysis  
 **Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 6 + evidence 6  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Moderate
-
-### 6. Effectiveness of thoracic radiotherapy for extensive small-cell lung cancer: a systematic review and meta-analysis
-**Source:** Europe PMC  
-**Journal:** Front Med (Lausanne)  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 6 + evidence 6  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Moderate
-
-### 7. Household Transmission of Cholera in Urban and Rural Haiti: Molecular Diagnostics and Pairwise Analysis.
-**Source:** PubMed  
-**Journal:** Open forum infectious diseases  
-**Study type:** Journal Article  
-**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 12 = relevance 10 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168612/  
-**Takeaway:** BACKGROUND: Cholera is a major continuing global health problem. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 22 = relevance 6 + evidence 16  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43175350/  
+**Takeaway:** Background/Objectives: Poor oral health is common among elite athletes, but its association with non-dental sports injuries remains uncertain. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 8. NR4A3 is upregulated in ventilator-induced lung injury and positively correlates with mitophagy: miR-106b-5p as a negative upstream regulator.
+### 4. High-Sensitivity Cardiac Troponin I at the Point of Care in Suspected Myocardial Infarction: From Analytical Performance to Clinical Utility.
 **Source:** PubMed  
-**Journal:** Frontiers in physiology  
-**Study type:** Preclinical / in vitro  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 11 = relevance 11 + evidence 0  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43168656/  
-**Takeaway:** BACKGROUND: Ventilator-induced lung injury (VILI) remains a major iatrogenic complication in mechanically ventilated patients, yet mechanistic targets for intervention are limited. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Journal:** Journal of clinical medicine  
+**Study type:** Guideline / recommendation  
+**Matched profile:** laboratory_medicine_transfusion, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 22 = relevance 12 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43175550/  
+**Takeaway:** High-sensitivity cardiac troponin I (hs-cTnI) point-of-care testing (POCT) can shorten the interval between blood sampling and clinical decision-making in suspected myocardial infarction (MI). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. Osteoarthritis and Incident All-Cause Dementia: A Systematic Review and Meta-Analysis of Observational Studies.
+**Source:** PubMed  
+**Journal:** International journal of molecular sciences  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 18 = relevance 6 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176217/  
+**Takeaway:** Osteoarthritis (OA) is a systemic chronic inflammatory condition that may extend beyond joint involvement, with potential implications for neurodegenerative processes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Chronic gastritis as an indication for reflex molecular testing in histologically negative gastric biopsies: detection of Helicobacter pylori infection and assessment of clarithromycin susceptibility in formalin-fixed, paraffin-embedded tissues.
+**Source:** PubMed  
+**Journal:** Pathology oncology research : POR  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, legacy_project_watch_low_priority  
+**Score:** 17 = relevance 15 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43177920/  
+**Takeaway:** BACKGROUND: Histopathological examination of formalin-fixed, paraffin-embedded (FFPE) gastric biopsies is a gold-standard method for diagnosing Helicobacter pylori (H. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.
+**Source:** PubMed  
+**Journal:** International journal of molecular sciences  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 17 = relevance 11 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43176178/  
+**Takeaway:** Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, frontotemporal dementia, and related disorders differ at the bedside but share a common set of pathogenic mechanisms: protein misfolding and aggregation, mitochondrial dysfunction and oxidative stress, chronic neuroinflammation, excitotoxicity, impaired axonal transport, and genetic susceptibility. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Molecular Convergence of Periodontitis and Stroke: Shared Signaling Nodes Along the Oral-Gut-Brain Axis and Their Modulation by Probiotics and Antioxidants.
+**Source:** PubMed  
+**Journal:** International journal of molecular sciences  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 17 = relevance 5 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43175973/  
+**Takeaway:** Periodontitis and stroke are prevalent chronic diseases managed by separate clinical disciplines, yet both involve microbial, inflammatory, and oxidative mechanisms. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 126
+- Total scored candidates: 137
 - Peer-reviewed pathology digest items: 6
 - GP-useful digest items: 3
-- Preprint watch items: 11
-- Watchlist items: 40
+- Preprint watch items: 15
+- Watchlist items: 50
