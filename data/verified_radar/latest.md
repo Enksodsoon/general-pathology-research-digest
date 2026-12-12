@@ -1,6 +1,6 @@
 # Free Medical Events — 2026-12-12
 
-Scan health: **DEGRADED** · Sources 47/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -45,7 +45,7 @@ Registration link checked; availability may require login/JavaScript
 - AMED: ok
 - Japan-Medical-Association: ok
 - JIHS: ok
-- web-en-1: ok
+- web-en-1: error — HTTPError: HTTP Error 429: Too Many Requests
 - web-en-2: ok
 - web-en-3: ok
 - web-en-4: ok
