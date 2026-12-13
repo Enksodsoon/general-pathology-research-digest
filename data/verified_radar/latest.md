@@ -1,4 +1,4 @@
-# Free Medical Events — 2026-12-12
+# Free Medical Events — 2026-12-13
 
 Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
@@ -27,7 +27,7 @@ Registration link checked; availability may require login/JavaScript
 - WHO: ok
 - CIRSE: ok
 - UNC-Lineberger: ok
-- ICIS: ok
+- ICIS: error — HTTPError: HTTP Error 403: Forbidden
 - ICUS: ok
 - IARS: ok
 - Global-Health-Network: ok
@@ -45,7 +45,7 @@ Registration link checked; availability may require login/JavaScript
 - AMED: ok
 - Japan-Medical-Association: ok
 - JIHS: ok
-- web-en-1: error — HTTPError: HTTP Error 429: Too Many Requests
+- web-en-1: ok
 - web-en-2: ok
 - web-en-3: ok
 - web-en-4: ok
