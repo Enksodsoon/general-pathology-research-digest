@@ -1,294 +1,283 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-14
+Date: 2026-12-16
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.
+### 1. Nuchal Fibrocartilaginous Pseudotumor: A Systematic Review and Institutional Case Study.
 **Source:** PubMed  
-**Journal:** Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 30 = relevance 10 + evidence 20  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181361/  
-**Takeaway:** INTRODUCTION: Outcomes after standard-dose radiotherapy (SD-RT) remain suboptimal for selected patients with WHO grade 2 or 3 meningioma. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 2. Application of EUS-Guided Through-the-Needle Biopsy and EUS-Guided Fine-Needle Aspiration for Pancreatic Cystic Lesions: A Meta-Analysis on Safety and Diagnostic Performance.
-**Source:** PubMed  
-**Journal:** Journal of digestive diseases  
+**Journal:** Annali italiani di chirurgia  
 **Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_pathology_research, cytopathology_small_biopsy, guidelines_reviews_high_level_evidence  
-**Score:** 23 = relevance 17 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182034/  
-**Takeaway:** OBJECTIVE: To compare the safety and diagnostic performance of endoscopic ultrasound-guided through-the-needle biopsy (EUS-TTNB) and fine-needle aspiration (EUS-FNA) for pancreatic cystic lesions (PCLs). Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 28 = relevance 18 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194732/  
+**Takeaway:** AIM: Nuchal fibrocartilaginous pseudotumor (NFPT) is an exceptionally rare benign fibrocartilaginous lesion arising within the ligamentum nuchae. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Integrated safety and exploratory multi-omics evaluation of biomass derived from a marine purple photosynthetic bacterium following repeated oral administration.
+### 2. Effects of music therapy on clinical and psychosocial outcomes in schizophrenia-spectrum disorders: a systematic review and meta-analysis.
 **Source:** PubMed  
-**Journal:** Toxicology reports  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, laboratory_medicine_transfusion, guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 13 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182408/  
-**Takeaway:** Rhodovulum spp. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preclinical evidence; clinical applicability is uncertain.
-**Confidence:** Moderate
-
-### 4. Calvarial tuberculosis with epidural and subgaleal extension in a patient with previously treated multidrug-resistant pulmonary tuberculosis: A case report.
-**Source:** PubMed  
-**Journal:** IDCases  
-**Study type:** Case report  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 16 = relevance 15 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182589/  
-**Takeaway:** Tuberculosis (TB) is primarily a pulmonary disease; extrapulmonary involvement occurs less commonly, and calvarial involvement is exceptionally rare. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 5. Histopathology of Appendiceal Specimens From Patients With Appendicitis and Concomitant COVID-19.
-**Source:** PubMed  
-**Journal:** Cureus  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182308/  
-**Takeaway:** BACKGROUND: COVID-19 is a disease caused by SARS-CoV-2, which uses angiotensin-converting enzyme 2 (ACE2) receptors to infect cells. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 6. Implementation Gaps in Geriatric Surgical Care for Older Adults Admitted Under General Surgery: A Multidomain Service Evaluation From a District General Hospital.
-**Source:** PubMed  
-**Journal:** Cureus  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, general_medical_gp_updates  
-**Score:** 14 = relevance 10 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182613/  
-**Takeaway:** Background Older adults admitted under general surgery frequently have frailty, multimorbidity, cognitive vulnerability, and reduced physiological reserve beyond the presenting surgical pathology. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Frontiers in human neuroscience  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 23 = relevance 9 + evidence 14  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43195036/  
+**Takeaway:** BACKGROUND: Schizophrenia-spectrum disorders are associated with persistent positive and negative symptoms, cognitive impairment, affective disturbance, and impaired psychosocial functioning. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 7. Patient-reported outcomes in FDA-approved dermatologic malignancy trials: a systematic review (2006-2025).
+### 3. Matrix-producing metaplastic carcinoma of the breast: clinicopathologic, germline, and genomic characterization of a distinct metaplastic carcinoma subtype.
 **Source:** PubMed  
-**Journal:** Journal of patient-reported outcomes  
+**Journal:** Breast cancer research : BCR  
+**Study type:** Cohort study  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 22 = relevance 18 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194134/  
+**Takeaway:** BACKGROUND: Matrix-producing metaplastic carcinoma (MPMC) is a rare subtype of metaplastic carcinoma (MC) characterized by invasive epithelial carcinoma with direct transition to chondromyxoid or cartilaginous matrix. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 4. Inflammatory rhabdomyoblastic tumour: clinicopathological analysis, including rhabdomyosarcomatous transformation in patients with Lynch syndrome.
+**Source:** PubMed  
+**Journal:** Histopathology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 21 = relevance 19 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194584/  
+**Takeaway:** BACKGROUND: Inflammatory rhabdomyoblastic tumour (IRMT) is a recently recognized soft-tissue neoplasm characterized by distinctive histomorphology, skeletal muscle differentiation and a near-haploid genomic profile. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. MR-based radiomics for the preoperative assessment of PD-L1 expression in brain metastases from non-small cell lung cancer: a single-centre development and internal validation study.
+**Source:** PubMed  
+**Journal:** Frontiers in oncology  
+**Study type:** Cohort study  
+**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy, legacy_project_watch_low_priority  
+**Score:** 19 = relevance 15 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194885/  
+**Takeaway:** BACKGROUND: We investigated whether a radiomics model based on contrast-enhanced T1-weighted imaging (T1WI+C) and T2 fluid-attenuated inversion recovery (T2-FLAIR) could non-invasively predict programmed death-ligand 1 (PD-L1) expression in brain metastases from non-small cell lung cancer (NSCLC), so as to guide individualised treatment. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 6. Pathology-informed multiscale tissue analysis of organ-on-chip models: integrating intact chip imaging, histopathology, and electron microscopy.
+**Source:** PubMed  
+**Journal:** Frontiers in bioengineering and biotechnology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, legacy_project_watch_low_priority  
+**Score:** 18 = relevance 16 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194952/  
+**Takeaway:** BACKGROUND: Organ-on-chip models, a class of microphysiological systems, are increasingly used across drug discovery and development to investigate disease biology and improve prediction of human responses. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Post-traumatic intracranial meningiomas: an illustrative case and systematic review of the literature.
+**Source:** PubMed  
+**Journal:** Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 14 = relevance 8 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181666/  
-**Takeaway:** IMPORTANCE: Patient-reported outcomes (PROs) have become central to clinical trials by characterizing changes in symptom burden and quality of life (QOL) in patients with dermatologic malignancies. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 17 = relevance 11 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43193725/  
+**Takeaway:** BACKGROUND: The association between traumatic brain injury (TBI) and subsequent meningioma development remains controversial. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 8. Beyond perfect diagnostic accuracy: validating CELLSEARCH for occult lymph node metastasis in head and neck cancer†.
+### 8. Computed Tomographic Imaging Features of Sterile Steroid-Responsive Lymphadenitis in Dogs.
 **Source:** PubMed  
-**Journal:** The Journal of pathology  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research  
-**Score:** 12 = relevance 6 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182696/  
-**Takeaway:** Bergmann et al adapted CELLSEARCH to detect and genomically profile tumour cells in formalin-fixed, paraffin-embedded lymph nodes. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Journal:** Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, cytopathology_small_biopsy  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194794/  
+**Takeaway:** Canine sterile steroid-responsive lymphadenitis (SSRL) is an immune-mediated condition characterized by sterile inflammation of one or more lymph nodes that responds to immunosuppressive therapy. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 9. BCL2-engineered endothelial progenitor cell-derived exosomes attenuate rheumatic heart disease through the miR-6511b-3p/Bcl-2 axis.
+### 9. Inactivation of Fam20C in cells expressing type I collagen leads to thickening of the condylar cartilage layer in mice by inhibiting condylar chondrocyte apoptosis.
 **Source:** PubMed  
-**Journal:** Stem cell research & therapy  
+**Journal:** Frontiers in physiology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 13 = relevance 13 + evidence 0  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194882/  
+**Takeaway:** INTRODUCTION: This study aims to elucidate the molecular regulatory mechanisms of condylar cartilage thickening triggered by Fam20C knockout in mice. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Confidence:** Moderate
+
+### 10. Hydrogen inhalation attenuates methicillin-resistant Staphylococcus aureus-induced intra-articular knee infection-associated inflammation and osteochondral injury in mice: an animal study integrated with public transcriptomic analyses.
+**Source:** PubMed  
+**Journal:** Frontiers in pharmacology  
 **Study type:** Cohort study  
-**Matched profile:** general_pathology_research, legacy_project_watch_low_priority  
-**Score:** 8 = relevance 6 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181905/  
-**Takeaway:** BACKGROUND: Rheumatic heart disease (RHD) is an autoimmune cardiovascular disorder, lacking effective early diagnostic biomarkers, and its pathogenesis remains incompletely understood. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 9 = relevance 9 + evidence 0  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194983/  
+**Takeaway:** BACKGROUND: Intra-articular methicillin-resistant Staphylococcus aureus (MRSA) infections drive synovial inflammation, cartilage degradation, and bone erosion, with excessive host inflammation persisting despite antibacterial treatment. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preclinical evidence; clinical applicability is uncertain.
 **Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. Aseptic central nervous system infections: age-related and etiological differences in a ten-year cohort from eastern Hungary.
+### 1. Implementation and naturalistic evaluation of an ACT-based group intervention for occupational burnout in routine clinical practice.
 **Source:** PubMed  
-**Journal:** BMC infectious diseases  
-**Study type:** Cohort study  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 7 = relevance 3 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181710/  
-**Takeaway:** BACKGROUND: Aseptic central nervous system (CNS) infections remain diagnostically challenging, with the causative pathogen unidentified in a substantial proportion of cases and clinical presentation varying by age and etiology. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 2. Continuity of Care During Transition From Neurosurgical Intensive Care to General Wards: A Qualitative Study.
-**Source:** PubMed  
-**Journal:** Nursing in critical care  
+**Journal:** Frontiers in psychology  
 **Study type:** Journal Article  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182700/  
-**Takeaway:** BACKGROUND: Transition from the intensive care unit (ICU) to general wards, particularly in neurosurgery, is a sensitive and challenging stage requiring information exchange, interprofessional coordination and continuity of care. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Identification of Priorities for a UK Defence Strategy to Mitigate Antimicrobial Resistance Risks Associated With Deployed Military Healthcare.
-**Source:** PubMed  
-**Journal:** Health security  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182078/  
-**Takeaway:** Antimicrobial resistance (AMR) is a key global public health threat. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43195032/  
+**Takeaway:** OBJECTIVE: This study aimed to describe clinical outcomes of a brief Acceptance and Commitment Therapy (ACT)-based group program for occupational burnout delivered in a real-world occupational mental health setting, examining whether observed changes were consistent with prior controlled trials, and, secondarily, to explore whether psychological flexibility was associated with these changes. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Preprints — not peer reviewed
-### 1. Evidence for cross-reactivity and protection against Bundibugyo virus disease after heterologous vaccination: a systematic review and meta-analysis
+### 1. Reported gastrointestinal medication use and incident depressive symptoms among middle-aged and older adults: a multicohort prospective study
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 17 = relevance 10 + evidence 7  
-**Link:** https://doi.org/10.64898/2026.09.14.26362805  
-**Takeaway:** There are currently no approved vaccines or medical countermeasures for use in prevention or treatment of Bundibugyo virus disease. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 19 = relevance 9 + evidence 10  
+**Link:** https://doi.org/10.64898/2026.10.26.26366451  
+**Takeaway:** BackgroundDepressive symptoms contribute substantially to disability and loss of independence in later life, and gastrointestinal illness frequently co-occurs with affective vulnerability. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. Pain burden and MRI-estimated pace of aging: A four-cohort study of DunedinPACNI
+### 2. Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 11 + evidence 5  
-**Link:** https://doi.org/10.64898/2026.12.04.26369590  
-**Takeaway:** Whether pain severity is associated with an MRI-derived estimate of multisystem aging remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 3. Divergent intratumoral associations of EGFR, ERBB3 (HER3) and TACSTD2 (TROP2) transcripts with partial epithelial-mesenchymal transition in head and neck squamous cell carcinoma
-**Source:** biorxiv  
-**Journal:** biorxiv  
-**Study type:** Preprint  
 **Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 13 = relevance 12 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.11.23.768765  
-**Takeaway:** Abstract Background: Antibody-drug conjugates against EGFR, HER3 and TROP2 are being developed for head and neck squamous cell carcinoma, but little is known about how their target genes are expressed across malignant-cell states within a tumor. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 18 = relevance 12 + evidence 6  
+**Link:** https://doi.org/10.64898/2026.12.07.26369890  
+**Takeaway:** Introduction Stress is common among university undergraduates and may adversely affect physiological functioning and psychological wellbeing. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 4. Generalizability and impact of machine-learned antibiotic treatment rules for children with watery diarrhea in low-resource settings
+### 3. The prevalence and determinants of silicosis among current and ex-gemstone miners in Mererani, northern Tanzania: a cross-sectional study
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** digital_computational_pathology, guidelines_reviews_high_level_evidence  
-**Score:** 13 = relevance 10 + evidence 3  
-**Link:** https://doi.org/10.64898/2026.12.04.26369672  
-**Takeaway:** BackgroundEvidence from AntiBiotics for Children with Severe Diarrhea randomized trial suggests some children with watery diarrhea could benefit from antibiotic therapy not indicated by current guidelines, but trial enrollment criteria were restricted to children with malnutrition. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
+**Score:** 10 = relevance 8 + evidence 2  
+**Link:** https://doi.org/10.64898/2026.12.08.26369506  
+**Takeaway:** ObjectivesDetailed studies of silicosis among small-scale miners are lacking. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 5. Comparative anatomy and histology of the anal-fin musculature in zebrafish and goldfish
-**Source:** biorxiv  
-**Journal:** biorxiv  
+### 4. Video-derived biomechanical function reflects whole-body MRI composition in neuromuscular disease
+**Source:** medrxiv  
+**Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 10 = relevance 11 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.11.30.770133  
-**Takeaway:** Fish fins are important to locomotion and postural control, displaying extensive morphological diversity. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research  
+**Score:** 8 = relevance 6 + evidence 2  
+**Link:** https://doi.org/10.64898/2026.12.07.26369899  
+**Takeaway:** Quantitative muscle MRI detects disease-related changes in neuromuscular disorders (NMDs), yet how these changes translate into functional impairment remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. A Multimuscle Surface EMG Study Relating Perceived Fatigue and Clinician-Rated Muscle Tightness During Isometric Contraction
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** digital_computational_pathology, general_medical_gp_updates  
+**Score:** 7 = relevance 8 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.09.26368929  
+**Takeaway:** Muscle fatigue lacks a universally accepted assessment standard; while commonly used approaches, such as self-report or clinician palpation, are subjective and episodic for continuous monitoring. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. CLDN18.2-targeted therapy in gastric and gastroesophageal junction adenocarcinoma: A narrative review.
+### 1. Development of a comprehensive exercise service for breast cancer care in Spain: an implementation study protocol.
 **Source:** PubMed  
-**Journal:** Tumori  
-**Study type:** Randomized clinical trial  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 22 = relevance 14 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182661/  
-**Takeaway:** Claudin 18 isoform 2 (CLDN18.2) has emerged as an actionable biomarker in gastric cancer and gastroesophageal junction (GEJ) adenocarcinoma. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** BMJ open  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, surgical_pathology_updates, general_medical_gp_updates  
+**Score:** 16 = relevance 15 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43193157/  
+**Takeaway:** INTRODUCTION: Breast cancer treatments can cause persistent physical and psychological side effects. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Recommendation-specific implementation of the 2023 ESE/ENSAT adrenal incidentaloma guideline in the initial diagnostic and therapeutic pathway: a multicentre study across seven Italian referral centres.
+### 2. Exploring the links between amyloid, astrocytic activation, and tau biomarkers in a memory clinic cohort across the Alzheimer's disease continuum.
 **Source:** PubMed  
-**Journal:** European journal of endocrinology  
+**Journal:** Alzheimer's research & therapy  
+**Study type:** Cohort study  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 16 = relevance 12 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194160/  
+**Takeaway:** BACKGROUND AND OBJECTIVES: Neuroinflammation is increasingly recognized as a central component of Alzheimer's disease (AD) pathophysiology. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. Tumor budding in laryngeal carcinoma: an update.
+**Source:** PubMed  
+**Journal:** Acta oto-laryngologica  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
-**Score:** 21 = relevance 12 + evidence 9  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182710/  
-**Takeaway:** OBJECTIVE: We evaluated real-world implementation of the 2023 European Society of Endocrinology/European Network for the Study of Adrenal Tumors (ESE/ENSAT) adrenal incidentaloma guideline using a recommendation-by-recommendation audit of the initial diagnostic and therapeutic pathway. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 3. Astrocyte reactivity identifies p-tau217-positive individuals at elevated risk of cognitive decline across the Alzheimer's disease continuum.
-**Source:** PubMed  
-**Journal:** Molecular neurodegeneration  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 17 = relevance 12 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181914/  
-**Takeaway:** BACKGROUND: Plasma phosphorylated tau at threonine 217 (p-tau217) is a robust marker of Alzheimer's disease (AD) pathology and progression. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. Real-World Availability and Prognostic Impact of Multimodal Measurable Residual Disease Assessment in Acute Myeloid Leukemia: A Retrospective Cohort Study.
-**Source:** PubMed  
-**Journal:** Annals of laboratory medicine  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 17 = relevance 13 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181401/  
-**Takeaway:** BACKGROUND: In acute myeloid leukemia (AML), morphologic complete remission (CR) is necessary but insufficient for accurate post-remission risk stratification, and measurable residual disease (MRD) provides key prognostic information. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 5. Incidence and case fatality of melioidosis in Thailand: a systematic review and meta-analysis.
-**Source:** PubMed  
-**Journal:** PeerJ  
-**Study type:** Systematic review / meta-analysis  
 **Matched profile:** guidelines_reviews_high_level_evidence  
 **Score:** 16 = relevance 6 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182489/  
-**Takeaway:** BACKGROUND: Melioidosis, caused by Burkholderia pseudomallei, remains a significant public health challenge in Thailand. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194577/  
+**Takeaway:** BACKGROUND: The clinical significance of tumor budding in laryngeal squamous cell carcinoma (LSCC) has been recently examined in many studies. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. The tumor perivascular microenvironment in immune regulation: mechanisms, spatial heterogeneity, and therapeutic opportunities.
+### 4. Microsatellite instability and tumor aggressiveness in head and neck cancer.
 **Source:** PubMed  
-**Journal:** Cellular oncology (Dordrecht, Netherlands)  
-**Study type:** Journal Article, Review  
+**Journal:** Frontiers in oncology  
+**Study type:** Journal Article  
 **Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43181668/  
-**Takeaway:** The tumor vasculature is increasingly recognized as more than a passive conduit for oxygen and nutrient delivery; it constitutes a dynamic vascular niche that actively shapes antitumor immunity and therapeutic response. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 7. Association of TP53 and PIK3CA Mutations with Survival in HR-Positive/HER2-Negative Metastatic Breast Cancer: A Two-Center Retrospective Study.
-**Source:** PubMed  
-**Journal:** Breast cancer (Dove Medical Press)  
-**Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers  
-**Score:** 13 = relevance 9 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182453/  
-**Takeaway:** PURPOSE: Cyclin-dependent kinase 4/6 (CDK4/6) inhibitors with endocrine therapy are the standard first-line treatment for hormone receptor (HR)-positive/human epidermal growth factor receptor 2 (HER2)-negative metastatic breast cancer. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 15 = relevance 13 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194947/  
+**Takeaway:** OBJECTIVE: To evaluate the significance of microsatellite instability (MSI) in the biological aggressiveness and clinical course of head and neck cancers (HNCs), as well as its impact on treatment planning and prognosis. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 8. Promoter methylation of Retinol Binding Protein 7 (RBP7) predicts worse prognosis in breast cancer patients.
+### 5. Drug Access After Cancer Genomic Profiling Tests Through the BELIEVE Trial.
 **Source:** PubMed  
-**Journal:** PeerJ  
+**Journal:** Cancer science  
+**Study type:** Guideline / recommendation  
+**Matched profile:** guidelines_reviews_high_level_evidence, legacy_project_watch_low_priority  
+**Score:** 14 = relevance 7 + evidence 7  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43194661/  
+**Takeaway:** Drug Access based on the results of the CGP tests remains challenging. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Mitochondrial Hsp60/10 client protein abundance differences reveal neuropathology- and cognition-linked proteostasis vulnerabilities in Alzheimer's disease.
+**Source:** PubMed  
+**Journal:** Molecular neurodegeneration advances  
+**Study type:** Cohort study  
+**Matched profile:** general_pathology_research, surgical_pathology_updates  
+**Score:** 14 = relevance 12 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43195054/  
+**Takeaway:** BACKGROUND: Alzheimer's disease (AD) is accompanied by mitochondrial dysfunction and disrupted proteostasis. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Machine learning to predict heart failure outcomes using cardiopulmonary exercise testing and clinical data.
+**Source:** PubMed  
+**Journal:** Frontiers in cardiovascular medicine  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, digital_computational_pathology  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43195051/  
+**Takeaway:** BACKGROUND: Cardiopulmonary exercise testing (CPET) is central to risk stratification in heart failure (HF), but conventional interpretation relies heavily on summary measurements that may not fully capture physiological responses throughout exercise. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 8. CD8+ T-cell-derived IFN-γ activates STAT1-IRF1 signalling to regulate CD274/PD-L1 and inflammatory chemokine responses in breast cancer.
+**Source:** PubMed  
+**Journal:** Frontiers in cell and developmental biology  
 **Study type:** Cohort study  
 **Matched profile:** molecular_ihc_biomarkers  
 **Score:** 12 = relevance 8 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43182509/  
-**Takeaway:** Breast cancer remains the most prevalent malignancy among women worldwide, driven by the accumulation of genetic and epigenetic alterations. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43195055/  
+**Takeaway:** BACKGROUND: The IFN-γ-JAK/STAT1-IRF1 pathway is established in cancer, but how soluble signals from activated CD8+ T cells engage this pathway in breast cancer cells without direct cell contact remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 130
-- Peer-reviewed pathology digest items: 9
-- GP-useful digest items: 3
-- Preprint watch items: 16
-- Watchlist items: 41
+- Total scored candidates: 134
+- Peer-reviewed pathology digest items: 10
+- GP-useful digest items: 1
+- Preprint watch items: 9
+- Watchlist items: 60
