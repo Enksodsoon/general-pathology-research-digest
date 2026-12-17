@@ -865,6 +865,31 @@
         "registration_target": "https://forms.gle/VBKzwMvbG7kHn7j46",
         "discovered_by": "Asahikawa-Medical"
       }
+    },
+    "8c271a5c7550fb54c2ea8091": {
+      "fingerprint": "ae02f738d4a0815baada8f2e",
+      "message_id": 482,
+      "telegram_date": 1797487460,
+      "acknowledged_at": "2026-12-17T06:04:21.031478+00:00",
+      "kind": "event",
+      "event": {
+        "id": "8c271a5c7550fb54c2ea8091",
+        "title": "Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas",
+        "source_url": "https://www.paho.org/en/events/dignity-without-borders-interculturality-and-human-rights-elimination-leprosy-americas",
+        "registration_url": "https://paho-org.zoom.us/webinar/register/WN_FdTDEjj5RUOZ6D4XR7iNNA#/registration",
+        "start_at": "2027-01-27T10:00:00-05:00",
+        "end_at": "2027-01-27T11:30:00-05:00",
+        "mode": "Online",
+        "language": "en",
+        "certificate": "Not stated",
+        "credits": "Not stated",
+        "fee": "Free attendance",
+        "date_evidence": "January 27, 2027.\nTime and duration:\n10:00–11:30 ",
+        "verified_at": "2026-12-17T06:01:18.125553+00:00",
+        "registration_status": "Registration link checked; availability may require login/JavaScript",
+        "registration_target": "https://paho-org.zoom.us/webinar/register/WN_FdTDEjj5RUOZ6D4XR7iNNA#/registration",
+        "discovered_by": "PAHO"
+      }
     }
   },
   "heartbeats": {
@@ -2526,16 +2551,23 @@
       "telegram_date": 1797421867,
       "acknowledged_at": "2026-12-16T11:51:08.027193+00:00",
       "kind": "heartbeat"
+    },
+    "status-49988347712": {
+      "fingerprint": "97a3a43fcd7de62dacacdbc3",
+      "message_id": 483,
+      "telegram_date": 1797487462,
+      "acknowledged_at": "2026-12-17T06:04:22.938179+00:00",
+      "kind": "heartbeat"
     }
   },
   "last_run": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "health": "degraded",
-    "new_alerts": 0,
+    "new_alerts": 1,
     "pending_count": 0,
     "delivery_errors": 0,
-    "completed_at": "2026-12-16T11:51:08.030630+00:00",
-    "run_id": "49789402539",
+    "completed_at": "2026-12-17T06:04:22.943354+00:00",
+    "run_id": "49988347712",
     "trigger": "workflow_run"
   },
   "daily_attempts": {
@@ -2639,6 +2671,7 @@
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 1,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-17": 1
   }
 }
