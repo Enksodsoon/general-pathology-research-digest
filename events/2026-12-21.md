@@ -1,6 +1,6 @@
 # Free Medical Events — 2026-12-21
 
-Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 45/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -20,12 +20,6 @@ Registration link checked; availability may require login/JavaScript
 18 Feb 2027 23:00 ICT · Online · EN · Free attendance
 Certificate: Not stated | Credit: CME/CPD offered; eligibility must be checked
 https://cirse.eventsair.com/memapi/cirse-membership/cirsememapi/Auth/Index?redirectUrl=https%3A%2F%2Fcirse.eventsair.com%2Fami26%2Fami26-registration
-Registration link checked; availability may require login/JavaScript
-
-## CCSP/Palliative Care Grand Rounds: 8:00–9:00 AM — 05/19/2027
-19 May 2027 19:00 ICT · Online · EN · Free attendance
-Certificate: Not stated | Credit: Not stated
-https://zoom.us/j/91202835018?pwd=LSDrc7Xy8t7YapOyNA7QIexG5IAXXO.1
 Registration link checked; availability may require login/JavaScript
 
 ## Source health
@@ -66,7 +60,7 @@ Registration link checked; availability may require login/JavaScript
 - web-ja-1: ok
 - web-ja-2: ok
 - web-ja-3: ok
-- web-ja-4: ok
+- web-ja-4: degraded
 - web-ja-5: ok
 - web-ja-6: ok
 - UNC-Event-API: ok
