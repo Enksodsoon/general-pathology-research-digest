@@ -1,6 +1,6 @@
-# Free Medical Events — 2026-12-21
+# Free Medical Events — 2026-12-22
 
-Scan health: **DEGRADED** · Sources 45/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -60,7 +60,7 @@ Registration link checked; availability may require login/JavaScript
 - web-ja-1: ok
 - web-ja-2: ok
 - web-ja-3: ok
-- web-ja-4: degraded
+- web-ja-4: ok
 - web-ja-5: ok
 - web-ja-6: ok
 - UNC-Event-API: ok
