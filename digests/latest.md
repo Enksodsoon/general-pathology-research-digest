@@ -1,139 +1,140 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-21
+Date: 2026-12-22
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. FD3-Net: Fuzzy Dual-Stream Tri-chromatic Fusion Network for histopathology image classification.
+### 1. Tumor immune barriers: mechanisms of exclusion and dysfunction and therapeutic strategies.
 **Source:** PubMed  
-**Journal:** Computational biology and chemistry  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, digital_computational_pathology  
-**Score:** 19 = relevance 17 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217877/  
-**Takeaway:** Automated classification of histopathological images is essential for high-throughput cancer diagnosis; however, it remains challenging due to significant staining variations and the high computational demand of deep learning-based architectures. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Cancer letters  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, digital_computational_pathology, novel_treatment_pathology_linked  
+**Score:** 25 = relevance 23 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223369/  
+**Takeaway:** Tumor immune barriers limit the efficacy of cancer immunotherapy by restricting immune-cell access to malignant cells and impairing antigen presentation, immune-cell activation, and effector function. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Cervical Cytology, HPV Genotyping and Histological CIN2+ in a Hospital-Based Cohort in Jordan: A Retrospective Study.
+### 2. First-line intraperitoneal paclitaxel combined with systemic therapy versus systemic therapy alone in gastric and gastro-oesophageal junction adenocarcinoma with peritoneal metastases: study protocol for the randomised, open-label, multicentre, phase III IPa-Gastric trial.
 **Source:** PubMed  
-**Journal:** International journal of women's health  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, cytopathology_small_biopsy, general_medical_gp_updates  
-**Score:** 18 = relevance 14 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217540/  
-**Takeaway:** BACKGROUND: In Jordan, cervical cancer screening is largely opportunistic and relies on cytology (Pap smear). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Journal:** BMJ open  
+**Study type:** Randomized clinical trial  
+**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
+**Score:** 19 = relevance 8 + evidence 11  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223586/  
+**Takeaway:** INTRODUCTION: The peritoneum is among the most common sites of distant metastasis in gastric cancer and the most frequent site of recurrence after curative treatment, carrying a dismal prognosis as systemic chemotherapy penetrates it poorly. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Implementation of a Lean Real-Time Structured Reporting Workflow in Outpatient Vascular Ultrasound: A Blueprint for Operational Efficiency and Rapid Clinical Turnaround.
+### 3. Invasive mucinous adenocarcinoma evolving from a 2-mm pleural-based solid nodule: A 55-month imaging evolution: A case report.
 **Source:** PubMed  
-**Journal:** Cureus  
+**Journal:** Radiology case reports  
 **Study type:** Guideline / recommendation  
-**Matched profile:** pathology_quality_education_workflow, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
 **Score:** 18 = relevance 12 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217474/  
-**Takeaway:** Diagnostic delays in outpatient vascular ultrasound frequently stem from administrative bottlenecks, manual reporting backlogs, and fragmented communication with referring physicians, potentially delaying critical interventions such as anticoagulation for deep vein thrombosis or revascularization planning. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43219675/  
+**Takeaway:** Invasive mucinous adenocarcinoma (IMA) is an uncommon subtype of lung carcinoma, with limited published data describing its subcentimeter imaging features and longitudinal evolution. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 4. [Application of gynaecological MR diagnostics, new guidelines, classification systems, and the forward-looking role of artificial intelligence and radiomics].
-**Source:** PubMed  
-**Journal:** Magyar onkologia  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, digital_computational_pathology, pathology_quality_education_workflow  
-**Score:** 17 = relevance 15 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217826/  
-**Takeaway:** This review article presents the latest international recommendations for the three most common gynaecological malignancies and provides a brief insight into the forward-looking developments of rapidly evolving artificial intelligence (AI). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 5. Necrotizing Soft-Tissue Infection and Septic Shock Due to Streptococcus constellatus, with a Secondary Carbapenem-Resistant Acinetobacter baumannii Isolate, in a Patient Self-Injecting Testosterone Propionate: A Case Report.
-**Source:** PubMed  
-**Journal:** Infection and drug resistance  
-**Study type:** Case report  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 16 = relevance 15 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217438/  
-**Takeaway:** BACKGROUND: Streptococcus constellatus, a member of the Streptococcus anginosus group, usually causes abscess rather than spreading cellulitis, and necrotizing infection of the thigh after non-medical intramuscular androgen injection has rarely been described in immunocompetent adults. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 6. Retroperitoneal Epithelioid Mesothelioma With Adenomatoid Features: A Case Report and Literature Review.
-**Source:** PubMed  
-**Journal:** Case reports in surgery  
-**Study type:** Case report  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 16 = relevance 15 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217354/  
-**Takeaway:** Mesothelial neoplasms with adenomatoid features arising in the retroperitoneum are exceptionally rare and present substantial diagnostic challenges because of their nonspecific clinical presentation, variable imaging characteristics, and overlap with other benign and malignant mesothelial lesions. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 7. Context-dependent trust in AI-assisted cancer diagnostics and expectations for human oversight and explanation.
-**Source:** PubMed  
-**Journal:** International journal of medical informatics  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, digital_computational_pathology  
-**Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217856/  
-**Takeaway:** OBJECTIVE: We compared stated trust and acceptance across four hypothetical cancer diagnostic contexts within the same adults, and examined expectations relevant to communication and human oversight before clinical implementation. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 8. Duration of Methotrexate Interruption and Vaccine Immunogenicity in Rheumatoid Arthritis: A Systematic Review of Hold Intervals Stratified by Vaccine Platform
+### 4. Diagnostic Accuracy of Pure-Tone Audiometry and Otoacoustic Emissions for School-Based Hearing Screening in Children: A Systematic Review and Meta-Analysis
 **Source:** Europe PMC  
-**Journal:** Cureus  
+**Journal:** PPR  
 **Study type:** Systematic review / meta-analysis  
 **Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 10 = relevance 8 + evidence 2  
+**Score:** 17 = relevance 9 + evidence 8  
+**Link:** https://doi.org/10.12688/f1000research.191423.2  
 **Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** No abstract available in fetched metadata.
 **Confidence:** Moderate
 
-### 9. Precise Cardiac Imaging-Pathology Correlation in 333 Pediatric Heart Transplant Biopsy Specimens.
+### 5. Alopecia areata in men: lesion morphogenesis, the beard, the balding scalp, and management in the Janus kinase inhibitor era.
 **Source:** PubMed  
-**Journal:** Journal of the American Heart Association  
-**Study type:** Journal Article  
+**Journal:** Clinics in dermatology  
+**Study type:** Guideline / recommendation  
 **Matched profile:** general_pathology_research  
-**Score:** 8 = relevance 6 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43218210/  
-**Takeaway:** BACKGROUND: Cardiovascular magnetic resonance T1 and T2 mapping can detect rejection in adult heart transplant recipients, with emerging pediatric data. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 14 = relevance 6 + evidence 8  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223380/  
+**Takeaway:** Alopecia areata (AA) affects men and women at broadly similar rates, yet the trials that established Janus kinase (JAK) inhibitors enrolled mostly women: men made up 38.2% of 4141 participants in 12 randomized controlled trials. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 10. How Are We Globally Performing Apheresis in Children? Survey Findings From the ISBT, WAA, and AFSA Membership.
+### 6. DLL3-targeted PET refines staging and patient selection in small cell lung cancer: an exploratory paired imaging study.
 **Source:** PubMed  
-**Journal:** Journal of clinical apheresis  
-**Study type:** Guideline / recommendation  
-**Matched profile:** laboratory_medicine_transfusion  
-**Score:** 6 = relevance 4 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43218145/  
-**Takeaway:** The practice of pediatric apheresis presents unique operational challenges. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 14 = relevance 12 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223350/  
+**Takeaway:** BACKGROUND: Accurate noninvasive assessment of DLL3 expression is important for developing DLL3-directed therapies for small cell lung cancer (SCLC). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Beyond clinicopathologic categories: Mapping immune-ecologic states and therapeutic trajectories in skin disease.
+**Source:** PubMed  
+**Journal:** The Journal of investigative dermatology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research  
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223313/  
+**Takeaway:** Dermatologic classification uses morphology, histopathology, etiology, and shared pathogenetic mechanisms to guide care. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Extending Six Sigma and risk-based quality tools to point-of-care testing in the post-ISO 22870 era: a narrative review.
+**Source:** PubMed  
+**Journal:** Laboratory medicine  
+**Study type:** Journal Article, Review  
+**Matched profile:** laboratory_medicine_transfusion, general_medical_gp_updates  
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223542/  
+**Takeaway:** INTRODUCTION: Point-of-care testing (POCT) is the fastest-growing segment of laboratory medicine, yet its quality management has lagged behind the central laboratory. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 9. L-Theanine Alleviates Acute Pancreatitis by Inhibiting Ferroptosis Through Regulation of the SLC7A11/GPX4 and ACSL4/LPCAT3 Pathways.
+**Source:** PubMed  
+**Journal:** European journal of pharmacology  
+**Study type:** Preclinical / in vitro  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 10 = relevance 10 + evidence 0  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223310/  
+**Takeaway:** BACKGROUND: Acute pancreatitis (AP) remains a severe gastrointestinal emergency with limited targeted therapies. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Confidence:** Moderate
+
+### 10. Management of thymoma in second trimester of pregnancy.
+**Source:** PubMed  
+**Journal:** BMJ case reports  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research  
+**Score:** 7 = relevance 6 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223854/  
+**Takeaway:** The management of thymoma in pregnancy is rare and presents a challenge while ensuring maternal and fetal well-being. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. Clostridioides difficile Infection: A Mini-Review with Emphasis on Antimicrobial Resistance and the Post-Bezlotoxumab Landscape.
+### 1. [HPV vaccination and cancer prevention: Efficacy data, safety profile, and future directions].
 **Source:** PubMed  
-**Journal:** Infection and drug resistance  
-**Study type:** Journal Article, Review  
+**Journal:** Bulletin du cancer  
+**Study type:** Guideline / recommendation  
 **Matched profile:** general_medical_gp_updates  
-**Score:** 6 = relevance 4 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217513/  
-**Takeaway:** Clostridioides difficile infection (CDI) remains a leading cause of antibiotic-associated diarrhea and pseudomembranous colitis and a major contributor to the global healthcare burden, particularly among hospitalized and immunocompromised patients. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 7 = relevance 5 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223821/  
+**Takeaway:** Human papillomavirus (HPV) infection is a major cause of preventable cancers. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.
+### 2. Is seborrheic keratosis a cutaneous sentinel of dysglycemia? A hypothesis-generating review of the immunohistochemical characteristics of its morphological elements in diabetes mellitus.
 **Source:** PubMed  
-**Journal:** The Lancet. Infectious diseases  
-**Study type:** Journal Article  
+**Journal:** Clinics in dermatology  
+**Study type:** Journal Article, Review  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43216595/  
-**Takeaway:** BACKGROUND: Identifying the infectious pathogens responsible for the greatest mortality burden and tracking how mortality due to these pathogens has changed over time is vital for protecting human life. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223378/  
+**Takeaway:** Seborrheic keratosis (SK) is the most common benign epidermal tumor, and diabetes mellitus affects more than half a billion adults worldwide. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
@@ -150,144 +151,144 @@ Date: 2026-12-21
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology
+### 2. Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, novel_treatment_pathology_linked  
-**Score:** 19 = relevance 18 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.11.12.26367994  
-**Takeaway:** BackgroundAccurate characterization of the tumor microenvironment (TME) is crucial for inferring tumor biology, subsequent tumor behavior, and predicting therapeutic response. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 18 = relevance 12 + evidence 6  
+**Link:** https://doi.org/10.64898/2026.12.07.26369890  
+**Takeaway:** IntroductionStress is common among university undergraduates and may adversely affect physiological functioning and psychological well-being. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID
+### 3. Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 16 = relevance 15 + evidence 1  
+**Link:** https://doi.org/10.64898/2026.12.13.26370352  
+**Takeaway:** PurposeThe Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD) was established to test whether structured, harmonisable, longitudinal research data and biobanking can be generated within routine secondary care for cognitive disorders, without a dedicated research grant. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 4. empiROAR: a next-generation toolkit for biobank-scale genetic studies.
 **Source:** biorxiv  
 **Journal:** biorxiv  
 **Study type:** Preprint  
-**Matched profile:** general_pathology_research, cytopathology_small_biopsy  
-**Score:** 10 = relevance 11 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.12.10.772981  
-**Takeaway:** Long COVID affects a substantial minority after SARS-CoV-2 infection, yet its chronic-phase biology and the compartment in which the pathology is mostly active remain unresolved. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** laboratory_medicine_transfusion, guidelines_reviews_high_level_evidence  
+**Score:** 12 = relevance 9 + evidence 3  
+**Link:** https://doi.org/10.64898/2026.12.11.773385  
+**Takeaway:** Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 4. Response and Survival State Occupancy After Durvalumab inPACIFIC: A Continuous-Time Markov and Partitioned-SurvivalFramework
-**Source:** medrxiv  
-**Journal:** medrxiv  
+### 5. Neurofilament light chain as a biomarker for neurodegeneration in glaucoma
+**Source:** biorxiv  
+**Journal:** biorxiv  
 **Study type:** Preprint  
-**Matched profile:** cytopathology_small_biopsy  
-**Score:** 10 = relevance 5 + evidence 5  
-**Link:** https://doi.org/10.1101/2025.10.01.25337053  
-**Takeaway:** BackgroundProbability of being in response (PBIR) integrates response occurrence and persistence. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
-**Confidence:** Low
-
-### 5. From Single-Cell Transcriptome to Secreted Protein: A Multi-Platform Evaluation of VEGF-A as a Diagnostic Analyte and as a Therapeutic Target in Pancreatic Neoplasia
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** No configured profile matched  
-**Score:** 8 = relevance 0 + evidence 8  
-**Link:** https://doi.org/10.64898/2026.12.03.26369615  
-**Takeaway:** Background & AimsCyst fluid vascular endothelial growth factor A (VEGF-A) separates serous cystic neoplasm from intraductal papillary mucinous neoplasm, a differential that imaging frequently cannot resolve. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 11 = relevance 12 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.09.771534  
+**Takeaway:** Glaucoma causes irreversible blindness via retinal ganglion cell degeneration, yet diagnostics miss early disease until clinically detectable structural loss accumulates. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. Solved screening, unsolved patterns: a systematic review of artificial intelligence for ANA pattern recognition on HEp-2 immunofluorescence.
+### 1. Keratinized Mucosa Width and Long-Term Implant Outcomes: A Systematic Review and Individual Participant Data Meta-Analysis.
 **Source:** PubMed  
-**Journal:** Acta clinica Belgica  
+**Journal:** Clinical implant dentistry and related research  
 **Study type:** Systematic review / meta-analysis  
-**Matched profile:** digital_computational_pathology, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 19 = relevance 13 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217802/  
-**Takeaway:** BACKGROUND: Indirect immunofluorescence (IIF) on HEp-2 cells remains the reference method for antinuclear antibody (ANA) testing, but International Consensus on ANA Patterns (ICAP) classification is subjective. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 22 = relevance 6 + evidence 16  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43218794/  
+**Takeaway:** AIM: To assess the mid- and long-term influence of absent or reduced (< 2mm) mid-buccal keratinized mucosa width (KMW) on peri-implant marginal bone loss (MBL), clinical outcomes and patient-reported brushing discomfort. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Epidermal growth factor receptor mutation testing trends for metastatic, non-squamous non-small-cell lung cancer in Queensland, Australia from 2014 to 2021.
+### 2. Efficacy and Safety of Immune Checkpoint Inhibitors Combined With Chemoradiotherapy in Limited-Stage Small Cell Lung Cancer.
 **Source:** PubMed  
-**Journal:** Internal medicine journal  
+**Journal:** Oncology (Williston Park, N.Y.)  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 20 = relevance 6 + evidence 14  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43221995/  
+**Takeaway:** Immune checkpoint inhibitors (ICIs) have reshaped treatment for extensive-stage small cell lung cancer (SCLC). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. A peroxisome-related prognostic signature is associated with reduced lymphocytic infiltration in hepatocellular carcinoma.
+**Source:** PubMed  
+**Journal:** PloS one  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 13 = relevance 5 + evidence 8  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43222359/  
+**Takeaway:** Peroxisomes coordinate hepatic lipid metabolism and their dysfunction is linked to hepatocarcinogenesis, yet the prognostic relevance of peroxisome-related gene (PRG) expression in hepatocellular carcinoma (HCC) is incompletely defined. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 4. Delphi Consensus Framework for Glomerular Disease Centers of Excellence.
+**Source:** PubMed  
+**Journal:** Kidney international reports  
 **Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, legacy_project_watch_low_priority  
-**Score:** 16 = relevance 14 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217026/  
-**Takeaway:** BACKGROUND: Lung cancer is the leading cause of cancer-related mortality worldwide. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 3. Real-world practice patterns for adjuvant therapy utilization in clear cell renal cell carcinoma with high-risk nephrectomy pathology.
-**Source:** PubMed  
-**Journal:** Urology  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, novel_treatment_pathology_linked  
-**Score:** 16 = relevance 12 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43216661/  
-**Takeaway:** OBJECTIVE: To analyze national trends in adjuvant therapy utilization following publication of the KEYNOTE-564 and S-TRAC trials in the United States. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 4. Twelve-Month Fusion Outcomes of Three- and Four-Level Anterior Cervical Discectomy and Fusion Using a 3D-Printed Fully Porous Polyetheretherketone Interbody Implant.
-**Source:** PubMed  
-**Journal:** Cureus  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 16 = relevance 12 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217531/  
-**Takeaway:** Background When conservative treatments fail to treat cervical degenerative disc disease (DDD) and/or instability, anterior cervical discectomy and fusion (ACDF) is a widely used and effective surgical approach. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, pathology_quality_education_workflow  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43219590/  
+**Takeaway:** INTRODUCTION: Glomerular disease (GD) care is complex and fragmented. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 5. Systematic Evaluation of Myoelectrical Biomarkers of Gastric Neuromuscular Function.
+### 5. Nanoparticle-mediated delivery of a PD-L1-binding small molecule enhances‎ γδ T cell immunotherapy against metastatic ovarian cancer cells.
 **Source:** PubMed  
-**Journal:** Neurogastroenterology and motility  
+**Journal:** Pathology, research and practice  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43222904/  
+**Takeaway:** INTRODUCTION: Immune checkpoint inhibitors have only shown limited efficacy for patients with ovarian cancer (OC), partly due to the immune suppressive tumour microenvironment and platelet cloaking of the cancer cells. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Breast hamartomas and the risk of breastcancer: A multicenter retrospective analysis of 524 cases of hamartoma.
+**Source:** PubMed  
+**Journal:** Surgical oncology  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 15 = relevance 13 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217816/  
-**Takeaway:** Gastric neuromuscular dysfunction is an important cause of chronic gastroduodenal symptoms, including in gastroparesis, functional dyspepsia, and chronic nausea and vomiting syndromes. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 6. Hypopigmented Cutaneous Metastases as the Initial Presentation of Occult Invasive Lobular Carcinoma: A Case Report.
-**Source:** PubMed  
-**Journal:** Cureus  
-**Study type:** Case report  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 14 = relevance 13 + evidence 1  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43217579/  
-**Takeaway:** Invasive lobular carcinoma (ILC) of the breast often exhibits subtle clinical and radiographic findings that can complicate early detection. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 7. Protocol for a Randomised Pilot Trial Evaluating Biomechanically Informed Custom Foot Orthoses Incorporating Lateral Forefoot Wedging for Plantar Heel Pain.
-**Source:** PubMed  
-**Journal:** Journal of foot and ankle research  
-**Study type:** Randomized clinical trial  
 **Matched profile:** general_pathology_research, general_medical_gp_updates  
-**Score:** 14 = relevance 9 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43218200/  
-**Takeaway:** BACKGROUND: Plantar heel pain (PHP) is a common musculoskeletal condition affecting approximately 5%-10% of the population and is frequently managed using foot orthoses. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223083/  
+**Takeaway:** INTRODUCTION: Breast hamartoma is a rare and under-investigated benign tumor. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 8. Neurovascular Basis of Disruptive Behaviours in Adult Intellectual Developmental Disorder.
+### 7. Development and Internal Validation of a Nomogram for Predicting Pathological Upgrade in Gastric Low-Grade Intraepithelial Neoplasia.
 **Source:** PubMed  
-**Journal:** Journal of intellectual disability research : JIDR  
+**Journal:** Canadian journal of gastroenterology & hepatology  
+**Study type:** Journal Article, Validation Study  
+**Matched profile:** general_pathology_research  
+**Score:** 11 = relevance 6 + evidence 5  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43219193/  
+**Takeaway:** BACKGROUND: Biopsy-diagnosed gastric low-grade intraepithelial neoplasia (LGIN) poses a clinical challenge due to the risk of pathological upgrade to high-grade intraepithelial neoplasia or carcinoma. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 8. Seasonal trends in cardiovascular magnetic resonance phenotypes in acute myocarditis: a retrospective analysis of clinical outcomes and imaging biomarkers.
+**Source:** PubMed  
+**Journal:** Open heart  
 **Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers  
-**Score:** 13 = relevance 6 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43218134/  
-**Takeaway:** BACKGROUND: Attributing disruptive behaviours in adults with Intellectual Developmental Disorder (IDD) solely to intellectual disability risks overlooking organic pathologies. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Matched profile:** general_pathology_research  
+**Score:** 10 = relevance 6 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43223656/  
+**Takeaway:** AIMS: Acute myocarditis (AM) is an inflammatory cardiomyopathy with clinical courses ranging from asymptomatic with complete recovery to fulminant course. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 140
-- Peer-reviewed pathology digest items: 10
+- Total scored candidates: 135
+- Peer-reviewed pathology digest items: 11
 - GP-useful digest items: 2
-- Preprint watch items: 11
-- Watchlist items: 50
+- Preprint watch items: 14
+- Watchlist items: 48
