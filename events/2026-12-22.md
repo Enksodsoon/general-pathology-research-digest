@@ -27,7 +27,7 @@ Registration link checked; availability may require login/JavaScript
 - WHO: ok
 - CIRSE: ok
 - UNC-Lineberger: ok
-- ICIS: error — HTTPError: HTTP Error 403: Forbidden
+- ICIS: ok
 - ICUS: ok
 - IARS: ok
 - Global-Health-Network: ok
@@ -39,7 +39,7 @@ Registration link checked; availability may require login/JavaScript
 - Ramathibodi: ok
 - Thai-CME: ok
 - Thai-MOPH: error — HTTPError: HTTP Error 403: Forbidden
-- CIM-Discovery: ok
+- CIM-Discovery: error — HTTPError: HTTP Error 403: Forbidden
 - Medtec-Japan: ok
 - NCC-Supportive-Care: error — HTTPError: HTTP Error 404: Not Found
 - AMED: ok
