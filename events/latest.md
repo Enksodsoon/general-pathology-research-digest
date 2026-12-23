@@ -1,4 +1,4 @@
-# Free Medical Events — 2026-12-22
+# Free Medical Events — 2026-12-23
 
 Scan health: **DEGRADED** · Sources 46/50 · Pages checked 220
 
@@ -27,19 +27,19 @@ Registration link checked; availability may require login/JavaScript
 - WHO: ok
 - CIRSE: ok
 - UNC-Lineberger: ok
-- ICIS: ok
+- ICIS: error — HTTPError: HTTP Error 403: Forbidden
 - ICUS: ok
 - IARS: ok
 - Global-Health-Network: ok
 - PAHO: ok
 - NIH-VideoCast: ok
 - CDC-COCA: ok
-- Chula-Hospital: degraded — Partial official alternative; original publisher remains unverified
+- Chula-Hospital: error — URLError: <urlopen error timed out>
 - Siriraj-Conference: ok
 - Ramathibodi: ok
 - Thai-CME: ok
 - Thai-MOPH: error — HTTPError: HTTP Error 403: Forbidden
-- CIM-Discovery: error — HTTPError: HTTP Error 403: Forbidden
+- CIM-Discovery: ok
 - Medtec-Japan: ok
 - NCC-Supportive-Care: error — HTTPError: HTTP Error 404: Not Found
 - AMED: ok
