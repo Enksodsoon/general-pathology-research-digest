@@ -34,7 +34,7 @@ Registration link checked; availability may require login/JavaScript
 - PAHO: ok
 - NIH-VideoCast: ok
 - CDC-COCA: ok
-- Chula-Hospital: error — URLError: <urlopen error timed out>
+- Chula-Hospital: degraded — Partial official alternative; original publisher remains unverified
 - Siriraj-Conference: ok
 - Ramathibodi: ok
 - Thai-CME: ok
