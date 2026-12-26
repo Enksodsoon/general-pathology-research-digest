@@ -1,43 +1,32 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-25
+Date: 2026-12-26
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. Chinese Expert Consensus on the Clinical Application of Circulating Tumor Cell Detection and Multidimensional Analysis.
+### 1. Diagnostic accuracy of endometrial thickness on transvaginal ultrasound for detecting endometrial cancer in postmenopausal women with endometrial thickening: a systematic review and meta-analysis.
 **Source:** PubMed  
-**Journal:** Cancer letters  
+**Journal:** Medical ultrasonography  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, laboratory_medicine_transfusion, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 40 = relevance 28 + evidence 12  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43240625/  
-**Takeaway:** Liquid biopsy has become an indispensable tool in precision oncology, and circulating tumor cells (CTC) are among its central analytes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, laboratory_medicine_transfusion, guidelines_reviews_high_level_evidence  
+**Score:** 28 = relevance 16 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241453/  
+**Takeaway:** AIM: Endometrial thickness (ET) measured by transvaginal ultrasound is widely used for endometrial assessment, but its diagnostic performance across thresholds in postmenopausal women with endometrial thickening remains uncertain. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.
+### 2. Salivary Gland Oncocytoma: A Retrospective Case Series of 45 Patients.
 **Source:** PubMed  
-**Journal:** Journal for immunotherapy of cancer  
-**Study type:** Journal Article, Clinical Trial, Phase I  
-**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy  
-**Score:** 17 = relevance 12 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241114/  
-**Takeaway:** BACKGROUND: Interleukin-2 (IL-2) has potent immunostimulatory properties, but clinical use is limited by toxicity and preferential expansion of regulatory T cells (Tregs). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Journal:** ANZ journal of surgery  
+**Study type:** Cohort study  
+**Matched profile:** general_pathology_research  
+**Score:** 13 = relevance 7 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43242081/  
+**Takeaway:** BACKGROUND: Salivary gland oncocytomas are rare benign epithelial tumours accounting for approximately 1%-1.5% of salivary gland neoplasms. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 3. High- and Intermediate-Grade Sweat Gland Carcinomas: A Review-A CME Article.
-**Source:** PubMed  
-**Journal:** The American Journal of dermatopathology  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 15 = relevance 13 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241076/  
-**Takeaway:** BACKGROUND: High- and intermediate-grade sweat gland carcinomas are a rare, heterogeneous group of cutaneous adnexal malignancies, including apocrine carcinoma, carcinoma ex spiradenoma, carcinoma ex cylindroma, malignant mixed tumor, digital papillary carcinoma, hidradenocarcinoma, malignant eccrine poroma, adenosquamous carcinoma, malignant myoepithelioma, syringocystadenocarcinoma papilliferum, squamoid eccrine ductal carcinoma, eccrine ductal carcinoma, primary cutaneous signet-ring cell carcinoma, extramammary Paget disease, cutaneous adnexal NUT carcinoma, and sweat-gland carcinoma with neuroendocrine differentiation. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. Gastroenteropancreatic neuroendocrine neoplasms: General review.
+### 3. Gastroenteropancreatic neuroendocrine neoplasms: General review.
 **Source:** PubMed  
 **Journal:** Best practice & research. Clinical gastroenterology  
 **Study type:** Journal Article, Review  
@@ -48,180 +37,182 @@ Date: 2026-12-25
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-
-## General medical / GP-useful updates
-### 1. [Clinical application of different approaches in robot-assisted Kimura spleen-preserving distal pancreatectomy].
+### 4. Pathogenic characteristics and host immune responses in koi (Cyprinus carpio var. koi) infected with Trypanosoma carassii isolate from large yellow croaker (Larimichthys crocea).
 **Source:** PubMed  
-**Journal:** Zhonghua wai ke za zhi [Chinese journal of surgery]  
-**Study type:** Cohort study  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 7 = relevance 3 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241252/  
-**Takeaway:** Objective: To investigate the preliminary perioperative outcomes of antegrade, retrograde, and combined antegrade-retrograde approaches in robot-assisted Kimura spleen-preserving distal pancreatectomy. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Journal:** Fish & shellfish immunology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research  
+**Score:** 8 = relevance 6 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241847/  
+**Takeaway:** Trypanosoma carassii infection severely endangers large yellow croaker (Larimichthys crocea) mariculture, yet the cross-host pathogenicity and host immune mechanisms of its specific isolate T. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. [Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)].
+### 5. Invasive Papillary Carcinoma of the Male Breast: A Case Report with Clinicopathological and Radiological Correlation.
 **Source:** PubMed  
-**Journal:** Zhonghua wai ke za zhi [Chinese journal of surgery]  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241241/  
-**Takeaway:** Pancreatic cancer-associated cachexia (PCAC) is a multifactorial wasting syndrome; 45%-87% of patients with pancreatic ductal adenocarcinoma (PDAC) develop cachexia, which is estimated to account for about 30% of pancreatic cancer-related deaths, characterized by both a high prevalence and a dual mechanism of malabsorption and wasting. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Annals of African medicine  
+**Study type:** Case report  
+**Matched profile:** cytopathology_small_biopsy  
+**Score:** 6 = relevance 5 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43242080/  
+**Takeaway:** Male breast cancer is an infrequent neoplasm, comprising less than 1 percent of all breast cancer, invasive papillary carcinoma being an uncommon histological type. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
+## General medical / GP-useful updates
+No GP-useful papers met the digest threshold today.
+
 ## Preprints — not peer reviewed
-### 1. Development and Pilot Implementation of a Classification for Hemodialysis Cannulation Infiltrations: A Single-Center Quality Improvement Study
+### 1. Federated statistics: Evaluation of federated regression methodologies in a simulation study based on national registry data
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** general_pathology_research, pathology_quality_education_workflow, general_medical_gp_updates  
-**Score:** 12 = relevance 13 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.11.26.26368860  
-**Takeaway:** BackgroundCannulation-related complications, including infiltrations, are inconsistently defined and documented, making it difficult to establish reliable baselines and compare cannulation techniques and technologies, and assess improvements in care. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 14 = relevance 11 + evidence 3  
+**Link:** https://doi.org/10.64898/2026.12.18.26370934  
+**Takeaway:** Abstract Importance: Multicenter studies are increasingly limited by difficulties in sharing individual patient-level data (IPLD). Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease
+### 2. Predictive performance is not enough to identify cancer biomarkers
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, general_medical_gp_updates  
+**Score:** 13 = relevance 14 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.18.26370845  
+**Takeaway:** BackgroundCancer biomarker discovery yields many candidates, yet few reach clinical practice. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 3. Predicting age using functional brain connectivity: a large-scale benchmark and validation
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology  
-**Score:** 12 = relevance 11 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.12.16.26370605  
-**Takeaway:** Background and AimsSevere alcohol-associated hepatitis (SAH) is marked by systemic inflammation, multi-organ dysfunction, and high mortality. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 11 = relevance 11 + evidence 0  
+**Link:** https://doi.org/10.64898/2026.12.18.26370939  
+**Takeaway:** Structural brain scans can provide insight into how old an individuals brain appears. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study
+### 4. Limits of colour normalisation for naturally faded archival slides revealed by restaining the same sections
+**Source:** biorxiv  
+**Journal:** biorxiv  
+**Study type:** Preprint  
+**Matched profile:** general_pathology_research, digital_computational_pathology  
+**Score:** 10 = relevance 11 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.11.773449  
+**Takeaway:** Pathology archives hold decades of haematoxylin and eosin (H&E)-stained slides. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. Pulse pressure thresholds associated with and episodic memory decline across three longitudinal cohorts from the United States, England and China
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** guidelines_reviews_high_level_evidence  
 **Score:** 10 = relevance 5 + evidence 5  
-**Link:** https://doi.org/10.64898/2026.12.16.26370419  
-**Takeaway:** BackgroundAutism is diagnosed more often in boys, but autism-associated traits may become more prominent in females during adolescence. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 4. Galectin-3-positive glial cell-specific extracellular vesicles distinguish mild cognitive impairment
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers  
-**Score:** 10 = relevance 6 + evidence 4  
-**Link:** https://doi.org/10.64898/2026.12.16.26370679  
-**Takeaway:** INTRODUCTIONGalectin-3 (GAL3) is a potential biomarker for the early detection of mild cognitive impairment (MCI). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 5. Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** digital_computational_pathology, general_medical_gp_updates  
-**Score:** 10 = relevance 9 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.06.12.26355512  
-**Takeaway:** ObjectiveTo evaluate the cost-effectiveness of risk-stratified esophageal adenocarcinoma (EAC) prevention strategies for patients with Barretts esophagus (BE) and to identify which patient groups benefit most from surveillance, endoscopic eradication therapy (EET), or no surveillance. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://doi.org/10.64898/2026.05.26.26354116  
+**Takeaway:** Background: Pulse pressure (PP) reflects arterial stiffness which is a risk factor for dementia, yet its age-related cognitive implications remain undefined. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. [China Anti-Cancer Association guidelines for the holistic integrative management of pancreatic cancer (2026 edition) (abridged version)].
+### 1. Diagnostic Value of Protocol Renal Allograft Biopsies in Detecting Subclinical Polyomavirus Nephropathy in Postrenal Transplant Patients: A Systematic Review and Meta-analysis.
 **Source:** PubMed  
-**Journal:** Zhonghua wai ke za zhi [Chinese journal of surgery]  
+**Journal:** Annals of African medicine  
 **Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, novel_treatment_pathology_linked, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 29 = relevance 22 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241240/  
-**Takeaway:** In China, pancreatic cancer ranks 10th in cancer incidence and 6th in cancer-related mortality, and the disease burden is increasing. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 24 = relevance 15 + evidence 9  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241615/  
+**Takeaway:** In patients suffering from end-stage renal disease, renal transplant is the treatment of choice. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary.
+### 2. Outcomes Following Pulmonary Resection in Oligometastatic Non-Small Cell Lung Cancer: A Meta-Analysis.
 **Source:** PubMed  
-**Journal:** Best practice & research. Clinical gastroenterology  
-**Study type:** Guideline / recommendation  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 20 = relevance 11 + evidence 9  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241056/  
-**Takeaway:** BACKGROUND: Squamous cell carcinoma of the anal canal (SCCA) is a rare but increasing HPV-driven malignancy, with approximately 54,306 new cases diagnosed globally in 2022. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Thoracic cancer  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence, legacy_project_watch_low_priority  
+**Score:** 19 = relevance 9 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241769/  
+**Takeaway:** INTRODUCTION: Although systemic therapy is the standard treatment for stage IV non-small cell lung cancer (NSCLC), accumulating evidence indicates that selected patients with limited metastases may benefit from local therapies. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Skin barrier breakdown precedes diabetic foot ulcer onset: transepidermal water loss as a predictive biomarker.
+### 3. Immunogenicity and safety of a single dose of the SYS6006 mRNA COVID-19 vaccine in Chinese adults predominantly with hybrid immunity: a multicenter cohort study.
 **Source:** PubMed  
-**Journal:** BMJ open diabetes research & care  
+**Journal:** Expert review of vaccines  
 **Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, general_medical_gp_updates  
-**Score:** 19 = relevance 15 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43240990/  
-**Takeaway:** INTRODUCTION: The lifetime risk of a person with diabetes developing a diabetic foot ulcer (DFU) is estimated to be as high as 35%. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
+**Score:** 15 = relevance 8 + evidence 7  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241287/  
+**Takeaway:** BACKGROUND: Evidence on mRNA COVID-19 boosters in hybrid-immune populations is limited. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 4. Small bowel adenocarcinoma.
+### 4. Serial thermal ablation induces systemic antitumor immunity and reveals adaptive myeloid remodeling in pancreatic ductal adenocarcinoma.
 **Source:** PubMed  
-**Journal:** Best practice & research. Clinical gastroenterology  
-**Study type:** Randomized clinical trial  
+**Journal:** Cancer letters  
+**Study type:** Journal Article  
 **Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 18 = relevance 12 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43241049/  
-**Takeaway:** Small bowel adenocarcinomas (SBA) are rare tumors, but their incidence is increasing. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 5. Emerging Strategies to Widen the Diagnostic Window of Cancer Biomarkers for in Vivo Magnetic Resonance Spectroscopy of the Ovary: A Systematic Review.
-**Source:** PubMed  
-**Journal:** Technology in cancer research & treatment  
-**Study type:** Guideline / recommendation  
-**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
-**Score:** 17 = relevance 11 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43239931/  
-**Takeaway:** IntroductionOvarian cancer remains a critical clinical-public health concern because of late detection with high mortality. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241878/  
+**Takeaway:** Pancreatic ductal adenocarcinoma (PDAC) remains resistant to immunotherapy despite strategies that promote tumor antigen release and immune activation. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. Association between obstructive sleep apnea and structural brain MRI markers of cerebral small vessel disease in older adults without known cognitive impairment: A systematic review and meta-analysis.
+### 5. WES-Based Genetic Findings and Functional Enrichment Analysis in a Single-Center Cohort of 245 Children With GDD/ID.
 **Source:** PubMed  
-**Journal:** Sleep medicine  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 6 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43240330/  
-**Takeaway:** OBJECTIVE: Obstructive sleep apnea (OSA) has been linked to cerebral small vessel disease (CSVD), but much of the evidence comes from mixed samples and overlapping cohorts. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Molecular genetics & genomic medicine  
+**Study type:** Cohort study  
+**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 13 = relevance 9 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241771/  
+**Takeaway:** BACKGROUND: Global developmental delay/intellectual disability (GDD/ID) represents a group of neurological disorders with extensive genetic and phenotypic heterogeneity, which severely impairs the quality of life in affected children. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 7. Psychological interventions for coronary artery disease: a systematic review and meta-analysis of randomized controlled trials
-**Source:** Europe PMC  
-**Journal:** Front Psychol  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 6 + evidence 10  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Moderate
-
-### 8. Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study.
+### 6. The Belch Dysfunction Questionnaire and Symptom Severity Scale (BDQ-SS): A Questionnaire for Retrograde Cricopharyngeus Dysfunction.
 **Source:** PubMed  
-**Journal:** EBioMedicine  
+**Journal:** Alimentary pharmacology & therapeutics  
 **Study type:** Randomized clinical trial  
 **Matched profile:** general_pathology_research  
-**Score:** 15 = relevance 6 + evidence 9  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43240165/  
-**Takeaway:** BACKGROUND: Semaglutide affects neuroinflammatory and neurodegenerative pathways in nonclinical studies, but its effects in early Alzheimer's disease (AD) remain uncertain. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 12 = relevance 6 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43242086/  
+**Takeaway:** BACKGROUND/AIMS: Retrograde cricopharyngeus dysfunction (R-CPD) is an emerging disorder with inability to belch as a cardinal symptom. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. A Preliminary Examination of Relations Between Domains of Personality Functioning, Internalizing Psychopathology, and Self-Injurious Thoughts and Behaviors.
+**Source:** PubMed  
+**Journal:** Personality and mental health  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, general_medical_gp_updates  
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43242061/  
+**Takeaway:** Personality pathology is associated with self-injurious thoughts and behaviors (SITBs), but it is unclear whether personality functioning (PF) contributes beyond the internalizing pathology with which it is highly comorbid, which aspects of PF drive associations with SITBs, and whether associations are uniform across nonsuicidal self-injury (NSSI), suicidal thoughts, and suicidal behavior. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. ACP6 deficiency enhances immunotherapy sensitivity by regulating chemokines and inducing apCAFs differentiation to activate CD4+/CD8+ T cells in bladder cancer.
+**Source:** PubMed  
+**Journal:** Journal for immunotherapy of cancer  
+**Study type:** Cohort study  
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43241115/  
+**Takeaway:** BACKGROUND: Immune checkpoint inhibitor therapy improves the survival of patients with advanced bladder cancer (BLCA), yet many patients exhibit poor therapeutic efficacy due to the development of immunotherapy resistance. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 129
-- Peer-reviewed pathology digest items: 4
-- GP-useful digest items: 2
-- Preprint watch items: 17
-- Watchlist items: 47
+- Total scored candidates: 139
+- Peer-reviewed pathology digest items: 5
+- GP-useful digest items: 0
+- Preprint watch items: 10
+- Watchlist items: 59
