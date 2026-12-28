@@ -1,5 +1,5 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-27
+Date: 2026-12-28
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
@@ -15,31 +15,107 @@ Date: 2026-12-27
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Molecular Heterogeneity of Spindle Cell Sarcomas with Tyrosine Kinase Rearrangement.
+### 2. Brain tumor histopathology image classification using deep learning: A review.
 **Source:** PubMed  
-**Journal:** Laboratory investigation; a journal of technical methods and pathology  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 19 = relevance 15 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43243094/  
-**Takeaway:** PURPOSE: Recently, a group of spindle cell tumors with characteristic morphological features and recurrent gene rearrangements has been described. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Journal:** Brain pathology (Zurich, Switzerland)  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, digital_computational_pathology  
+**Score:** 18 = relevance 16 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43244088/  
+**Takeaway:** The digitization of tissue slides and advances in computer vision have accelerated progress in computational pathology (CPath), including the development of deep learning frameworks for brain tumor whole slide image (WSI) classification. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. The WID-qEC DNA Methylation Classifier Outperforms PTEN-PAX2-BCAT Immunohistochemistry for the Classification of Endometrial Pathology, Irrespective of Lynch Syndrome Status.
-**Source:** Europe PMC  
-**Journal:** Int J Cancer  
-**Study type:** journal article  
+### 3. Unique disease manifestation in large B-cell lymphoma with chromosome 19q13 aberration/BCL3 gene rearrangement and/or amplification: a report of three cases.
+**Source:** PubMed  
+**Journal:** Journal of clinical and experimental hematopathology : JCEH  
+**Study type:** Case report  
 **Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 10 = relevance 12 + evidence -2  
-**Link:** https://europepmc.org/article/MED/43242284  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
-**Confidence:** Low
+**Score:** 15 = relevance 13 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243928/  
+**Takeaway:** The t(14;19)(q32;q13) translocation, classically associated with the IGH::BCL3 rearrangement, is a rare cytogenetic abnormality in B-cell neoplasms and leads to deregulated BCL3 expression. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 4. Benign atypical intravascular CD30+ T-cell proliferation/ intralymphatic proliferation of T-cell lymphoid blasts associated with cutaneous ulcer.
+**Source:** PubMed  
+**Journal:** Journal of clinical and experimental hematopathology : JCEH  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 14 = relevance 12 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243925/  
+**Takeaway:** Benign atypical intravascular CD30-positive T-cell proliferation (BAITP), also known as intralymphatic proliferation of T-cell lymphoid blasts (IPTCLBs), is a rare reactive lymphoid proliferation that closely mimics intravascular lymphoma (IVL). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Confidence:** Moderate
+
+### 5. Cytogenic, molecular and endocrine analysis of a donkey with a disorder of sex development managed with gonadotropin-releasing hormone immunocastration.
+**Source:** PubMed  
+**Journal:** Equine veterinary journal  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 13 = relevance 12 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243893/  
+**Takeaway:** BACKGROUND: Disorders of sex development (DSD) are recognised causes of reproductive anomalies in equids, yet they remain poorly documented in donkeys. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Response-adapted bladder preservation after contemporary perioperative therapy: a Swiss Delphi study.
+**Source:** PubMed  
+**Journal:** BJU international  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, cytopathology_small_biopsy  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243888/  
+**Takeaway:** OBJECTIVES: To establish a national, multidisciplinary Swiss expert consensus (SWISS SPARE) on organ preservation after neoadjuvant systemic therapy (NAT) in muscle-invasive bladder cancer (MIBC) and upper tract urothelial carcinoma (UTUC). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Multiparametric MR Imaging of Renal Tumors: Histologic Subtype Differentiation and Diagnostic Frameworks.
+**Source:** PubMed  
+**Journal:** Magnetic resonance in medical sciences : MRMS : an official journal of Japan Society of Magnetic Resonance in Medicine  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_pathology_research, general_medical_gp_updates  
+**Score:** 11 = relevance 9 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243904/  
+**Takeaway:** Renal cell carcinoma (RCC) comprises a heterogeneous group of neoplasms with distinct histopathologic subtypes, biological behavior, and prognostic implications. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-No GP-useful papers met the digest threshold today.
+### 1. Humoral Immune Responses to SARS-CoV-2 Vaccination and Breakthrough Infection in Transplant Recipients Related to HLA Polymorphism.
+**Source:** PubMed  
+**Journal:** HLA  
+**Study type:** Cohort study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 7 = relevance 3 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43244091/  
+**Takeaway:** Solid organ transplant recipients (SOTs) face a high risk of severe COVID-19 and often mount insufficient humoral responses following SARS-CoV-2 vaccination. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 2. Neoadjuvant chemoimmunotherapy followed by endoscopic resection and chemoradiotherapy for organ preservation in nonsurgical candidates with cT1b-2N0M0 esophageal squamous cell carcinoma: the OSCA study protocol.
+**Source:** PubMed  
+**Journal:** Diseases of the esophagus : official journal of the International Society for Diseases of the Esophagus  
+**Study type:** Journal Article, Multicenter Study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 7 = relevance 3 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243788/  
+**Takeaway:** Neoadjuvant chemoimmunotherapy has significantly improved the prognosis of resectable esophageal squamous cell carcinoma (ESCC). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. A case of relapse/refractory primary central nervous system lymphoma (diffuse large B-cell lymphoma) responding to mosunetuzumab plus polatuzumab vedotin (Mosun-Pola).
+**Source:** PubMed  
+**Journal:** Journal of clinical and experimental hematopathology : JCEH  
+**Study type:** Journal Article  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243912/  
+**Takeaway:** The patient was a 57-year-old woman. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
 
 ## Preprints — not peer reviewed
 ### 1. Large language model priors guide patient selection and phase III trial decisions
@@ -75,7 +151,18 @@ No GP-useful papers met the digest threshold today.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 4. Predicting age using functional brain connectivity: a large-scale benchmark and validation
+### 4. Accounting for low mass and morphological variation in the quantification of hair cortisol
+**Source:** biorxiv  
+**Journal:** biorxiv  
+**Study type:** Preprint  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 11 = relevance 12 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.14.773980  
+**Takeaway:** Hair cortisol concentration (HCC) is widely used as a biomarker of long-term hypothalamic-pituitary-adrenal (HPA) axis activity, yet two assumptions behind ELISA-based HCC are rarely tested: that adding a cortisol spike can rescue low-mass samples, and that equal hair masses are equivalent samples across individuals. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. Predicting age using functional brain connectivity: a large-scale benchmark and validation
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
@@ -83,17 +170,6 @@ No GP-useful papers met the digest threshold today.
 **Score:** 11 = relevance 11 + evidence 0  
 **Link:** https://doi.org/10.64898/2026.12.18.26370939  
 **Takeaway:** Structural brain scans can provide insight into how old an individuals brain appears. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 5. Pulse pressure thresholds associated with and episodic memory decline across three longitudinal cohorts from the United States, England and China
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 10 = relevance 5 + evidence 5  
-**Link:** https://doi.org/10.64898/2026.05.26.26354116  
-**Takeaway:** Background: Pulse pressure (PP) reflects arterial stiffness which is a risk factor for dementia, yet its age-related cognitive implications remain undefined. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
@@ -143,18 +219,7 @@ No GP-useful papers met the digest threshold today.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 5. Characteristics, symptoms, investigations and prescribing around diagnosis in patients with postacute COVID-19 syndrome compared with those with acute COVID-19 and upper respiratory tract infection: a retrospective cohort study in Australian general practice.
-**Source:** PubMed  
-**Journal:** BMJ open  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, cytopathology_small_biopsy, general_medical_gp_updates  
-**Score:** 18 = relevance 14 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43243333/  
-**Takeaway:** OBJECTIVES: Previous studies have found that long COVID is more common in women, particularly middle-aged women, and in people with pre-existing physical and mental health conditions. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 6. Clinical and Microbiological Profile of Candiduria: A Retrospective Study.
+### 5. Clinical and Microbiological Profile of Candiduria: A Retrospective Study.
 **Source:** PubMed  
 **Journal:** Annals of African medicine  
 **Study type:** Guideline / recommendation  
@@ -165,32 +230,43 @@ No GP-useful papers met the digest threshold today.
 **Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 7. GLP-1 receptor agonists and DPP-4 inhibitors - kidney and cardiovascular physiology: systematic review and protocol for the GLAD-KID collaborative meta-analysis.
+### 6. Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.
 **Source:** PubMed  
-**Journal:** BMJ open  
-**Study type:** Guideline / recommendation  
+**Journal:** Cancer medicine  
+**Study type:** Systematic review / meta-analysis  
 **Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 15 = relevance 6 + evidence 9  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43243300/  
-**Takeaway:** INTRODUCTION: Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dipeptidyl peptidase-4 (DPP-4) inhibitors are widely used glucose-lowering agents for type 2 diabetes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 16 = relevance 6 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43244029/  
+**Takeaway:** BACKGROUND: Hepatocellular carcinoma (HCC) is a leading cause of cancer-related deaths worldwide. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 8. Aging in neuromyelitis optica spectrum disorder: implications for cognition, disability and comprehensive management.
+### 7. An artificial intelligence-driven integrative framework identifies lactylation-related clinical patterns and ARL6IP4 as a potential therapeutic target in clear cell renal cell carcinoma.
 **Source:** PubMed  
-**Journal:** Journal of neuroimmunology  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Journal:** Clinical and translational medicine  
+**Study type:** Cohort study  
+**Matched profile:** digital_computational_pathology, novel_treatment_pathology_linked  
 **Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43243059/  
-**Takeaway:** Neuromyelitis optica spectrum disorder (NMOSD) is a rare, severe autoimmune astrocytopathy predominantly affecting the optic nerves and spinal cord. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43243573/  
+**Takeaway:** BACKGROUND: Clinical outcomes and treatment responses vary considerably in clear cell renal cell carcinoma (ccRCC), partly because of molecular heterogeneity. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Assessment and Management of Occiput Posterior Position in Labor, With a Focus on Manual Rotation and Ultrasound: A State of the Science Review.
+**Source:** PubMed  
+**Journal:** Journal of midwifery & women's health  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** digital_computational_pathology, general_medical_gp_updates  
+**Score:** 14 = relevance 8 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43244078/  
+**Takeaway:** Persistent occiput posterior fetal position is a common malposition associated with prolonged labor, operative birth, and maternal and neonatal morbidity. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 141
-- Peer-reviewed pathology digest items: 3
-- GP-useful digest items: 0
-- Preprint watch items: 11
-- Watchlist items: 54
+- Total scored candidates: 136
+- Peer-reviewed pathology digest items: 7
+- GP-useful digest items: 3
+- Preprint watch items: 14
+- Watchlist items: 40
