@@ -1,249 +1,261 @@
 # Daily General Pathology Research Digest
-Date: 2026-12-30
+Date: 2026-12-31
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
 ## Top peer-reviewed pathology papers
-### 1. [Cervical cancer screening in immunocompromised women: Expert consensus from a Delphi method].
+### 1. Grade 3 biphasic synovial sarcoma of the ischioanal fossa mimicking carcinoma of gynaecological origin with neuroendocrine features.
 **Source:** PubMed  
-**Journal:** Gynecologie, obstetrique, fertilite & senologie  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research, cytopathology_small_biopsy, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 31 = relevance 19 + evidence 12  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254102/  
-**Takeaway:** OBJECTIVE: To assess the risk of HPV infection, intraepithelial lesions and cervical cancer in immunocompromised women, and to propose screening recommendations for this population. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** BMJ case reports  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 16 = relevance 14 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258930/  
+**Takeaway:** Synovial sarcoma (SS) is an uncommon mesenchymal neoplasm that rarely involves true synovial tissue. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Adjuvant (chemo)radiotherapy versus completion total mesorectal excision after local excision of high-risk early (pT1-2) rectal cancer: a systematic review and meta-analysis.
+### 2. The Many Faces of Prostate Cancer: Histologic Subtypes and Patterns and Their Clinical Significance.
 **Source:** PubMed  
-**Journal:** European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
-**Score:** 26 = relevance 12 + evidence 14  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43253712/  
-**Takeaway:** Local excision spares the rectum in early rectal cancer, but high-risk histopathology after excision conventionally mandates completion total mesorectal excision (cTME), which carries substantial morbidity and a high permanent-stoma rate; adjuvant (chemo)radiotherapy (aCRT) has been proposed as a rectum-preserving alternative. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Wet suction versus stylet slow pull techniques for endoscopic ultrasound-guided tissue acquisition of solid pancreatic lesions: Multicenter randomized crossover trial.
-**Source:** PubMed  
-**Journal:** Hepatobiliary & pancreatic diseases international : HBPD INT  
-**Study type:** Randomized clinical trial  
-**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy  
-**Score:** 19 = relevance 11 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254671/  
-**Takeaway:** BACKGROUND: Endoscopic ultrasound-guided tissue acquisition (EUS-TA) is essential for diagnosing solid pancreatic lesions. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. Addressing Barriers to Early Comprehensive Genomic Profiling for Lung Cancer Across a Cancer Network.
-**Source:** PubMed  
-**Journal:** Clinical lung cancer  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, pathology_quality_education_workflow, legacy_project_watch_low_priority  
-**Score:** 17 = relevance 13 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43253702/  
-**Takeaway:** BACKGROUND: Comprehensive genomic profiling (CGP) is needed to direct treatment of non-small cell lung cancer (NSCLC), but many patients receive delayed or no CGP. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Human pathology  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 16 = relevance 14 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258834/  
+**Takeaway:** Acinar adenocarcinoma accounts for approximately 95% of prostate cancers, although several less common subtypes and histologic patterns have distinct morphologic, molecular, and clinical features. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Retrospective design may limit causal inference.
 **Confidence:** Moderate
 
-### 5. Suspected Hypersensitivity to Genitourinary Devices and Associated Clinical Outcomes: A Systematic Review.
+### 3. Bartonella henselae Detected in an Upper-Arm Abscess During a Recent COVID-19 Illness: A Case Report.
 **Source:** PubMed  
-**Journal:** Dermatitis : contact, atopic, occupational, drug  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
-**Score:** 17 = relevance 11 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254472/  
-**Takeaway:** Implanted and injected genitourinary (GU) devices are made from a wide range of materials, but suspected immune reactions to them have not been summarized. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Journal of visualized experiments : JoVE  
+**Study type:** Case report  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 13 = relevance 12 + evidence 1  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43257127/  
+**Takeaway:** A 54-year-old man was admitted on January 31, 2023, with a one-month history of a left upper-arm lesion that worsened during a reported coronavirus disease 2019 (COVID-19) illness, accompanied by fever and respiratory symptoms. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. Is Age a Barrier to Primary Debulking Surgery in Octogenarians With Ovarian Cancer? A Systematic Review.
+### 4. How hot is hot enough? A first-in-human dosing study of endoscopic gastric mucosal ablation (COMET-1).
 **Source:** PubMed  
-**Journal:** Anticancer research  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 8 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254476/  
-**Takeaway:** BACKGROUND/AIM: Evidence to guide primary debulking surgery (PDS) in women aged ≥80 years with advanced ovarian cancer is limited. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 7. Beyond Fibrosis: 68Ga-CTR-FAPI PET/CT Reveals Inflammation-Associated Active Kidney Injury in IgA Nephropathy.
-**Source:** PubMed  
-**Journal:** Journal of nuclear medicine : official publication, Society of Nuclear Medicine  
-**Study type:** Cohort study  
-**Matched profile:** general_pathology_research, legacy_project_watch_low_priority  
+**Journal:** Surgery for obesity and related diseases : official journal of the American Society for Bariatric Surgery  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research  
 **Score:** 8 = relevance 6 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254556/  
-**Takeaway:** Renal fibroblast activation protein inhibitor (FAPI) uptake has usually been interpreted as a marker of fibrosis. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preclinical evidence; clinical applicability is uncertain.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43259088/  
+**Takeaway:** OBJECTIVES: Endoscopic gastric mucosal ablation by argon plasma coagulation (APC) over a submucosal saline cushion devitalizes ghrelin-producing fundic mucosa. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. Radiation Dose to Pelvic musculature and Its Association With Fecal Incontinence in Anal Cancer.
+### 1. Early life exposure to pollution and life-long respiratory disease risk: an expert overview.
 **Source:** PubMed  
-**Journal:** Clinical colorectal cancer  
-**Study type:** Journal Article  
+**Journal:** Expert review of respiratory medicine  
+**Study type:** Cohort study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 8 = relevance 4 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43259102/  
+**Takeaway:** INTRODUCTION: Non-communicable disease is rising, and lung development, extending through adolescence into young adulthood, leaves children exposed to a critical and prolonged window of environmental vulnerability. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 2. Patient-Specific Discordance Between Machine-Predicted and Laboratory-Measured Fraction of Cells Remaining in Automated Red Blood Cell Exchange for Sickle Cell Disease.
+**Source:** PubMed  
+**Journal:** Journal of clinical apheresis  
+**Study type:** Cohort study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 7 = relevance 3 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258975/  
+**Takeaway:** We investigated whether differences between machine-predicted and laboratory-derived fraction of cells remaining (FCR) during automated red blood cell exchange were reproducible within patients and whether changes in hematocrit explained these differences. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 3. Sex differences in lipid management and clinical outcomes in the secondary prevention of atherosclerotic cardiovascular disease.
+**Source:** PubMed  
+**Journal:** Atherosclerosis  
+**Study type:** Cohort study  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 7 = relevance 3 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258402/  
+**Takeaway:** BACKGROUND AND AIMS: Women have higher crude cardiovascular mortality, yet there is no evident biological reason for sex differences in the attainment of lipid-lowering goals. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 4. Effectiveness, promises and challenges of exercise in patients with diabetes living with and beyond cancer: a multidisciplinary multisociety expert perspective from Italian Association of Medical Oncology (AIOM), Italian Association of Medical Diabetologists (AMD), Italian Society of Diabetology (SID), Italian Society of Endocrinology (SIE) and Italian Society of Pharmacology (SIF).
+**Source:** PubMed  
+**Journal:** Critical reviews in oncology/hematology  
+**Study type:** Guideline / recommendation  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254697/  
-**Takeaway:** INTRODUCTION: Concurrent chemoradiotherapy is the standard treatment for localized anal cancer. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258799/  
+**Takeaway:** Exercise is an increasingly important component of care for people with diabetes living with and beyond cancer, a population characterised by overlapping metabolic, cardiovascular, functional, and treatment-related vulnerabilities. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. HIF-2α inhibitors in renal cell carcinoma: efficacy, safety, and practical management of treatment-related toxicities.
+**Source:** PubMed  
+**Journal:** The Lancet. Oncology  
+**Study type:** Journal Article, Review  
+**Matched profile:** general_medical_gp_updates  
+**Score:** 5 = relevance 3 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258584/  
+**Takeaway:** Hypoxia-inducible factor 2α (HIF-2α) is a therapeutically actionable regulator of hypoxia signalling in renal cell carcinoma and other von Hippel-Lindau disease-associated tumours. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Preprints — not peer reviewed
-### 1. Temperature-associated seasonality of scrub typhus, Japanese spotted fever, and severe fever with thrombocytopenia syndrome in Japan, 2013-2025: a nationwide ecological time-series study
+### 1. Comparative Immunotherapeutic Strategies in Advanced Melanoma: A Systematic Review and Bayesian Meta-analysis of TIL and Engineered Viral Vector Therapies
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** cytopathology_small_biopsy, guidelines_reviews_high_level_evidence  
-**Score:** 13 = relevance 10 + evidence 3  
-**Link:** https://doi.org/10.64898/2026.12.22.26371306  
-**Takeaway:** BackgroundScrub typhus, Japanese spotted fever (JSF), and severe fever with thrombocytopenia syndrome (SFTS) are acarine-borne zoonoses with distinct seasonal and geographic patterns in Japan. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, guidelines_reviews_high_level_evidence  
+**Score:** 28 = relevance 17 + evidence 11  
+**Link:** https://doi.org/10.64898/2026.05.26.26353583  
+**Takeaway:** Melanoma remains a treatment-refractory malignancy in a subset of patients despite major advances with immune checkpoint inhibitors. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease
+### 2. Segment Anything for Microscopy 2
+**Source:** biorxiv  
+**Journal:** biorxiv  
+**Study type:** Preprint  
+**Matched profile:** general_pathology_research, digital_computational_pathology  
+**Score:** 11 = relevance 12 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.11.12.766082  
+**Takeaway:** Foundation models have advanced microscopy image segmentation, but existing models are trained on two-dimensional data, struggle with complex structures in volumetric data, address only a narrow range of analysis tasks, and trade efficiency for quality. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 3. Systematic artifacts from Illumina two-color chemistry confound variant identification and actionability in clinical panels
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology  
-**Score:** 13 = relevance 12 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.12.22.26371258  
-**Takeaway:** Brain age derived from structural MRI is a candidate biomarker of brain aging and neurodegeneration in mild cognitive impairment (MCI) and Alzheimers disease (AD). Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 11 = relevance 12 + evidence -1  
+**Link:** https://doi.org/10.1101/2025.10.17.25338254  
+**Takeaway:** Background: Illumina short-read sequencing underpins clinical cancer genomics, with targeted panels widely used to interrogate cancer-associated genes at high depth and enable sensitive detection of clinically actionable variants. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. A Dual-Species Plant-derived Extracellular Vesicle and Growth Factors Formulation for Hair and Scalp Care: A Randomized, Placebo-controlled Study
-**Source:** medrxiv  
-**Journal:** medrxiv  
+### 4. Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families
+**Source:** biorxiv  
+**Journal:** biorxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers  
-**Score:** 9 = relevance 6 + evidence 3  
-**Link:** https://doi.org/10.64898/2026.09.07.26362401  
-**Takeaway:** Scalp dysregulation and hair shedding are common cosmetic concerns, driving an increasing demand for non-pharmaceutical interventions, including plant-derived extracellular vesicles (EV) and growth factors. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 8 = relevance 9 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.22.776244  
+**Takeaway:** Anti-CRISPRs (Acrs) are difficult to identify from genomic data because they are rare, rapidly evolving, and often lack recognizable sequence conservation, making false positives a major bottleneck in experimental screening. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 4. Context-Aware Hematological Intelligence: III. Biological Signal and Dataset Integrity Bound the Discrimination of Thalassemia from Routine Blood Counts
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** digital_computational_pathology, general_medical_gp_updates  
-**Score:** 9 = relevance 8 + evidence 1  
-**Link:** https://doi.org/10.64898/2026.12.16.26370635  
-**Takeaway:** The performance of conventional discriminant indices and machine learning (ML) models in thalassemia screening may vary with dataset composition, population characteristics, disease phenotype and data quality. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
-**Confidence:** Low
-
-### 5. Development and Validation of the Hypertension Population Risk Tool: A Population-Based Diagnostic Algorithm for Canadians
+### 5. A free, ready-made tool forecast Lassa fever cases in Nigeria more accurately than simple statistical methods: a retrospective evaluation of data from 2020 to 2026
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
-**Score:** 8 = relevance 9 + evidence -1  
-**Link:** https://doi.org/10.64898/2025.12.10.25342022  
-**Takeaway:** Objectives: Effective, equitable hypertension prevention requires an understanding of which populations are at risk. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed.
+**Score:** 7 = relevance 8 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.12.23.26370777  
+**Takeaway:** Background. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. Effectiveness of Sacituzumab Govitecan in HER2-Negative Breast Cancer Brain Metastases: A Systematic Review and Meta-analysis.
+### 1. Pathological diagnosis in bone tumors a focused narrative review of diagnostic interpretation clinical decisions and prognostic evidence.
 **Source:** PubMed  
-**Journal:** Clinical breast cancer  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
-**Score:** 22 = relevance 12 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43253768/  
-**Takeaway:** Patients with HER2-negative breast cancer often develop brain metastases (BMs), yet the intracranial activity of sacituzumab govitecan (SG) remains uncertain. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 2. The kidney as a metastatic host: A systematic review of tumor-to-tumor metastasis to renal cell carcinoma.
-**Source:** PubMed  
-**Journal:** Urologic oncology  
-**Study type:** Guideline / recommendation  
-**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
-**Score:** 22 = relevance 12 + evidence 10  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43253789/  
-**Takeaway:** Tumor-to-tumor metastasis (TTM) is a rare oncological phenomenon in which a primary malignancy metastasizes into a histologically distinct recipient neoplasm. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. International Criteria (IC25) for ECG interpretation in athletes.
-**Source:** PubMed  
-**Journal:** British journal of sports medicine  
+**Journal:** Translational oncology  
 **Study type:** Guideline / recommendation  
 **Matched profile:** general_pathology_research, general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 16 = relevance 14 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254410/  
-**Takeaway:** Cardiovascular screening in athletes is widely recommended to identify individuals with cardiovascular conditions at increased risk of sudden cardiac arrest and death (SCA/D). Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 35 = relevance 17 + evidence 18  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258492/  
+**Takeaway:** OBJECTIVE: To critically review the contribution of pathology to the diagnosis and management of bone tumors, with osteosarcoma and lung cancer involving bone as illustrative settings, and to distinguish established diagnostic practice from limited observational evidence. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 4. Quantitative Ultrasound for Vascular Invasion in Resected Pancreatic Ductal Adenocarcinoma: Supervised Prediction and Unsupervised Phenotyping.
+### 2. First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.
 **Source:** PubMed  
-**Journal:** Academic radiology  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254656/  
-**Takeaway:** RATIONALE AND OBJECTIVES: To develop a dual-path quantitative ultrasound framework that combines supervised assessment of vascular invasion with unsupervised characterization of imaging heterogeneity in resected pancreatic ductal adenocarcinoma (PDAC). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
-**Confidence:** Moderate
-
-### 5. L1000-based Repositioning Using a BAP1 Mutation Signature Identifies Rottlerin as a Candidate for Intrahepatic Cholangiocarcinoma.
-**Source:** PubMed  
-**Journal:** Anticancer research  
-**Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
-**Score:** 13 = relevance 9 + evidence 4  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254513/  
-**Takeaway:** BACKGROUND/AIM: Intrahepatic cholangiocarcinoma (ICC) is an aggressive malignancy with limited therapeutic options. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** The Lancet. Oncology  
+**Study type:** Randomized clinical trial  
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, general_medical_gp_updates  
+**Score:** 33 = relevance 14 + evidence 19  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258580/  
+**Takeaway:** BACKGROUND: Fibroblast growth factor receptor 2b (FGFR2b) is overexpressed in a subset of gastric and gastro-oesophageal junction adenocarcinomas. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. Evidence and clinical implications of low-dose oral minoxidil for pattern hair loss.
+### 3. The impact of bariatric surgery on clinical and histopathologic outcomes in metabolic dysfunction-associated steatotic liver disease: a systematic review and meta-analysis.
 **Source:** PubMed  
-**Journal:** Frontiers in medicine  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_pathology_research  
-**Score:** 12 = relevance 6 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43252207/  
-**Takeaway:** Low-dose oral minoxidil (LDOM; swallowed immediate-release tablets, up to 5 mg/day) is prescribed off label for androgenetic alopecia and female pattern hair loss. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 7. Implant Survival and Marginal Bone Changes After Immediate or Delayed Loading of Single Posterior Implants: A Systematic Review and Meta-Analysis
-**Source:** Europe PMC  
-**Journal:** Cureus  
+**Journal:** Surgery for obesity and related diseases : official journal of the American Society for Bariatric Surgery  
 **Study type:** Systematic review / meta-analysis  
 **Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 12 = relevance 6 + evidence 6  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
+**Score:** 20 = relevance 6 + evidence 14  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43259086/  
+**Takeaway:** BACKGROUND: Metabolic dysfunction-associated steatotic liver disease, formerly known as nonalcoholic fatty liver disease, can progress to metabolic dysfunction-associated steatohepatitis (MASH) and advanced fibrosis. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 8. Risk-Adapted Locoregional Radiotherapy in de Novo Metastatic Nasopharyngeal Carcinoma: A Pathomorphology-Integrated Prognostic Model in the Immunotherapy Era.
+### 4. Preoperative Prediction of Lymph Node Metastasis in Colorectal Cancer Using 2-[18F]FDG PET/CT Habitat Radiomics: A Multicenter Study.
 **Source:** PubMed  
-**Journal:** International journal of radiation oncology, biology, physics  
+**Journal:** Academic radiology  
 **Study type:** Cohort study  
-**Matched profile:** novel_treatment_pathology_linked  
-**Score:** 12 = relevance 5 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43254175/  
-**Takeaway:** PURPOSE: To develop a pathomorphology-integrated prognostic model for de novo metastatic nasopharyngeal carcinoma (dmNPC) and explore heterogeneity in locoregional radiotherapy (LRRT)-associated survival outcomes following first-line chemoimmunotherapy (CT-IO). Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 19 = relevance 12 + evidence 7  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43259030/  
+**Takeaway:** RATIONALE AND OBJECTIVES: Accurate preoperative assessment of lymph node (LN) metastasis (LNM) is crucial for clinical staging and treatment planning in colorectal cancer (CRC). Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 5. [Essential tremor as a risk factor for Parkinson's disease: a systematic analysis].
+**Source:** PubMed  
+**Journal:** Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 13 = relevance 5 + evidence 8  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43257499/  
+**Takeaway:** OBJECTIVE: To synthesize current knowledge on risk factors and prognostic markers relevant to the relationship between Essential tremor (ET) and Parkinson's Disease (PD) (ET-PD syndrome). Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 6. Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.
+**Source:** PubMed  
+**Journal:** Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer  
+**Study type:** Journal Article  
+**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 13 = relevance 11 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258688/  
+**Takeaway:** INTRODUCTION: Small-cell lung cancer (SCLC) remains a highly lethal malignancy with limited therapeutic progress. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. A systematic review and illustrative case of acute optic nerve compression from cystic degeneration in sphenoid bone fibrous dysplasia mimicking pituitary apoplexy.
+**Source:** PubMed  
+**Journal:** Neuro-Chirurgie  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 11 = relevance 5 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43258743/  
+**Takeaway:** BACKGROUND: Fibrous dysplasia (FD) of the sphenoid bone is a rare, benign lesion with potential for compressive complications due to its close proximity to neuro-vascular structures. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 8. Experiences of engaging in occupations as part of rehabilitation following a hand-related disorder: A qualitative systematic review.
+**Source:** PubMed  
+**Journal:** Journal of hand therapy : official journal of the American Society of Hand Therapists  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** guidelines_reviews_high_level_evidence  
+**Score:** 11 = relevance 5 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43259067/  
+**Takeaway:** BACKGROUND: Although occupation-based interventions are recommended in hand rehabilitation, patients' experiences of engaging in occupations during rehabilitation remain underexplored. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 121
-- Peer-reviewed pathology digest items: 7
-- GP-useful digest items: 1
-- Preprint watch items: 10
-- Watchlist items: 39
+- Total scored candidates: 128
+- Peer-reviewed pathology digest items: 4
+- GP-useful digest items: 5
+- Preprint watch items: 16
+- Watchlist items: 49
