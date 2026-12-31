@@ -2768,6 +2768,13 @@
       "telegram_date": 1798699422,
       "acknowledged_at": "2026-12-31T06:43:42.595605+00:00",
       "kind": "heartbeat"
+    },
+    "status-52950361131": {
+      "fingerprint": "c905d2f806a258b302631f2e",
+      "message_id": 527,
+      "telegram_date": 1798714025,
+      "acknowledged_at": "2026-12-31T10:47:05.996934+00:00",
+      "kind": "heartbeat"
     }
   },
   "last_run": {
@@ -2776,9 +2783,9 @@
     "new_alerts": 0,
     "pending_count": 0,
     "delivery_errors": 0,
-    "completed_at": "2026-12-31T06:43:42.605082+00:00",
-    "run_id": "52917474106",
-    "trigger": "workflow_run"
+    "completed_at": "2026-12-31T10:47:06.001146+00:00",
+    "run_id": "52950361131",
+    "trigger": "schedule"
   },
   "daily_attempts": {
     "2026-09-07": 3,
@@ -2896,6 +2903,6 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 1
+    "2026-12-31": 2
   }
 }

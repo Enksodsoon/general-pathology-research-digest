@@ -1,6 +1,6 @@
 # Free Medical Events — 2026-12-31
 
-Scan health: **DEGRADED** · Sources 45/50 · Pages checked 220
+Scan health: **DEGRADED** · Sources 41/50 · Pages checked 220
 
 Bounded scan; inaccessible, image-only, login-only or ambiguous events are not verified. Official fallback pages provide partial alternative coverage, not equivalence. Zero matches does not establish absence of events.
 
@@ -39,13 +39,13 @@ Registration link checked; availability may require login/JavaScript
 - Ramathibodi: ok
 - Thai-CME: ok
 - Thai-MOPH: error — HTTPError: HTTP Error 403: Forbidden
-- CIM-Discovery: ok
+- CIM-Discovery: error — HTTPError: HTTP Error 403: Forbidden
 - Medtec-Japan: ok
 - NCC-Supportive-Care: error — HTTPError: HTTP Error 404: Not Found
 - AMED: ok
 - Japan-Medical-Association: ok
 - JIHS: ok
-- web-en-1: ok
+- web-en-1: degraded
 - web-en-2: ok
 - web-en-3: ok
 - web-en-4: ok
@@ -57,17 +57,17 @@ Registration link checked; availability may require login/JavaScript
 - web-th-4: ok
 - web-th-5: ok
 - web-th-6: ok
-- web-ja-1: degraded
+- web-ja-1: ok
 - web-ja-2: ok
 - web-ja-3: ok
 - web-ja-4: ok
 - web-ja-5: ok
-- web-ja-6: ok
+- web-ja-6: degraded
 - UNC-Event-API: ok
 - Asahikawa-Medical: ok
 - Sapporo-Medical: ok
-- news-en-1: ok
-- news-en-2: ok
+- news-en-1: degraded
+- news-en-2: degraded
 - news-th-1: ok
 - news-th-2: ok
 - news-ja-1: ok
