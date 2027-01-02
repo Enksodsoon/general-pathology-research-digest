@@ -1,5 +1,5 @@
 # Daily General Pathology Research Digest
-Date: 2027-01-01
+Date: 2027-01-02
 
 > Research surveillance and education only. Do not treat any item as medical advice or practice-changing without checking the full text and guidelines. Preprints are not peer reviewed.
 
@@ -15,269 +15,225 @@ Date: 2027-01-01
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Immunophenotyping via multiplex immunofluorescence is associated with immunotherapy outcomes in non-small cell lung cancer.
+### 2. Frequency of "Histiocyte-Rich" Morphology in a Cohort of 111 FLCN-Mutated (Renal) Tumors.
 **Source:** PubMed  
-**Journal:** Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer  
-**Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked, legacy_project_watch_low_priority  
-**Score:** 24 = relevance 22 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263309/  
-**Takeaway:** INTRODUCTION: Biomarkers of immune checkpoint inhibitor efficacy in non-small cell lung cancer (NSCLC) have limited predictive accuracy. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Association Between Statin Use and Achilles Tendon Disorders in Adults: A Systematic Review.
-**Source:** PubMed  
-**Journal:** Journal of foot and ankle research  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
-**Score:** 23 = relevance 10 + evidence 13  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43262127/  
-**Takeaway:** BACKGROUND: Statins are effective in cardiovascular prevention; however, their association with Achilles tendon disorders is still unclear. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. From Evidence to Practice: Integrating the 2026 Multi-Society Pulmonary Embolism Guideline and PE- RADS into Radiology Practice.
-**Source:** PubMed  
-**Journal:** Radiology. Cardiothoracic imaging  
-**Study type:** Guideline / recommendation  
-**Matched profile:** digital_computational_pathology, pathology_quality_education_workflow, guidelines_reviews_high_level_evidence  
-**Score:** 21 = relevance 14 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43262188/  
-**Takeaway:** Acute pulmonary embolism (PE) remains a major cause of cardiovascular morbidity and mortality, with imaging central to diagnosis, risk stratification, and longitudinal follow-up. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 5. Diagnostic value of p16, androgen receptor and nestin in distinguishing basal cell carcinoma from trichoblastoma: a retrospective multicentre study.
-**Source:** PubMed  
-**Journal:** Journal of clinical pathology  
+**Journal:** Human pathology  
 **Study type:** Cohort study  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 19 = relevance 12 + evidence 7  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263629/  
-**Takeaway:** AIMS: Basal cell carcinoma (BCC) and trichoblastoma (TB) are follicular-derived tumours with substantial clinical and histological overlap, making their differential diagnosis challenging. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 22 = relevance 18 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265680/  
+**Takeaway:** BACKGROUND: FLCN-mutated renal tumors (FMT) include conventional tumors (c-FMT) that represent low grade eosinophilic neoplasia with dual FOXI1+/L1CAM+ cell populations. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 6. A novel homozygous MTTP structural variant highlights the limitations of conventional short-read NGS variant calling in abetalipoproteinemia.
+### 3. CT-derived muscle quantity and quality as prognostic markers after hip fracture: a systematic review, evidence map, and meta-analysis.
 **Source:** PubMed  
-**Journal:** Journal of clinical lipidology  
+**Journal:** European journal of radiology  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 21 = relevance 9 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265555/  
+**Takeaway:** PURPOSE: To assess whether low muscle quantity on computed tomography (CT) is associated with mortality after hip fracture surgery and whether muscle quantity and quality can be compared directly. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 4. Revolutionizing Cervical Cancer Screening: The Role of Truenat Human Papillomavirus (HPV) DNA Point-of-Care Testing.
+**Source:** PubMed  
+**Journal:** Cureus  
 **Study type:** Journal Article  
-**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 16 = relevance 14 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263729/  
-**Takeaway:** BACKGROUND: Abetalipoproteinemia (ABL) is a rare autosomal recessive disorder caused by biallelic pathogenic variants in MTTP. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Retrospective design may limit causal inference.
+**Matched profile:** general_pathology_research, laboratory_medicine_transfusion, general_medical_gp_updates  
+**Score:** 20 = relevance 16 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265266/  
+**Takeaway:** BACKGROUND: Cervical cancer remains a major public health concern, particularly in resource-limited settings where delayed screening, reporting, and treatment contribute to preventable morbidity and mortality. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 7. [Survey to evaluate the impact of the transition to digital pathology among pathologists and technicians].
+### 5. Measuring infection, missing disease: Matching RSV models to clinical pathology.
 **Source:** PubMed  
-**Journal:** Annales de pathologie  
-**Study type:** English Abstract, Journal Article  
-**Matched profile:** general_pathology_research, digital_computational_pathology  
-**Score:** 14 = relevance 12 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263722/  
-**Takeaway:** The transition to digital pathology represents a major current change in our profession in Anatomical and Cytological Pathology. Interpretation should remain cautious because this is abstract-level surveillance.
+**Journal:** Mucosal immunology  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, laboratory_medicine_transfusion, general_medical_gp_updates  
+**Score:** 16 = relevance 14 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265727/  
+**Takeaway:** Respiratory syncytial virus (RSV) causes substantial respiratory disease throughout life, yet the mechanisms that determine whether infection resolves or leads to severe or persistent disease remain incompletely understood. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 6. Therapeutic drug monitoring in paediatric inflammatory bowel disease: An ESPGHAN position statement.
+**Source:** PubMed  
+**Journal:** Journal of pediatric gastroenterology and nutrition  
+**Study type:** Systematic review / meta-analysis  
+**Matched profile:** general_medical_gp_updates, guidelines_reviews_high_level_evidence  
+**Score:** 14 = relevance 8 + evidence 6  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43263948/  
+**Takeaway:** The use of biologic agents and small molecules for the management of inflammatory bowel disease (IBD) has resulted in a dramatic transformation in the paradigm of IBD treatment, with a significant impact on various outcomes such as clinical remission, mucosal healing, perianal fistula healing and others. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## General medical / GP-useful updates
-### 1. Dapagliflozin combined with next-generation hormonal agents for metastatic castration-resistant prostate cancer: protocol for a multicentre randomised controlled trial.
+### 1. Stage-Specific Genetic Control of Fusarium Crown Rot Resistance in Wheat: Phenotypic Screening and Marker Validation in 428 Accessions.
 **Source:** PubMed  
-**Journal:** BMJ open  
-**Study type:** Guideline / recommendation  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 12 = relevance 4 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263525/  
-**Takeaway:** INTRODUCTION: Metastatic castration-resistant prostate cancer (mCRPC) carries a poor prognosis despite standard therapy with androgen deprivation therapy (ADT) and next-generation hormonal agents (NHAs). Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 2. Intravenous gamma-hydroxybutyrate to increase deep slow-wave sleep in critically ill patients (GAMMA-SLEEP): protocol for a single-centre, double-blind, randomised, placebo-controlled exploratory phase II trial.
-**Source:** PubMed  
-**Journal:** BMJ open  
-**Study type:** Randomized clinical trial  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 11 = relevance 3 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263521/  
-**Takeaway:** INTRODUCTION: Sleep disturbance is among the most frequent and distressing experiences reported by intensive care unit (ICU) patients. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 3. Pseudo-Gitelman and pseudo-Bartter syndromes.
-**Source:** PubMed  
-**Journal:** Best practice & research. Clinical endocrinology & metabolism  
-**Study type:** Journal Article, Review  
+**Journal:** Plant disease  
+**Study type:** Journal Article  
 **Matched profile:** general_medical_gp_updates  
 **Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263737/  
-**Takeaway:** Gitelman syndrome and Bartter syndrome are predominantly autosomal recessive inherited salt-losing tubulopathies caused by loss-of-function variants affecting renal tubular electrolyte transporters, including SLC12A3 in Gitelman syndrome, and present with hypokalemia, hypomagnesemia, metabolic alkalosis, and altered urinary calcium excretion. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. Systemic amyloidosis: An interprofessional approach and diagnostic challenges in the era of personalized medicine.
-**Source:** PubMed  
-**Journal:** Medicina clinica  
-**Study type:** Journal Article, Review  
-**Matched profile:** general_medical_gp_updates  
-**Score:** 5 = relevance 3 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263699/  
-**Takeaway:** The concept of amyloidosis refers to a heterogeneous group of diseases characterized by extracellular tissue deposition of fibrillar proteins in different organs. Interpretation should remain cautious because this is abstract-level surveillance.
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265654/  
+**Takeaway:** Fusarium crown rot (FCR) is a devastating wheat disease with limited resistant germplasm. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Preprints — not peer reviewed
-### 1. Comparative Immunotherapeutic Strategies in Advanced Melanoma: A Systematic Review and Bayesian Meta-analysis of TIL and Engineered Viral Vector Therapies
+### 1. Discordance between the EAS 2025 SMD and AHA CKM staging systems in US adults
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked, guidelines_reviews_high_level_evidence  
-**Score:** 28 = relevance 17 + evidence 11  
-**Link:** https://doi.org/10.64898/2026.05.26.26353583  
-**Takeaway:** Melanoma remains a treatment-refractory malignancy in a subset of patients despite major advances with immune checkpoint inhibitors. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 15 = relevance 11 + evidence 4  
+**Link:** https://doi.org/10.64898/2026.12.26.26371431  
+**Takeaway:** Importance. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 2. CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance
+### 2. Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production
 **Source:** biorxiv  
 **Journal:** biorxiv  
 **Study type:** Preprint  
-**Matched profile:** molecular_ihc_biomarkers, cytopathology_small_biopsy  
-**Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://doi.org/10.64898/2026.12.17.774799  
-**Takeaway:** Genomic surveillance of fast-evolving viruses generates sequences far faster than their functional consequences can be interpreted. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** molecular_ihc_biomarkers, digital_computational_pathology, general_medical_gp_updates  
+**Score:** 13 = relevance 14 + evidence -1  
+**Link:** https://doi.org/10.64898/2026.09.10.749670  
+**Takeaway:** Methyl 12-aminododecanoate (ADAME), a key precursor for Nylon 12 synthesis, can be produced from methyl dodecanoate (DAME) through sequential oxidation to 12-hydroxydodecanoic acid methyl ester (HDAME) and 12-oxododecanoic acid methyl ester (ODAME) by the Pseudomonas putida AlkBGT system, followed by transamination. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 3. Combining forensic psychiatric judgment and machine learning to predict reoffending: A proof-of-principle study
+### 3. A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
-**Matched profile:** digital_computational_pathology, guidelines_reviews_high_level_evidence  
-**Score:** 9 = relevance 10 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.12.23.26371382  
-**Takeaway:** Background: When forensic psychiatrists advise on release from prison or secure care, they must judge the risk of future violence from an individual case history. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
+**Matched profile:** molecular_ihc_biomarkers, general_medical_gp_updates  
+**Score:** 10 = relevance 9 + evidence 1  
+**Link:** https://doi.org/10.64898/2026.12.24.26371433  
+**Takeaway:** Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
-### 4. A free, ready-made tool forecast Lassa fever cases in Nigeria more accurately than simple statistical methods: a retrospective evaluation of data from 2020 to 2026
-**Source:** medrxiv  
-**Journal:** medrxiv  
-**Study type:** Preprint  
-**Matched profile:** cytopathology_small_biopsy, general_medical_gp_updates  
-**Score:** 7 = relevance 8 + evidence -1  
-**Link:** https://doi.org/10.64898/2026.12.23.26370777  
-**Takeaway:** Background. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
-**Confidence:** Low
-
-### 5. Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA
+### 4. Integrative prediction of ALS survival through tabular foundation model adaptation
 **Source:** medrxiv  
 **Journal:** medrxiv  
 **Study type:** Preprint  
 **Matched profile:** digital_computational_pathology  
-**Score:** 7 = relevance 5 + evidence 2  
-**Link:** https://doi.org/10.64898/2026.12.14.26370489  
-**Takeaway:** Chest radiography is widely available, yet many resource-limited clinics lack on-site radiologists, reliable internet connectivity, and specialized computing infrastructure. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preprint; not peer reviewed. Retrospective design may limit causal inference.
+**Score:** 9 = relevance 5 + evidence 4  
+**Link:** https://doi.org/10.64898/2026.12.25.26371459  
+**Takeaway:** Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
+**Confidence:** Low
+
+### 5. A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers
+**Source:** medrxiv  
+**Journal:** medrxiv  
+**Study type:** Preprint  
+**Matched profile:** molecular_ihc_biomarkers  
+**Score:** 7 = relevance 6 + evidence 1  
+**Link:** https://doi.org/10.64898/2026.12.24.26371394  
+**Takeaway:** Importance: Impaired kidney function has been linked both to increased AD biomarkers, as well as to increased risk of AD, but studies exploring the relationship between creatinine levels over time and AD biomarkers have been limited. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Preprint; not peer reviewed.
 **Confidence:** Low
 
 
 ## Additional watchlist
-### 1. Hidden hearing loss still hides in humans: A Systematic Review and Meta-analysis of envelope following responses as a biomarker for cochlear synaptopathy.
-**Source:** Europe PMC  
-**Journal:** Clin Transl Med  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
-**Score:** 18 = relevance 12 + evidence 6  
-**Link:** https://europepmc.org/article/MED/43251516  
-**Takeaway:** No abstract available. Check the full text before interpreting. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** No abstract available in fetched metadata.
+### 1. Prevalence and Agent-Specific Differences in Prostaglandin-Associated Periorbitopathy: A Systematic Review and Meta-analysis.
+**Source:** PubMed  
+**Journal:** American journal of ophthalmology  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 28 = relevance 12 + evidence 16  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265678/  
+**Takeaway:** TOPIC: Prevalence and agent-specific differences in prostaglandin-associated periorbitopathy (PAP) among users of conventional prostaglandin analogues, which act at the prostanoid F (FP) receptor. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 2. Beyond genes and ageing: The exposome as a framework for Parkinson's disease epidemiology and pathogenesis. A narrative review.
+### 2. Radiographic Definition of Borderline Hip Dysplasia Lacks Consensus Across the Literature: A Systematic Review of 153 Studies.
 **Source:** PubMed  
-**Journal:** Parkinsonism & related disorders  
+**Journal:** The American journal of sports medicine  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 23 = relevance 11 + evidence 12  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43263916/  
+**Takeaway:** BACKGROUND: Borderline hip dysplasia (BHD) lacks a consensus definition, and the lateral center-edge angle (LCEA) has emerged as the dominant defining criterion despite representing a single 2-dimensional measurement applied to a complex 3-dimensional pathology. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 3. In vivo corneal confocal microscopy assessment of the sub-basal nerve plexus in relation to diabetic retinopathy severity: a systematic review and meta-analysis.
+**Source:** PubMed  
+**Journal:** Frontiers in endocrinology  
+**Study type:** Guideline / recommendation  
+**Matched profile:** general_pathology_research, guidelines_reviews_high_level_evidence  
+**Score:** 22 = relevance 12 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43264646/  
+**Takeaway:** BACKGROUND: Diabetes mellitus affects corneal sub-basal nerve plexus morphology, yet the extent of corneal nerve fiber alterations across different stages of diabetic retinopathy (DR) remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 4. The potential of transcranial sonography in assessing disease severity in multiple sclerosis: A systematic review and meta-analysis.
+**Source:** PubMed  
+**Journal:** JPMA. The Journal of the Pakistan Medical Association  
+**Study type:** Guideline / recommendation  
+**Matched profile:** molecular_ihc_biomarkers, guidelines_reviews_high_level_evidence  
+**Score:** 22 = relevance 12 + evidence 10  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43263837/  
+**Takeaway:** OBJECTIVE: To determine whether third ventricle diameter measured by transcranial sonography can reliably indicate disease severity in multiple sclerosis, and to quantify its correlation with disability levels in order to evaluate its potential as a biomarker for disease progression. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 5. Brain age gap interacts with plasma pTau217 to predict cognitive decline.
+**Source:** PubMed  
+**Journal:** The journal of prevention of Alzheimer's disease  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, novel_treatment_pathology_linked  
+**Score:** 21 = relevance 19 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265534/  
+**Takeaway:** BACKGROUND: Brain Age Gap (BAG), the difference between one's predicted brain age and chronological age, is an emerging marker of accelerated brain aging. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Retrospective design may limit causal inference.
+**Confidence:** Moderate
+
+### 6. Abnormal anterior-posterior default mode network links Aβ/tau-related pathology to cognitive impairment in Alzheimer's disease.
+**Source:** PubMed  
+**Journal:** The journal of prevention of Alzheimer's disease  
+**Study type:** Journal Article  
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers, digital_computational_pathology  
+**Score:** 19 = relevance 17 + evidence 2  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265550/  
+**Takeaway:** INTRODUCTION: Alzheimer's disease (AD) research has advanced with the use of plasma biomarkers, such as phosphorylated tau 217 (p-tau217) and amyloid-beta (Aβ), and findings of brain network dysfunction. Interpretation should remain cautious because this is abstract-level surveillance.
+**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
+**Confidence:** Moderate
+
+### 7. Plasma metabolites as moderators of the association between AD plasma biomarkers and brain atrophy in aMCI:A cross-sectional study.
+**Source:** PubMed  
+**Journal:** The journal of prevention of Alzheimer's disease  
 **Study type:** Cohort study  
 **Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
-**Score:** 15 = relevance 13 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263728/  
-**Takeaway:** Parkinson's disease (PD) is increasingly recognized as a biologically heterogeneous, systemic and life-course disorder rather than a purely idiopathic or neuron-autonomous disease. Interpretation should remain cautious because this is abstract-level surveillance.
+**Score:** 16 = relevance 12 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265572/  
+**Takeaway:** BACKGROUND: The rate at which core Alzheimer's disease (AD) pathology drives brain atrophy varies substantially across individuals, and peripheral metabolic disturbances may contribute to this heterogeneity. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
-### 3. Multi-omic prognostic modeling of cancer and stromal cell states across over 10,000 checkpoint blockade treatment cases.
+### 8. α-synuclein co-pathology predicts the emergence and accelerated progression of apathy in the Alzheimer's disease continuum.
 **Source:** PubMed  
-**Journal:** Journal for immunotherapy of cancer  
-**Study type:** Journal Article  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 13 = relevance 11 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263588/  
-**Takeaway:** BACKGROUND: Despite the widespread administration of immune checkpoint blockade (ICB) across diverse cancer types, a comprehensive atlas dedicated to ICB is lacking, limiting the systematic discovery of prognostic markers. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 4. Night shift work, cancer risk and mortality: An umbrella review.
-**Source:** PubMed  
-**Journal:** Sleep medicine reviews  
-**Study type:** Systematic review / meta-analysis  
-**Matched profile:** guidelines_reviews_high_level_evidence  
-**Score:** 13 = relevance 5 + evidence 8  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43262753/  
-**Takeaway:** BACKGROUND: Associations between night shift work and cancer remain inconsistent. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 5. A Randomized Controlled Trial of Repetitive Transcranial Magnetic Stimulation Combined With Acupuncture for Bell's Facial Palsy.
-**Source:** PubMed  
-**Journal:** Brain and behavior  
-**Study type:** Randomized clinical trial  
-**Matched profile:** general_pathology_research  
-**Score:** 12 = relevance 6 + evidence 6  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263767/  
-**Takeaway:** OBJECTIVE: To evaluate the efficacy of acupuncture combined with repetitive transcranial magnetic stimulation (rTMS) for Bell's facial palsy (BFP) and to guide clinical decision-making and provide supporting evidence for the use of this combined treatment regimen. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 6. Multi-omics analysis identified core fucosylation glycosyltransferase FUT8 as a key regulator linked to B7-H3-mediated immune evasion in HPV-positive oropharyngeal squamous cell carcinoma.
-**Source:** PubMed  
-**Journal:** Journal for immunotherapy of cancer  
+**Journal:** The journal of prevention of Alzheimer's disease  
 **Study type:** Cohort study  
-**Matched profile:** molecular_ihc_biomarkers, novel_treatment_pathology_linked  
-**Score:** 11 = relevance 9 + evidence 2  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263587/  
-**Takeaway:** BACKGROUND: Human papillomavirus (HPV)-positive oropharyngeal squamous cell carcinoma (HPV(+) OPSCC) often presents an immune cell-infiltrated tumor microenvironment, yet clinical responses to immunotherapy remain limited, suggesting the existence of potent immunosuppressive mechanisms. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Preclinical evidence; clinical applicability is uncertain.
-**Confidence:** Moderate
-
-### 7. PET/CT in precision iodine-125 seed brachytherapy: Biological target definition, dosimetric optimization, response assessment, and outcome prediction-A systematic scoping review.
-**Source:** PubMed  
-**Journal:** Brachytherapy  
-**Study type:** Journal Article, Review  
-**Matched profile:** molecular_ihc_biomarkers  
-**Score:** 11 = relevance 6 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263752/  
-**Takeaway:** PURPOSE: The accuracy of iodine-125 seed brachytherapy depends on more than needle placement: the implanted volume must contain the viable and clinically relevant parts of the tumor. Interpretation should remain cautious because this is abstract-level surveillance.
-**Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
-**Confidence:** Moderate
-
-### 8. ERK1/2 inhibition overcomes resistance to venetoclax in AML by inhibiting Drp1-dependent mitochondrial fission and downregulating Mcl-1.
-**Source:** PubMed  
-**Journal:** Cell reports. Medicine  
-**Study type:** Journal Article  
-**Matched profile:** novel_treatment_pathology_linked  
-**Score:** 10 = relevance 5 + evidence 5  
-**Link:** https://pubmed.ncbi.nlm.nih.gov/43263138/  
-**Takeaway:** ERK1/2-mediated phosphorylation of Drp1 drives mitochondrial fission, stemness, and therapy resistance in RAS-driven solid tumors, but its role in acute myeloid leukemia (AML) remains unclear. Interpretation should remain cautious because this is abstract-level surveillance.
+**Matched profile:** general_pathology_research, molecular_ihc_biomarkers  
+**Score:** 16 = relevance 12 + evidence 4  
+**Link:** https://pubmed.ncbi.nlm.nih.gov/43265578/  
+**Takeaway:** BACKGROUND: Apathy is a clinically consequential neuropsychiatric symptom in Alzheimer's disease and is associated with functional decline and caregiver burden. Interpretation should remain cautious because this is abstract-level surveillance.
 **Limitations:** Only metadata/abstract reviewed; verify methods, effect size, and applicability in full text.
 **Confidence:** Moderate
 
 
 ## Pipeline QA
-- Total scored candidates: 140
-- Peer-reviewed pathology digest items: 7
-- GP-useful digest items: 4
-- Preprint watch items: 11
-- Watchlist items: 44
+- Total scored candidates: 142
+- Peer-reviewed pathology digest items: 6
+- GP-useful digest items: 1
+- Preprint watch items: 8
+- Watchlist items: 53
